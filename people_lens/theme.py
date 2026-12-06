@@ -96,7 +96,7 @@ def app_css(p: Palette) -> str:
 @media (max-width:640px) {{ .pl-brief {{ grid-template-columns:1fr; }} .pl-big {{ text-align:left; }} }}
 .pl-kcap {{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:4px 12px; margin-bottom:8px; }}
 .pl-kpis {{ display:flex; flex-wrap:wrap; gap:1px; background:{p.line}; border:1px solid {p.line}; border-radius:6px; overflow:hidden; margin-bottom:14px; }}
-.pl-kpi {{ flex:1 1 118px; padding:12px 13px 10px; background:{p.surface}; min-width:0; }}
+.pl-kpi {{ flex:1 1 0; min-width:100px; padding:12px 13px 10px; background:{p.surface}; }}
 .pl-kpi .l {{ font-size:12.5px; color:{p.fg2}; font-weight:500; min-height:2.6em; line-height:1.3; }}
 .pl-kpi .v {{ font-family:{FONT_DISPLAY}; font-size:clamp(18px,1.7vw,24px); font-weight:650; letter-spacing:-.02em; line-height:1.15; color:{p.fg}; font-variant-numeric:tabular-nums; white-space:nowrap; }}
 .pl-kpi .f {{ display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:4px 6px; min-height:24px; margin-top:4px; }}
