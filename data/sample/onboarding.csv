@@ -1,0 +1,1571 @@
+employee_id,task,due_date,completed_date
+E11535,Contract signed,2024-10-19,2024-10-17
+E11535,IT equipment ready,2024-10-22,2024-10-21
+E11535,Payroll details complete,2024-10-29,2024-10-29
+E11535,Mandatory training complete,2024-11-21,2024-11-19
+E11535,30-day check-in,2024-11-21,2024-11-19
+E11536,Contract signed,2024-10-19,2024-10-18
+E11536,IT equipment ready,2024-10-22,2024-10-19
+E11536,Payroll details complete,2024-10-29,2024-10-27
+E11536,Mandatory training complete,2024-11-21,2024-11-18
+E11536,30-day check-in,2024-11-21,2024-11-21
+E10039,Contract signed,2024-10-14,2024-10-12
+E10039,IT equipment ready,2024-10-17,2024-10-15
+E10039,Payroll details complete,2024-10-24,2024-10-22
+E10039,Mandatory training complete,2024-11-16,2024-11-13
+E10039,30-day check-in,2024-11-16,2024-11-16
+E11537,Contract signed,2024-10-07,2024-10-07
+E11537,IT equipment ready,2024-10-10,2024-10-07
+E11537,Payroll details complete,2024-10-17,2024-10-15
+E11537,Mandatory training complete,2024-11-09,2024-11-07
+E11537,30-day check-in,2024-11-09,2024-11-09
+E11538,Contract signed,2024-10-19,2024-10-16
+E11538,IT equipment ready,2024-10-22,2024-10-19
+E11538,Payroll details complete,2024-10-29,2024-10-26
+E11538,Mandatory training complete,2024-11-21,2024-11-19
+E11538,30-day check-in,2024-11-21,2024-11-21
+E11539,Contract signed,2024-10-13,2024-10-13
+E11539,IT equipment ready,2024-10-16,2024-10-15
+E11539,Payroll details complete,2024-10-23,2024-10-20
+E11539,Mandatory training complete,2024-11-15,
+E11539,30-day check-in,2024-11-15,2024-11-14
+E11540,Contract signed,2024-10-04,2024-10-01
+E11540,IT equipment ready,2024-10-07,2024-10-05
+E11540,Payroll details complete,2024-10-14,2024-10-13
+E11540,Mandatory training complete,2024-11-06,2024-11-03
+E11540,30-day check-in,2024-11-06,2024-11-05
+E11541,Contract signed,2024-10-12,2024-10-09
+E11541,IT equipment ready,2024-10-15,2024-10-12
+E11541,Payroll details complete,2024-10-22,2024-10-21
+E11541,Mandatory training complete,2024-11-14,2024-11-14
+E11541,30-day check-in,2024-11-14,2024-11-13
+E11542,Contract signed,2024-10-03,2024-10-02
+E11542,IT equipment ready,2024-10-06,2024-10-03
+E11542,Payroll details complete,2024-10-13,2024-10-12
+E11542,Mandatory training complete,2024-11-05,2024-11-02
+E11542,30-day check-in,2024-11-05,2024-11-03
+E11543,Contract signed,2024-10-26,2024-10-24
+E11543,IT equipment ready,2024-10-29,2024-10-29
+E11543,Payroll details complete,2024-11-05,2024-11-04
+E11543,Mandatory training complete,2024-11-28,2024-11-27
+E11543,30-day check-in,2024-11-28,2024-11-28
+E11544,Contract signed,2024-10-20,2024-10-18
+E11544,IT equipment ready,2024-10-23,2024-10-22
+E11544,Payroll details complete,2024-10-30,2024-10-29
+E11544,Mandatory training complete,2024-11-22,2024-11-21
+E11544,30-day check-in,2024-11-22,2024-11-22
+E11545,Contract signed,2024-09-28,2024-09-25
+E11545,IT equipment ready,2024-10-01,2024-09-28
+E11545,Payroll details complete,2024-10-08,2024-10-08
+E11545,Mandatory training complete,2024-10-31,2024-10-31
+E11545,30-day check-in,2024-10-31,2024-10-28
+E11546,Contract signed,2024-10-10,2024-10-10
+E11546,IT equipment ready,2024-10-13,2024-10-12
+E11546,Payroll details complete,2024-10-20,2024-10-17
+E11546,Mandatory training complete,2024-11-12,2024-11-09
+E11546,30-day check-in,2024-11-12,2024-11-09
+E11547,Contract signed,2024-10-28,2024-10-27
+E11547,IT equipment ready,2024-10-31,2024-10-28
+E11547,Payroll details complete,2024-11-07,2024-11-06
+E11547,Mandatory training complete,2024-11-30,2024-11-29
+E11547,30-day check-in,2024-11-30,2024-11-27
+E11548,Contract signed,2024-10-26,2024-10-25
+E11548,IT equipment ready,2024-10-29,2024-10-26
+E11548,Payroll details complete,2024-11-05,2024-11-05
+E11548,Mandatory training complete,2024-11-28,2024-11-25
+E11548,30-day check-in,2024-11-28,2024-11-26
+E11552,Contract signed,2024-10-21,2024-10-18
+E11552,IT equipment ready,2024-10-24,2024-10-24
+E11552,Payroll details complete,2024-10-31,2024-10-29
+E11552,Mandatory training complete,2024-11-23,2024-11-21
+E11552,30-day check-in,2024-11-23,
+E11553,Contract signed,2024-10-12,2024-10-11
+E11553,IT equipment ready,2024-10-15,2024-10-15
+E11553,Payroll details complete,2024-10-22,2024-10-20
+E11553,Mandatory training complete,2024-11-14,2024-11-14
+E11553,30-day check-in,2024-11-14,2024-11-12
+E11554,Contract signed,2024-10-25,2024-10-22
+E11554,IT equipment ready,2024-10-28,2024-10-25
+E11554,Payroll details complete,2024-11-04,2024-11-01
+E11554,Mandatory training complete,2024-11-27,
+E11554,30-day check-in,2024-11-27,2024-11-25
+E11555,Contract signed,2024-10-06,2024-10-03
+E11555,IT equipment ready,2024-10-09,2024-10-07
+E11555,Payroll details complete,2024-10-16,2024-10-13
+E11555,Mandatory training complete,2024-11-08,2024-11-07
+E11555,30-day check-in,2024-11-08,2024-11-07
+E11556,Contract signed,2024-10-02,2024-10-02
+E11556,IT equipment ready,2024-10-05,2024-10-05
+E11556,Payroll details complete,2024-10-12,2024-10-10
+E11556,Mandatory training complete,2024-11-04,2024-11-04
+E11556,30-day check-in,2024-11-04,2024-11-01
+E11557,Contract signed,2024-10-03,2024-10-02
+E11557,IT equipment ready,2024-10-06,2024-10-04
+E11557,Payroll details complete,2024-10-13,2024-10-11
+E11557,Mandatory training complete,2024-11-05,2024-11-02
+E11557,30-day check-in,2024-11-05,2024-11-02
+E11558,Contract signed,2024-10-28,2024-10-27
+E11558,IT equipment ready,2024-10-31,2024-10-28
+E11558,Payroll details complete,2024-11-07,2024-11-06
+E11558,Mandatory training complete,2024-11-30,2024-11-28
+E11558,30-day check-in,2024-11-30,2024-11-28
+E11559,Contract signed,2024-10-20,2024-10-18
+E11559,IT equipment ready,2024-10-23,2024-10-23
+E11559,Payroll details complete,2024-10-30,2024-10-30
+E11559,Mandatory training complete,2024-11-22,2024-11-19
+E11559,30-day check-in,2024-11-22,2024-11-21
+E11560,Contract signed,2024-10-15,2024-10-15
+E11560,IT equipment ready,2024-10-18,2024-10-18
+E11560,Payroll details complete,2024-10-25,2024-10-25
+E11560,Mandatory training complete,2024-11-17,2024-11-14
+E11560,30-day check-in,2024-11-17,2024-11-15
+E11561,Contract signed,2024-10-12,2024-10-10
+E11561,IT equipment ready,2024-10-15,2024-10-12
+E11561,Payroll details complete,2024-10-22,2024-10-19
+E11561,Mandatory training complete,2024-11-14,2024-11-11
+E11561,30-day check-in,2024-11-14,2024-11-11
+E11562,Contract signed,2024-10-25,2024-10-24
+E11562,IT equipment ready,2024-10-28,2024-10-26
+E11562,Payroll details complete,2024-11-04,2024-11-02
+E11562,Mandatory training complete,2024-11-27,2024-11-24
+E11562,30-day check-in,2024-11-27,2024-11-27
+E11563,Contract signed,2024-10-29,2024-10-28
+E11563,IT equipment ready,2024-11-01,2024-10-31
+E11563,Payroll details complete,2024-11-08,2024-11-05
+E11563,Mandatory training complete,2024-12-01,2024-11-29
+E11563,30-day check-in,2024-12-01,2024-12-01
+E11564,Contract signed,2024-09-30,2024-09-30
+E11564,IT equipment ready,2024-10-03,2024-10-01
+E11564,Payroll details complete,2024-10-10,2024-10-07
+E11564,Mandatory training complete,2024-11-02,2024-11-02
+E11564,30-day check-in,2024-11-02,2024-11-02
+E11565,Contract signed,2024-10-06,2024-10-04
+E11565,IT equipment ready,2024-10-09,2024-10-09
+E11565,Payroll details complete,2024-10-16,2024-10-16
+E11565,Mandatory training complete,2024-11-08,2024-11-08
+E11565,30-day check-in,2024-11-08,2024-11-06
+E11566,Contract signed,2024-10-09,2024-10-08
+E11566,IT equipment ready,2024-10-12,2024-10-09
+E11566,Payroll details complete,2024-10-19,2024-10-19
+E11566,Mandatory training complete,2024-11-11,2024-11-09
+E11566,30-day check-in,2024-11-11,2024-11-11
+E11567,Contract signed,2024-10-12,2024-10-10
+E11567,IT equipment ready,2024-10-15,2024-10-13
+E11567,Payroll details complete,2024-10-22,2024-10-20
+E11567,Mandatory training complete,2024-11-14,2024-11-11
+E11567,30-day check-in,2024-11-14,2024-11-13
+E11568,Contract signed,2024-10-25,2024-10-23
+E11568,IT equipment ready,2024-10-28,2024-10-26
+E11568,Payroll details complete,2024-11-04,
+E11568,Mandatory training complete,2024-11-27,2024-11-26
+E11568,30-day check-in,2024-11-27,2024-11-27
+E11569,Contract signed,2024-11-06,2024-11-05
+E11569,IT equipment ready,2024-11-09,2024-11-08
+E11569,Payroll details complete,2024-11-16,2024-11-13
+E11569,Mandatory training complete,2024-12-09,2024-12-07
+E11569,30-day check-in,2024-12-09,2024-12-18
+E11570,Contract signed,2024-10-02,2024-10-01
+E11570,IT equipment ready,2024-10-05,2024-10-02
+E11570,Payroll details complete,2024-10-12,2024-10-11
+E11570,Mandatory training complete,2024-11-04,2024-11-01
+E11570,30-day check-in,2024-11-04,2024-11-03
+E11571,Contract signed,2024-10-07,2024-10-07
+E11571,IT equipment ready,2024-10-10,2024-10-07
+E11571,Payroll details complete,2024-10-17,2024-10-17
+E11571,Mandatory training complete,2024-11-09,2024-11-08
+E11571,30-day check-in,2024-11-09,2024-11-08
+E11572,Contract signed,2024-10-22,2024-10-20
+E11572,IT equipment ready,2024-10-25,2024-10-22
+E11572,Payroll details complete,2024-11-01,2024-10-31
+E11572,Mandatory training complete,2024-11-24,2024-11-23
+E11572,30-day check-in,2024-11-24,2024-11-21
+E11573,Contract signed,2024-10-08,2024-10-08
+E11573,IT equipment ready,2024-10-11,2024-10-10
+E11573,Payroll details complete,2024-10-18,2024-10-18
+E11573,Mandatory training complete,2024-11-10,2024-11-10
+E11573,30-day check-in,2024-11-10,2024-11-10
+E11574,Contract signed,2024-11-04,
+E11574,IT equipment ready,2024-11-07,2024-11-05
+E11574,Payroll details complete,2024-11-14,2024-11-13
+E11574,Mandatory training complete,2024-12-07,2024-12-06
+E11574,30-day check-in,2024-12-07,2024-12-04
+E11575,Contract signed,2024-09-30,2024-09-30
+E11575,IT equipment ready,2024-10-03,2024-10-03
+E11575,Payroll details complete,2024-10-10,2024-10-09
+E11575,Mandatory training complete,2024-11-02,2024-10-31
+E11575,30-day check-in,2024-11-02,2024-11-02
+E11576,Contract signed,2024-09-29,2024-09-27
+E11576,IT equipment ready,2024-10-02,2024-10-02
+E11576,Payroll details complete,2024-10-09,2024-10-06
+E11576,Mandatory training complete,2024-11-01,2024-11-01
+E11576,30-day check-in,2024-11-01,2024-11-01
+E11577,Contract signed,2024-11-19,2024-11-19
+E11577,IT equipment ready,2024-11-22,2024-11-19
+E11577,Payroll details complete,2024-11-29,2024-11-27
+E11577,Mandatory training complete,2024-12-22,2024-12-22
+E11577,30-day check-in,2024-12-22,2024-12-20
+E11578,Contract signed,2024-11-02,2024-10-31
+E11578,IT equipment ready,2024-11-05,2024-11-03
+E11578,Payroll details complete,2024-11-12,2024-11-09
+E11578,Mandatory training complete,2024-12-05,2024-12-03
+E11578,30-day check-in,2024-12-05,2024-12-02
+E11579,Contract signed,2024-11-15,2024-11-13
+E11579,IT equipment ready,2024-11-18,2024-11-17
+E11579,Payroll details complete,2024-11-25,2024-11-23
+E11579,Mandatory training complete,2024-12-18,2024-12-16
+E11579,30-day check-in,2024-12-18,2024-12-18
+E11580,Contract signed,2024-11-03,2024-10-31
+E11580,IT equipment ready,2024-11-06,2024-11-03
+E11580,Payroll details complete,2024-11-13,2024-11-10
+E11580,Mandatory training complete,2024-12-06,2024-12-06
+E11580,30-day check-in,2024-12-06,2024-12-04
+E11581,Contract signed,2024-11-19,2024-11-16
+E11581,IT equipment ready,2024-11-22,2024-11-20
+E11581,Payroll details complete,2024-11-29,2024-11-29
+E11581,Mandatory training complete,2024-12-22,2024-12-22
+E11581,30-day check-in,2024-12-22,2024-12-22
+E11582,Contract signed,2024-11-23,2024-11-21
+E11582,IT equipment ready,2024-11-26,2024-11-23
+E11582,Payroll details complete,2024-12-03,2024-12-01
+E11582,Mandatory training complete,2024-12-26,2024-12-24
+E11582,30-day check-in,2024-12-26,2024-12-24
+E11583,Contract signed,2024-10-29,2024-10-26
+E11583,IT equipment ready,2024-11-01,2024-11-01
+E11583,Payroll details complete,2024-11-08,2024-11-05
+E11583,Mandatory training complete,2024-12-01,2024-12-01
+E11583,30-day check-in,2024-12-01,2024-12-01
+E11589,Contract signed,2024-11-28,2024-11-25
+E11589,IT equipment ready,2024-12-01,2024-11-30
+E11589,Payroll details complete,2024-12-08,2024-12-07
+E11589,Mandatory training complete,2024-12-31,2024-12-28
+E11589,30-day check-in,2024-12-31,2024-12-30
+E11590,Contract signed,2024-12-05,2024-12-05
+E11590,IT equipment ready,2024-12-08,
+E11590,Payroll details complete,2024-12-15,2024-12-14
+E11590,Mandatory training complete,2025-01-07,2025-01-06
+E11590,30-day check-in,2025-01-07,2025-01-04
+E11591,Contract signed,2024-12-01,2024-11-28
+E11591,IT equipment ready,2024-12-04,2024-12-02
+E11591,Payroll details complete,2024-12-11,2024-12-11
+E11591,Mandatory training complete,2025-01-03,2025-01-01
+E11591,30-day check-in,2025-01-03,2024-12-31
+E11592,Contract signed,2024-12-03,2024-12-02
+E11592,IT equipment ready,2024-12-06,2024-12-04
+E11592,Payroll details complete,2024-12-13,2024-12-11
+E11592,Mandatory training complete,2025-01-05,2025-01-02
+E11592,30-day check-in,2025-01-05,2025-01-02
+E11593,Contract signed,2024-11-28,2024-11-25
+E11593,IT equipment ready,2024-12-01,2024-12-01
+E11593,Payroll details complete,2024-12-08,2024-12-08
+E11593,Mandatory training complete,2024-12-31,2024-12-29
+E11593,30-day check-in,2024-12-31,2024-12-28
+E11594,Contract signed,2024-12-04,2024-12-01
+E11594,IT equipment ready,2024-12-07,2024-12-05
+E11594,Payroll details complete,2024-12-14,2024-12-12
+E11594,Mandatory training complete,2025-01-06,2025-01-04
+E11594,30-day check-in,2025-01-06,2025-01-05
+E11595,Contract signed,2024-12-08,2024-12-07
+E11595,IT equipment ready,2024-12-11,2024-12-09
+E11595,Payroll details complete,2024-12-18,2024-12-15
+E11595,Mandatory training complete,2025-01-10,2025-01-09
+E11595,30-day check-in,2025-01-10,2025-01-09
+E11602,Contract signed,2024-12-31,2024-12-31
+E11602,IT equipment ready,2025-01-03,2025-01-03
+E11602,Payroll details complete,2025-01-10,2025-01-10
+E11602,Mandatory training complete,2025-02-02,2025-01-30
+E11602,30-day check-in,2025-02-02,2025-01-31
+E11603,Contract signed,2025-01-26,2025-01-24
+E11603,IT equipment ready,2025-01-29,2025-01-26
+E11603,Payroll details complete,2025-02-05,2025-02-03
+E11603,Mandatory training complete,2025-02-28,2025-02-25
+E11603,30-day check-in,2025-02-28,2025-02-25
+E11604,Contract signed,2025-01-02,2024-12-31
+E11604,IT equipment ready,2025-01-05,2025-01-03
+E11604,Payroll details complete,2025-01-12,2025-01-12
+E11604,Mandatory training complete,2025-02-04,2025-02-02
+E11604,30-day check-in,2025-02-04,2025-02-01
+E11605,Contract signed,2025-01-28,2025-01-26
+E11605,IT equipment ready,2025-01-31,2025-01-30
+E11605,Payroll details complete,2025-02-07,2025-02-06
+E11605,Mandatory training complete,2025-03-02,2025-02-27
+E11605,30-day check-in,2025-03-02,2025-02-27
+E11606,Contract signed,2025-01-02,2024-12-30
+E11606,IT equipment ready,2025-01-05,2025-01-05
+E11606,Payroll details complete,2025-01-12,2025-01-10
+E11606,Mandatory training complete,2025-02-04,2025-02-03
+E11606,30-day check-in,2025-02-04,2025-02-04
+E11607,Contract signed,2024-12-29,2024-12-28
+E11607,IT equipment ready,2025-01-01,2024-12-31
+E11607,Payroll details complete,2025-01-08,2025-01-06
+E11607,Mandatory training complete,2025-01-31,2025-01-28
+E11607,30-day check-in,2025-01-31,2025-01-28
+E11608,Contract signed,2025-01-06,
+E11608,IT equipment ready,2025-01-09,2025-01-08
+E11608,Payroll details complete,2025-01-16,2025-01-14
+E11608,Mandatory training complete,2025-02-08,2025-02-07
+E11608,30-day check-in,2025-02-08,2025-02-07
+E11609,Contract signed,2025-01-25,2025-01-22
+E11609,IT equipment ready,2025-01-28,2025-01-28
+E11609,Payroll details complete,2025-02-04,2025-02-04
+E11609,Mandatory training complete,2025-02-27,2025-02-26
+E11609,30-day check-in,2025-02-27,2025-02-26
+E11610,Contract signed,2025-01-13,2025-01-11
+E11610,IT equipment ready,2025-01-16,2025-01-13
+E11610,Payroll details complete,2025-01-23,2025-01-20
+E11610,Mandatory training complete,2025-02-15,2025-02-15
+E11610,30-day check-in,2025-02-15,
+E11611,Contract signed,2025-01-13,2025-01-11
+E11611,IT equipment ready,2025-01-16,2025-01-16
+E11611,Payroll details complete,2025-01-23,2025-01-23
+E11611,Mandatory training complete,2025-02-15,2025-02-15
+E11611,30-day check-in,2025-02-15,2025-02-12
+E11615,Contract signed,2025-02-23,2025-02-22
+E11615,IT equipment ready,2025-02-26,2025-02-25
+E11615,Payroll details complete,2025-03-05,2025-03-02
+E11615,Mandatory training complete,2025-03-28,2025-03-26
+E11615,30-day check-in,2025-03-28,2025-03-27
+E11616,Contract signed,2025-02-11,2025-02-08
+E11616,IT equipment ready,2025-02-14,2025-02-12
+E11616,Payroll details complete,2025-02-21,2025-02-20
+E11616,Mandatory training complete,2025-03-16,2025-03-16
+E11616,30-day check-in,2025-03-16,2025-03-16
+E11617,Contract signed,2025-02-15,2025-02-12
+E11617,IT equipment ready,2025-02-18,2025-02-18
+E11617,Payroll details complete,2025-02-25,2025-02-24
+E11617,Mandatory training complete,2025-03-20,2025-03-18
+E11617,30-day check-in,2025-03-20,2025-03-19
+E11618,Contract signed,2025-02-25,2025-02-24
+E11618,IT equipment ready,2025-02-28,2025-02-27
+E11618,Payroll details complete,2025-03-07,2025-03-06
+E11618,Mandatory training complete,2025-03-30,
+E11618,30-day check-in,2025-03-30,
+E11619,Contract signed,2025-02-21,2025-02-21
+E11619,IT equipment ready,2025-02-24,2025-02-21
+E11619,Payroll details complete,2025-03-03,2025-03-01
+E11619,Mandatory training complete,2025-03-26,2025-03-26
+E11619,30-day check-in,2025-03-26,2025-03-23
+E11620,Contract signed,2025-02-03,2025-02-01
+E11620,IT equipment ready,2025-02-06,2025-02-05
+E11620,Payroll details complete,2025-02-13,2025-02-12
+E11620,Mandatory training complete,2025-03-08,2025-03-08
+E11620,30-day check-in,2025-03-08,2025-03-08
+E11621,Contract signed,2025-02-23,2025-02-21
+E11621,IT equipment ready,2025-02-26,2025-02-25
+E11621,Payroll details complete,2025-03-05,2025-03-03
+E11621,Mandatory training complete,2025-03-28,2025-03-27
+E11621,30-day check-in,2025-03-28,2025-03-26
+E11622,Contract signed,2025-02-22,2025-02-21
+E11622,IT equipment ready,2025-02-25,2025-02-23
+E11622,Payroll details complete,2025-03-04,2025-03-03
+E11622,Mandatory training complete,2025-03-27,2025-03-25
+E11622,30-day check-in,2025-03-27,2025-03-27
+E11623,Contract signed,2025-01-29,2025-01-27
+E11623,IT equipment ready,2025-02-01,
+E11623,Payroll details complete,2025-02-08,2025-02-08
+E11623,Mandatory training complete,2025-03-03,2025-02-28
+E11623,30-day check-in,2025-03-03,2025-03-01
+E11624,Contract signed,2025-02-13,2025-02-10
+E11624,IT equipment ready,2025-02-16,2025-02-13
+E11624,Payroll details complete,2025-02-23,2025-02-21
+E11624,Mandatory training complete,2025-03-18,2025-03-16
+E11624,30-day check-in,2025-03-18,2025-03-15
+E11630,Contract signed,2025-03-07,2025-03-06
+E11630,IT equipment ready,2025-03-10,
+E11630,Payroll details complete,2025-03-17,2025-03-15
+E11630,Mandatory training complete,2025-04-09,2025-04-06
+E11630,30-day check-in,2025-04-09,
+E11631,Contract signed,2025-03-17,2025-03-16
+E11631,IT equipment ready,2025-03-20,2025-03-17
+E11631,Payroll details complete,2025-03-27,2025-03-25
+E11631,Mandatory training complete,2025-04-19,2025-04-19
+E11631,30-day check-in,2025-04-19,
+E11632,Contract signed,2025-03-01,
+E11632,IT equipment ready,2025-03-04,2025-03-02
+E11632,Payroll details complete,2025-03-11,2025-03-09
+E11632,Mandatory training complete,2025-04-03,2025-04-02
+E11632,30-day check-in,2025-04-03,2025-04-01
+E11633,Contract signed,2025-03-24,2025-03-22
+E11633,IT equipment ready,2025-03-27,2025-03-27
+E11633,Payroll details complete,2025-04-03,2025-04-01
+E11633,Mandatory training complete,2025-04-26,2025-04-25
+E11633,30-day check-in,2025-04-26,2025-04-26
+E11634,Contract signed,2025-03-15,2025-03-14
+E11634,IT equipment ready,2025-03-18,2025-03-16
+E11634,Payroll details complete,2025-03-25,2025-03-24
+E11634,Mandatory training complete,2025-04-17,2025-04-15
+E11634,30-day check-in,2025-04-17,2025-04-16
+E11635,Contract signed,2025-02-26,2025-02-23
+E11635,IT equipment ready,2025-03-01,2025-02-27
+E11635,Payroll details complete,2025-03-08,2025-03-05
+E11635,Mandatory training complete,2025-03-31,2025-03-29
+E11635,30-day check-in,2025-03-31,2025-03-29
+E11636,Contract signed,2025-03-03,2025-03-03
+E11636,IT equipment ready,2025-03-06,2025-03-05
+E11636,Payroll details complete,2025-03-13,2025-03-10
+E11636,Mandatory training complete,2025-04-05,2025-04-05
+E11636,30-day check-in,2025-04-05,2025-04-02
+E11637,Contract signed,2025-03-04,2025-03-01
+E11637,IT equipment ready,2025-03-07,2025-03-06
+E11637,Payroll details complete,2025-03-14,2025-03-13
+E11637,Mandatory training complete,2025-04-06,2025-04-04
+E11637,30-day check-in,2025-04-06,2025-04-06
+E11640,Contract signed,2025-04-25,2025-04-24
+E11640,IT equipment ready,2025-04-28,2025-04-25
+E11640,Payroll details complete,2025-05-05,2025-05-05
+E11640,Mandatory training complete,2025-05-28,2025-05-28
+E11640,30-day check-in,2025-05-28,2025-05-25
+E11641,Contract signed,2025-04-17,2025-04-14
+E11641,IT equipment ready,2025-04-20,2025-04-19
+E11641,Payroll details complete,2025-04-27,2025-04-24
+E11641,Mandatory training complete,2025-05-20,2025-05-19
+E11641,30-day check-in,2025-05-20,2025-05-20
+E11642,Contract signed,2025-04-27,2025-04-26
+E11642,IT equipment ready,2025-04-30,2025-04-27
+E11642,Payroll details complete,2025-05-07,2025-05-04
+E11642,Mandatory training complete,2025-05-30,2025-05-28
+E11642,30-day check-in,2025-05-30,2025-06-18
+E11643,Contract signed,2025-03-31,2025-03-29
+E11643,IT equipment ready,2025-04-03,2025-03-31
+E11643,Payroll details complete,2025-04-10,2025-04-07
+E11643,Mandatory training complete,2025-05-03,2025-05-03
+E11643,30-day check-in,2025-05-03,2025-05-02
+E11644,Contract signed,2025-04-07,2025-04-07
+E11644,IT equipment ready,2025-04-10,2025-04-09
+E11644,Payroll details complete,2025-04-17,2025-04-15
+E11644,Mandatory training complete,2025-05-10,2025-05-10
+E11644,30-day check-in,2025-05-10,2025-05-08
+E11645,Contract signed,2025-04-20,2025-04-20
+E11645,IT equipment ready,2025-04-23,2025-04-21
+E11645,Payroll details complete,2025-04-30,2025-04-30
+E11645,Mandatory training complete,2025-05-23,2025-05-20
+E11645,30-day check-in,2025-05-23,2025-05-20
+E11646,Contract signed,2025-04-27,2025-04-24
+E11646,IT equipment ready,2025-04-30,2025-04-29
+E11646,Payroll details complete,2025-05-07,2025-05-04
+E11646,Mandatory training complete,2025-05-30,2025-05-30
+E11646,30-day check-in,2025-05-30,2025-05-27
+E11647,Contract signed,2025-04-06,2025-04-06
+E11647,IT equipment ready,2025-04-09,2025-04-07
+E11647,Payroll details complete,2025-04-16,2025-04-13
+E11647,Mandatory training complete,2025-05-09,2025-05-07
+E11647,30-day check-in,2025-05-09,2025-05-06
+E10171,Contract signed,2025-04-14,2025-04-14
+E10171,IT equipment ready,2025-04-17,2025-04-17
+E10171,Payroll details complete,2025-04-24,2025-04-24
+E10171,Mandatory training complete,2025-05-17,2025-05-14
+E10171,30-day check-in,2025-05-17,2025-05-17
+E11659,Contract signed,2025-05-22,2025-05-21
+E11659,IT equipment ready,2025-05-25,2025-05-23
+E11659,Payroll details complete,2025-06-01,2025-05-31
+E11659,Mandatory training complete,2025-06-24,2025-06-22
+E11659,30-day check-in,2025-06-24,2025-06-21
+E11660,Contract signed,2025-04-29,2025-04-29
+E11660,IT equipment ready,2025-05-02,2025-05-02
+E11660,Payroll details complete,2025-05-09,2025-05-09
+E11660,Mandatory training complete,2025-06-01,2025-06-01
+E11660,30-day check-in,2025-06-01,2025-05-29
+E11661,Contract signed,2025-05-21,2025-05-19
+E11661,IT equipment ready,2025-05-24,2025-05-23
+E11661,Payroll details complete,2025-05-31,2025-05-29
+E11661,Mandatory training complete,2025-06-23,2025-06-20
+E11661,30-day check-in,2025-06-23,2025-06-23
+E11662,Contract signed,2025-05-08,2025-05-05
+E11662,IT equipment ready,2025-05-11,2025-05-08
+E11662,Payroll details complete,2025-05-18,2025-05-18
+E11662,Mandatory training complete,2025-06-10,2025-06-08
+E11662,30-day check-in,2025-06-10,2025-06-07
+E11663,Contract signed,2025-05-27,2025-05-25
+E11663,IT equipment ready,2025-05-30,2025-05-29
+E11663,Payroll details complete,2025-06-06,2025-06-06
+E11663,Mandatory training complete,2025-06-29,2025-06-28
+E11663,30-day check-in,2025-06-29,2025-06-27
+E11664,Contract signed,2025-05-04,2025-05-02
+E11664,IT equipment ready,2025-05-07,2025-05-06
+E11664,Payroll details complete,2025-05-14,2025-05-11
+E11664,Mandatory training complete,2025-06-06,2025-06-05
+E11664,30-day check-in,2025-06-06,2025-06-03
+E11665,Contract signed,2025-05-24,2025-05-23
+E11665,IT equipment ready,2025-05-27,2025-05-26
+E11665,Payroll details complete,2025-06-03,2025-05-31
+E11665,Mandatory training complete,2025-06-26,2025-06-25
+E11665,30-day check-in,2025-06-26,2025-06-23
+E11666,Contract signed,2025-04-29,2025-04-28
+E11666,IT equipment ready,2025-05-02,2025-04-29
+E11666,Payroll details complete,2025-05-09,2025-05-07
+E11666,Mandatory training complete,2025-06-01,2025-06-01
+E11666,30-day check-in,2025-06-01,2025-05-30
+E11667,Contract signed,2025-05-27,2025-05-24
+E11667,IT equipment ready,2025-05-30,
+E11667,Payroll details complete,2025-06-06,2025-06-03
+E11667,Mandatory training complete,2025-06-29,2025-06-27
+E11667,30-day check-in,2025-06-29,2025-06-26
+E11668,Contract signed,2025-04-30,2025-04-27
+E11668,IT equipment ready,2025-05-03,2025-04-30
+E11668,Payroll details complete,2025-05-10,2025-05-10
+E11668,Mandatory training complete,2025-06-02,2025-05-30
+E11668,30-day check-in,2025-06-02,2025-05-31
+E11669,Contract signed,2025-05-13,2025-05-10
+E11669,IT equipment ready,2025-05-16,2025-05-13
+E11669,Payroll details complete,2025-05-23,2025-05-23
+E11669,Mandatory training complete,2025-06-15,
+E11669,30-day check-in,2025-06-15,
+E11670,Contract signed,2025-05-25,2025-05-22
+E11670,IT equipment ready,2025-05-28,2025-05-25
+E11670,Payroll details complete,2025-06-04,2025-06-01
+E11670,Mandatory training complete,2025-06-27,2025-06-26
+E11670,30-day check-in,2025-06-27,2025-06-25
+E11671,Contract signed,2025-05-26,2025-05-25
+E11671,IT equipment ready,2025-05-29,2025-05-26
+E11671,Payroll details complete,2025-06-05,2025-06-03
+E11671,Mandatory training complete,2025-06-28,2025-06-25
+E11671,30-day check-in,2025-06-28,2025-06-28
+E11672,Contract signed,2025-05-16,2025-05-16
+E11672,IT equipment ready,2025-05-19,2025-05-17
+E11672,Payroll details complete,2025-05-26,2025-05-23
+E11672,Mandatory training complete,2025-06-18,2025-06-17
+E11672,30-day check-in,2025-06-18,2025-06-15
+E11673,Contract signed,2025-05-12,2025-05-11
+E11673,IT equipment ready,2025-05-15,2025-05-12
+E11673,Payroll details complete,2025-05-22,2025-05-19
+E11673,Mandatory training complete,2025-06-14,2025-06-12
+E11673,30-day check-in,2025-06-14,2025-06-14
+E11674,Contract signed,2025-05-09,2025-05-06
+E11674,IT equipment ready,2025-05-12,2025-05-09
+E11674,Payroll details complete,2025-05-19,2025-05-18
+E11674,Mandatory training complete,2025-06-11,2025-06-09
+E11674,30-day check-in,2025-06-11,2025-06-09
+E11675,Contract signed,2025-05-17,2025-05-16
+E11675,IT equipment ready,2025-05-20,2025-05-17
+E11675,Payroll details complete,2025-05-27,2025-05-27
+E11675,Mandatory training complete,2025-06-19,2025-06-17
+E11675,30-day check-in,2025-06-19,2025-06-16
+E11682,Contract signed,2025-06-25,2025-06-22
+E11682,IT equipment ready,2025-06-28,2025-06-27
+E11682,Payroll details complete,2025-07-05,2025-07-03
+E11682,Mandatory training complete,2025-07-28,2025-07-27
+E11682,30-day check-in,2025-07-28,2025-07-25
+E11683,Contract signed,2025-06-27,2025-06-27
+E11683,IT equipment ready,2025-06-30,2025-06-27
+E11683,Payroll details complete,2025-07-07,2025-07-06
+E11683,Mandatory training complete,2025-07-30,2025-07-29
+E11683,30-day check-in,2025-07-30,2025-07-28
+E11684,Contract signed,2025-06-25,2025-06-25
+E11684,IT equipment ready,2025-06-28,2025-06-27
+E11684,Payroll details complete,2025-07-05,2025-07-03
+E11684,Mandatory training complete,2025-07-28,2025-07-26
+E11684,30-day check-in,2025-07-28,2025-07-26
+E11685,Contract signed,2025-05-30,2025-05-30
+E11685,IT equipment ready,2025-06-02,2025-06-01
+E11685,Payroll details complete,2025-06-09,2025-06-08
+E11685,Mandatory training complete,2025-07-02,2025-06-30
+E11685,30-day check-in,2025-07-02,2025-07-02
+E11686,Contract signed,2025-06-21,2025-06-20
+E11686,IT equipment ready,2025-06-24,2025-06-23
+E11686,Payroll details complete,2025-07-01,2025-06-29
+E11686,Mandatory training complete,2025-07-24,2025-07-24
+E11686,30-day check-in,2025-07-24,2025-07-22
+E11687,Contract signed,2025-05-29,2025-05-29
+E11687,IT equipment ready,2025-06-01,2025-05-30
+E11687,Payroll details complete,2025-06-08,2025-06-05
+E11687,Mandatory training complete,2025-07-01,2025-06-28
+E11687,30-day check-in,2025-07-01,2025-06-28
+E11688,Contract signed,2025-06-21,2025-06-20
+E11688,IT equipment ready,2025-06-24,2025-06-23
+E11688,Payroll details complete,2025-07-01,2025-06-28
+E11688,Mandatory training complete,2025-07-24,2025-07-23
+E11688,30-day check-in,2025-07-24,2025-07-23
+E11689,Contract signed,2025-06-11,2025-06-09
+E11689,IT equipment ready,2025-06-14,2025-06-11
+E11689,Payroll details complete,2025-06-21,2025-06-18
+E11689,Mandatory training complete,2025-07-14,2025-07-11
+E11689,30-day check-in,2025-07-14,2025-07-14
+E11690,Contract signed,2025-05-29,2025-05-28
+E11690,IT equipment ready,2025-06-01,2025-06-01
+E11690,Payroll details complete,2025-06-08,2025-06-05
+E11690,Mandatory training complete,2025-07-01,2025-07-01
+E11690,30-day check-in,2025-07-01,2025-06-30
+E11691,Contract signed,2025-06-17,2025-06-14
+E11691,IT equipment ready,2025-06-20,2025-06-19
+E11691,Payroll details complete,2025-06-27,2025-06-27
+E11691,Mandatory training complete,2025-07-20,2025-07-17
+E11691,30-day check-in,2025-07-20,2025-07-18
+E11700,Contract signed,2025-07-12,2025-07-10
+E11700,IT equipment ready,2025-07-15,2025-07-12
+E11700,Payroll details complete,2025-07-22,2025-07-21
+E11700,Mandatory training complete,2025-08-14,2025-08-14
+E11700,30-day check-in,2025-08-14,2025-08-12
+E11701,Contract signed,2025-07-14,2025-07-14
+E11701,IT equipment ready,2025-07-17,2025-07-17
+E11701,Payroll details complete,2025-07-24,2025-07-21
+E11701,Mandatory training complete,2025-08-16,2025-08-15
+E11701,30-day check-in,2025-08-16,2025-08-16
+E11702,Contract signed,2025-07-16,2025-07-16
+E11702,IT equipment ready,2025-07-19,2025-07-18
+E11702,Payroll details complete,2025-07-26,2025-08-08
+E11702,Mandatory training complete,2025-08-18,2025-08-16
+E11702,30-day check-in,2025-08-18,2025-08-15
+E11703,Contract signed,2025-07-12,2025-07-12
+E11703,IT equipment ready,2025-07-15,2025-07-12
+E11703,Payroll details complete,2025-07-22,2025-07-21
+E11703,Mandatory training complete,2025-08-14,2025-08-14
+E11703,30-day check-in,2025-08-14,2025-08-12
+E11704,Contract signed,2025-07-11,2025-07-10
+E11704,IT equipment ready,2025-07-14,2025-07-13
+E11704,Payroll details complete,2025-07-21,2025-07-19
+E11704,Mandatory training complete,2025-08-13,2025-08-10
+E11704,30-day check-in,2025-08-13,2025-08-12
+E11705,Contract signed,2025-07-11,2025-07-11
+E11705,IT equipment ready,2025-07-14,2025-07-12
+E11705,Payroll details complete,2025-07-21,2025-07-21
+E11705,Mandatory training complete,2025-08-13,2025-08-11
+E11705,30-day check-in,2025-08-13,2025-08-12
+E11706,Contract signed,2025-07-10,2025-07-07
+E11706,IT equipment ready,2025-07-13,2025-07-10
+E11706,Payroll details complete,2025-07-20,2025-07-18
+E11706,Mandatory training complete,2025-08-12,2025-08-10
+E11706,30-day check-in,2025-08-12,2025-08-11
+E11707,Contract signed,2025-07-03,2025-07-01
+E11707,IT equipment ready,2025-07-06,2025-07-05
+E11707,Payroll details complete,2025-07-13,2025-07-13
+E11707,Mandatory training complete,2025-08-05,2025-08-05
+E11707,30-day check-in,2025-08-05,2025-08-04
+E11716,Contract signed,2025-08-23,2025-08-21
+E11716,IT equipment ready,2025-08-26,2025-08-26
+E11716,Payroll details complete,2025-09-02,2025-09-02
+E11716,Mandatory training complete,2025-09-25,2025-09-25
+E11716,30-day check-in,2025-09-25,2025-09-24
+E11717,Contract signed,2025-08-26,2025-08-24
+E11717,IT equipment ready,2025-08-29,2025-08-28
+E11717,Payroll details complete,2025-09-05,2025-09-05
+E11717,Mandatory training complete,2025-09-28,2025-09-25
+E11717,30-day check-in,2025-09-28,2025-09-26
+E10057,Contract signed,2025-08-19,2025-08-16
+E10057,IT equipment ready,2025-08-22,2025-08-22
+E10057,Payroll details complete,2025-08-29,2025-08-29
+E10057,Mandatory training complete,2025-09-21,2025-09-19
+E10057,30-day check-in,2025-09-21,2025-09-19
+E11718,Contract signed,2025-08-19,
+E11718,IT equipment ready,2025-08-22,2025-08-22
+E11718,Payroll details complete,2025-08-29,2025-08-27
+E11718,Mandatory training complete,2025-09-21,2025-09-19
+E11718,30-day check-in,2025-09-21,
+E11719,Contract signed,2025-08-05,2025-08-03
+E11719,IT equipment ready,2025-08-08,2025-08-06
+E11719,Payroll details complete,2025-08-15,2025-08-12
+E11719,Mandatory training complete,2025-09-07,2025-09-04
+E11719,30-day check-in,2025-09-07,2025-09-06
+E10130,Contract signed,2025-08-28,2025-08-25
+E10130,IT equipment ready,2025-08-31,2025-08-29
+E10130,Payroll details complete,2025-09-07,2025-09-06
+E10130,Mandatory training complete,2025-09-30,2025-09-29
+E10130,30-day check-in,2025-09-30,2025-09-27
+E11720,Contract signed,2025-08-01,2025-07-31
+E11720,IT equipment ready,2025-08-04,2025-08-02
+E11720,Payroll details complete,2025-08-11,2025-08-08
+E11720,Mandatory training complete,2025-09-03,2025-09-01
+E11720,30-day check-in,2025-09-03,2025-08-31
+E11721,Contract signed,2025-08-10,2025-08-09
+E11721,IT equipment ready,2025-08-13,2025-08-12
+E11721,Payroll details complete,2025-08-20,2025-08-19
+E11721,Mandatory training complete,2025-09-12,2025-09-11
+E11721,30-day check-in,2025-09-12,2025-09-09
+E11722,Contract signed,2025-08-20,2025-08-17
+E11722,IT equipment ready,2025-08-23,2025-08-20
+E11722,Payroll details complete,2025-08-30,2025-08-29
+E11722,Mandatory training complete,2025-09-22,2025-09-20
+E11722,30-day check-in,2025-09-22,2025-09-20
+E11727,Contract signed,2025-08-30,2025-08-27
+E11727,IT equipment ready,2025-09-02,2025-08-30
+E11727,Payroll details complete,2025-09-09,2025-09-07
+E11727,Mandatory training complete,2025-10-02,2025-09-30
+E11727,30-day check-in,2025-10-02,
+E11728,Contract signed,2025-09-24,2025-09-23
+E11728,IT equipment ready,2025-09-27,2025-09-25
+E11728,Payroll details complete,2025-10-04,2025-10-01
+E11728,Mandatory training complete,2025-10-27,
+E11728,30-day check-in,2025-10-27,
+E11729,Contract signed,2025-09-15,2025-09-12
+E11729,IT equipment ready,2025-09-18,2025-09-18
+E11729,Payroll details complete,2025-09-25,2025-09-24
+E11729,Mandatory training complete,2025-10-18,2025-10-18
+E11729,30-day check-in,2025-10-18,2025-10-16
+E11730,Contract signed,2025-09-02,2025-09-01
+E11730,IT equipment ready,2025-09-05,2025-09-03
+E11730,Payroll details complete,2025-09-12,2025-09-10
+E11730,Mandatory training complete,2025-10-05,2025-10-03
+E11730,30-day check-in,2025-10-05,2025-10-03
+E11731,Contract signed,2025-09-02,2025-09-02
+E11731,IT equipment ready,2025-09-05,2025-09-05
+E11731,Payroll details complete,2025-09-12,2025-09-11
+E11731,Mandatory training complete,2025-10-05,2025-10-04
+E11731,30-day check-in,2025-10-05,2025-10-04
+E11732,Contract signed,2025-09-14,2025-09-11
+E11732,IT equipment ready,2025-09-17,2025-09-16
+E11732,Payroll details complete,2025-09-24,2025-09-22
+E11732,Mandatory training complete,2025-10-17,2025-10-16
+E11732,30-day check-in,2025-10-17,2025-10-14
+E11733,Contract signed,2025-09-20,2025-09-17
+E11733,IT equipment ready,2025-09-23,2025-09-22
+E11733,Payroll details complete,2025-09-30,2025-09-27
+E11733,Mandatory training complete,2025-10-23,2025-10-23
+E11733,30-day check-in,2025-10-23,2025-10-23
+E11734,Contract signed,2025-09-21,2025-09-20
+E11734,IT equipment ready,2025-09-24,2025-09-22
+E11734,Payroll details complete,2025-10-01,2025-09-29
+E11734,Mandatory training complete,2025-10-24,2025-10-24
+E11734,30-day check-in,2025-10-24,2025-10-22
+E11735,Contract signed,2025-09-27,2025-09-24
+E11735,IT equipment ready,2025-09-30,2025-09-28
+E11735,Payroll details complete,2025-10-07,2025-10-04
+E11735,Mandatory training complete,2025-10-30,2025-10-30
+E11735,30-day check-in,2025-10-30,2025-10-27
+E11736,Contract signed,2025-09-12,2025-09-11
+E11736,IT equipment ready,2025-09-15,2025-09-14
+E11736,Payroll details complete,2025-09-22,2025-09-21
+E11736,Mandatory training complete,2025-10-15,2025-10-14
+E11736,30-day check-in,2025-10-15,
+E11737,Contract signed,2025-08-30,2025-08-29
+E11737,IT equipment ready,2025-09-02,2025-08-30
+E11737,Payroll details complete,2025-09-09,2025-09-12
+E11737,Mandatory training complete,2025-10-02,2025-10-02
+E11737,30-day check-in,2025-10-02,2025-09-30
+E11738,Contract signed,2025-08-29,2025-08-26
+E11738,IT equipment ready,2025-09-01,2025-09-01
+E11738,Payroll details complete,2025-09-08,2025-09-08
+E11738,Mandatory training complete,2025-10-01,2025-10-01
+E11738,30-day check-in,2025-10-01,2025-09-29
+E11739,Contract signed,2025-09-02,2025-09-01
+E11739,IT equipment ready,2025-09-05,2025-09-02
+E11739,Payroll details complete,2025-09-12,2025-09-09
+E11739,Mandatory training complete,2025-10-05,2025-10-05
+E11739,30-day check-in,2025-10-05,2025-10-05
+E11740,Contract signed,2025-09-22,2025-09-21
+E11740,IT equipment ready,2025-09-25,2025-09-23
+E11740,Payroll details complete,2025-10-02,2025-09-29
+E11740,Mandatory training complete,2025-10-25,2025-10-25
+E11740,30-day check-in,2025-10-25,2025-10-25
+E11741,Contract signed,2025-09-03,2025-09-02
+E11741,IT equipment ready,2025-09-06,2025-09-05
+E11741,Payroll details complete,2025-09-13,2025-09-11
+E11741,Mandatory training complete,2025-10-06,2025-10-05
+E11741,30-day check-in,2025-10-06,2025-10-03
+E11742,Contract signed,2025-09-07,2025-09-07
+E11742,IT equipment ready,2025-09-10,2025-09-09
+E11742,Payroll details complete,2025-09-17,2025-09-17
+E11742,Mandatory training complete,2025-10-10,2025-10-07
+E11742,30-day check-in,2025-10-10,2025-10-07
+E11743,Contract signed,2025-08-29,2025-08-26
+E11743,IT equipment ready,2025-09-01,2025-08-29
+E11743,Payroll details complete,2025-09-08,2025-09-05
+E11743,Mandatory training complete,2025-10-01,2025-09-30
+E11743,30-day check-in,2025-10-01,2025-09-30
+E11750,Contract signed,2025-10-10,2025-10-09
+E11750,IT equipment ready,2025-10-13,2025-10-12
+E11750,Payroll details complete,2025-10-20,2025-10-19
+E11750,Mandatory training complete,2025-11-12,2025-11-10
+E11750,30-day check-in,2025-11-12,2025-11-09
+E11751,Contract signed,2025-10-08,2025-10-05
+E11751,IT equipment ready,2025-10-11,2025-10-09
+E11751,Payroll details complete,2025-10-18,2025-10-17
+E11751,Mandatory training complete,2025-11-10,2025-11-10
+E11751,30-day check-in,2025-11-10,2025-11-09
+E11752,Contract signed,2025-10-19,2025-10-16
+E11752,IT equipment ready,2025-10-22,2025-10-20
+E11752,Payroll details complete,2025-10-29,2025-10-29
+E11752,Mandatory training complete,2025-11-21,2025-11-21
+E11752,30-day check-in,2025-11-21,2025-11-21
+E11753,Contract signed,2025-10-19,
+E11753,IT equipment ready,2025-10-22,2025-10-21
+E11753,Payroll details complete,2025-10-29,2025-10-29
+E11753,Mandatory training complete,2025-11-21,2025-11-18
+E11753,30-day check-in,2025-11-21,2025-11-19
+E11754,Contract signed,2025-09-29,2025-09-28
+E11754,IT equipment ready,2025-10-02,2025-09-30
+E11754,Payroll details complete,2025-10-09,2025-10-07
+E11754,Mandatory training complete,2025-11-01,2025-10-29
+E11754,30-day check-in,2025-11-01,2025-10-29
+E11755,Contract signed,2025-10-23,2025-10-22
+E11755,IT equipment ready,2025-10-26,2025-10-26
+E11755,Payroll details complete,2025-11-02,2025-10-31
+E11755,Mandatory training complete,2025-11-25,2025-11-23
+E11755,30-day check-in,2025-11-25,2025-11-22
+E11756,Contract signed,2025-10-23,2025-10-22
+E11756,IT equipment ready,2025-10-26,2025-10-26
+E11756,Payroll details complete,2025-11-02,2025-10-31
+E11756,Mandatory training complete,2025-11-25,2025-11-23
+E11756,30-day check-in,2025-11-25,2025-11-25
+E11757,Contract signed,2025-10-08,2025-10-07
+E11757,IT equipment ready,2025-10-11,
+E11757,Payroll details complete,2025-10-18,2025-10-18
+E11757,Mandatory training complete,2025-11-10,2025-11-09
+E11757,30-day check-in,2025-11-10,2025-11-08
+E11758,Contract signed,2025-10-25,2025-10-25
+E11758,IT equipment ready,2025-10-28,2025-10-27
+E11758,Payroll details complete,2025-11-04,2025-11-04
+E11758,Mandatory training complete,2025-11-27,2025-11-27
+E11758,30-day check-in,2025-11-27,
+E11759,Contract signed,2025-10-19,2025-10-19
+E11759,IT equipment ready,2025-10-22,2025-10-20
+E11759,Payroll details complete,2025-10-29,2025-10-26
+E11759,Mandatory training complete,2025-11-21,2025-11-20
+E11759,30-day check-in,2025-11-21,2025-11-18
+E11760,Contract signed,2025-10-27,2025-10-27
+E11760,IT equipment ready,2025-10-30,2025-10-29
+E11760,Payroll details complete,2025-11-06,2025-11-05
+E11760,Mandatory training complete,2025-11-29,2025-11-28
+E11760,30-day check-in,2025-11-29,2025-11-26
+E11766,Contract signed,2025-10-11,2025-10-11
+E11766,IT equipment ready,2025-10-14,2025-10-14
+E11766,Payroll details complete,2025-10-21,2025-10-21
+E11766,Mandatory training complete,2025-11-13,2025-11-13
+E11766,30-day check-in,2025-11-13,2025-11-13
+E11767,Contract signed,2025-10-12,2025-10-10
+E11767,IT equipment ready,2025-10-15,2025-10-14
+E11767,Payroll details complete,2025-10-22,2025-10-21
+E11767,Mandatory training complete,2025-11-14,2025-11-11
+E11767,30-day check-in,2025-11-14,2025-11-13
+E11768,Contract signed,2025-10-04,2025-10-02
+E11768,IT equipment ready,2025-10-07,2025-10-07
+E11768,Payroll details complete,2025-10-14,2025-10-11
+E11768,Mandatory training complete,2025-11-06,2025-11-03
+E11768,30-day check-in,2025-11-06,2025-11-05
+E11769,Contract signed,2025-10-07,2025-10-06
+E11769,IT equipment ready,2025-10-10,
+E11769,Payroll details complete,2025-10-17,2025-10-14
+E11769,Mandatory training complete,2025-11-09,2025-11-09
+E11769,30-day check-in,2025-11-09,2025-11-07
+E11770,Contract signed,2025-11-06,2025-11-05
+E11770,IT equipment ready,2025-11-09,2025-11-19
+E11770,Payroll details complete,2025-11-16,2025-11-16
+E11770,Mandatory training complete,2025-12-09,2025-12-06
+E11770,30-day check-in,2025-12-09,2025-12-07
+E11771,Contract signed,2025-10-10,2025-10-08
+E11771,IT equipment ready,2025-10-13,2025-10-10
+E11771,Payroll details complete,2025-10-20,2025-10-17
+E11771,Mandatory training complete,2025-11-12,2025-11-11
+E11771,30-day check-in,2025-11-12,2025-11-09
+E11772,Contract signed,2025-10-10,2025-10-07
+E11772,IT equipment ready,2025-10-13,2025-10-10
+E11772,Payroll details complete,2025-10-20,2025-10-18
+E11772,Mandatory training complete,2025-11-12,2025-11-12
+E11772,30-day check-in,2025-11-12,2025-11-11
+E11773,Contract signed,2025-10-23,2025-10-22
+E11773,IT equipment ready,2025-10-26,2025-10-26
+E11773,Payroll details complete,2025-11-02,2025-10-31
+E11773,Mandatory training complete,2025-11-25,2025-11-24
+E11773,30-day check-in,2025-11-25,
+E11774,Contract signed,2025-11-06,2025-11-04
+E11774,IT equipment ready,2025-11-09,2025-11-08
+E11774,Payroll details complete,2025-11-16,2025-11-15
+E11774,Mandatory training complete,2025-12-09,2025-12-08
+E11774,30-day check-in,2025-12-09,2025-12-08
+E11775,Contract signed,2025-10-15,2025-10-15
+E11775,IT equipment ready,2025-10-18,2025-10-18
+E11775,Payroll details complete,2025-10-25,2025-10-25
+E11775,Mandatory training complete,2025-11-17,2025-11-17
+E11775,30-day check-in,2025-11-17,2025-11-17
+E11776,Contract signed,2025-10-29,2025-11-01
+E11776,IT equipment ready,2025-11-01,2025-11-01
+E11776,Payroll details complete,2025-11-08,2025-11-07
+E11776,Mandatory training complete,2025-12-01,2025-12-01
+E11776,30-day check-in,2025-12-01,2025-11-29
+E11777,Contract signed,2025-10-07,2025-10-05
+E11777,IT equipment ready,2025-10-10,2025-10-10
+E11777,Payroll details complete,2025-10-17,2025-10-14
+E11777,Mandatory training complete,2025-11-09,2025-11-08
+E11777,30-day check-in,2025-11-09,2025-11-09
+E11778,Contract signed,2025-10-31,2025-10-31
+E11778,IT equipment ready,2025-11-03,2025-11-03
+E11778,Payroll details complete,2025-11-10,2025-11-08
+E11778,Mandatory training complete,2025-12-03,2025-11-30
+E11778,30-day check-in,2025-12-03,2025-11-30
+E11779,Contract signed,2025-10-21,2025-10-19
+E11779,IT equipment ready,2025-10-24,2025-10-24
+E11779,Payroll details complete,2025-10-31,2025-10-31
+E11779,Mandatory training complete,2025-11-23,2025-11-22
+E11779,30-day check-in,2025-11-23,2025-11-23
+E11780,Contract signed,2025-11-01,2025-10-31
+E11780,IT equipment ready,2025-11-04,2025-11-01
+E11780,Payroll details complete,2025-11-11,2025-11-11
+E11780,Mandatory training complete,2025-12-04,2025-12-02
+E11780,30-day check-in,2025-12-04,2025-12-02
+E11781,Contract signed,2025-10-10,2025-10-07
+E11781,IT equipment ready,2025-10-13,2025-10-10
+E11781,Payroll details complete,2025-10-20,2025-10-17
+E11781,Mandatory training complete,2025-11-12,2025-11-12
+E11781,30-day check-in,2025-11-12,2025-11-10
+E11782,Contract signed,2025-10-29,2025-10-29
+E11782,IT equipment ready,2025-11-01,2025-10-30
+E11782,Payroll details complete,2025-11-08,
+E11782,Mandatory training complete,2025-12-01,2025-11-30
+E11782,30-day check-in,2025-12-01,2025-12-01
+E11783,Contract signed,2025-11-01,2025-10-31
+E11783,IT equipment ready,2025-11-04,2025-11-04
+E11783,Payroll details complete,2025-11-11,2025-11-09
+E11783,Mandatory training complete,2025-12-04,2025-12-02
+E11783,30-day check-in,2025-12-04,2025-12-03
+E11784,Contract signed,2025-11-03,2025-11-02
+E11784,IT equipment ready,2025-11-06,2025-11-03
+E11784,Payroll details complete,2025-11-13,2025-11-13
+E11784,Mandatory training complete,2025-12-06,2025-12-04
+E11784,30-day check-in,2025-12-06,2025-12-06
+E11785,Contract signed,2025-10-22,2025-10-19
+E11785,IT equipment ready,2025-10-25,2025-10-22
+E11785,Payroll details complete,2025-11-01,2025-10-29
+E11785,Mandatory training complete,2025-11-24,2025-11-21
+E11785,30-day check-in,2025-11-24,2025-11-21
+E11786,Contract signed,2025-10-14,2025-10-12
+E11786,IT equipment ready,2025-10-17,2025-10-14
+E11786,Payroll details complete,2025-10-24,2025-10-24
+E11786,Mandatory training complete,2025-11-16,2025-11-14
+E11786,30-day check-in,2025-11-16,2025-11-13
+E11787,Contract signed,2025-10-27,2025-10-25
+E11787,IT equipment ready,2025-10-30,2025-10-29
+E11787,Payroll details complete,2025-11-06,2025-11-05
+E11787,Mandatory training complete,2025-11-29,2025-11-27
+E11787,30-day check-in,2025-11-29,
+E11788,Contract signed,2025-10-21,2025-10-21
+E11788,IT equipment ready,2025-10-24,2025-10-23
+E11788,Payroll details complete,2025-10-31,2025-10-29
+E11788,Mandatory training complete,2025-11-23,2025-11-20
+E11788,30-day check-in,2025-11-23,2025-11-22
+E11789,Contract signed,2025-10-17,2025-10-15
+E11789,IT equipment ready,2025-10-20,2025-10-17
+E11789,Payroll details complete,2025-10-27,2025-10-24
+E11789,Mandatory training complete,2025-11-19,2025-11-19
+E11789,30-day check-in,2025-11-19,2025-11-18
+E11790,Contract signed,2025-11-23,2025-11-23
+E11790,IT equipment ready,2025-11-26,2025-11-26
+E11790,Payroll details complete,2025-12-03,2025-12-01
+E11790,Mandatory training complete,2025-12-26,2025-12-26
+E11790,30-day check-in,2025-12-26,2025-12-25
+E11791,Contract signed,2025-11-27,2025-11-24
+E11791,IT equipment ready,2025-11-30,2025-11-28
+E11791,Payroll details complete,2025-12-07,2025-12-07
+E11791,Mandatory training complete,2025-12-30,
+E11791,30-day check-in,2025-12-30,
+E11792,Contract signed,2025-11-19,2025-11-18
+E11792,IT equipment ready,2025-11-22,2025-11-19
+E11792,Payroll details complete,2025-11-29,2025-11-29
+E11792,Mandatory training complete,2025-12-22,2025-12-22
+E11792,30-day check-in,2025-12-22,2025-12-22
+E10075,Contract signed,2025-11-06,2025-11-04
+E10075,IT equipment ready,2025-11-09,2025-11-06
+E10075,Payroll details complete,2025-11-16,2025-11-15
+E10075,Mandatory training complete,2025-12-09,2025-12-08
+E10075,30-day check-in,2025-12-09,2025-12-09
+E11793,Contract signed,2025-11-09,2025-11-06
+E11793,IT equipment ready,2025-11-12,2025-11-12
+E11793,Payroll details complete,2025-11-19,2025-11-17
+E11793,Mandatory training complete,2025-12-12,2025-12-12
+E11793,30-day check-in,2025-12-12,2025-12-16
+E11794,Contract signed,2025-11-06,2025-11-06
+E11794,IT equipment ready,2025-11-09,2025-11-07
+E11794,Payroll details complete,2025-11-16,2025-11-14
+E11794,Mandatory training complete,2025-12-09,2025-12-07
+E11794,30-day check-in,2025-12-09,2025-12-08
+E11795,Contract signed,2025-11-25,2025-11-23
+E11795,IT equipment ready,2025-11-28,2025-11-25
+E11795,Payroll details complete,2025-12-05,2025-12-02
+E11795,Mandatory training complete,2025-12-28,2025-12-26
+E11795,30-day check-in,2025-12-28,2025-12-26
+E10109,Contract signed,2025-12-09,2025-12-06
+E10109,IT equipment ready,2025-12-12,2025-12-11
+E10109,Payroll details complete,2025-12-19,2025-12-19
+E10109,Mandatory training complete,2026-01-11,2026-01-11
+E10109,30-day check-in,2026-01-11,2026-01-08
+E11804,Contract signed,2025-12-01,
+E11804,IT equipment ready,2025-12-04,2025-12-03
+E11804,Payroll details complete,2025-12-11,2025-12-08
+E11804,Mandatory training complete,2026-01-03,2026-01-01
+E11804,30-day check-in,2026-01-03,2026-01-02
+E11805,Contract signed,2025-12-20,2025-12-19
+E11805,IT equipment ready,2025-12-23,2025-12-22
+E11805,Payroll details complete,2025-12-30,2025-12-30
+E11805,Mandatory training complete,2026-01-22,2026-01-20
+E11805,30-day check-in,2026-01-22,2026-01-19
+E11806,Contract signed,2025-12-21,2025-12-18
+E11806,IT equipment ready,2025-12-24,2025-12-23
+E11806,Payroll details complete,2025-12-31,2025-12-30
+E11806,Mandatory training complete,2026-01-23,2026-01-20
+E11806,30-day check-in,2026-01-23,2026-01-21
+E11807,Contract signed,2025-12-22,2025-12-20
+E11807,IT equipment ready,2025-12-25,2025-12-23
+E11807,Payroll details complete,2026-01-01,2026-01-01
+E11807,Mandatory training complete,2026-01-24,
+E11807,30-day check-in,2026-01-24,
+E11808,Contract signed,2025-12-21,2025-12-19
+E11808,IT equipment ready,2025-12-24,2025-12-21
+E11808,Payroll details complete,2025-12-31,2025-12-28
+E11808,Mandatory training complete,2026-01-23,2026-01-22
+E11808,30-day check-in,2026-01-23,2026-01-23
+E11809,Contract signed,2025-11-28,2025-11-26
+E11809,IT equipment ready,2025-12-01,2025-11-29
+E11809,Payroll details complete,2025-12-08,2025-12-05
+E11809,Mandatory training complete,2025-12-31,2025-12-29
+E11809,30-day check-in,2025-12-31,2025-12-31
+E11810,Contract signed,2025-12-17,2025-12-14
+E11810,IT equipment ready,2025-12-20,2025-12-18
+E11810,Payroll details complete,2025-12-27,
+E11810,Mandatory training complete,2026-01-19,2026-01-16
+E11810,30-day check-in,2026-01-19,2026-01-17
+E11811,Contract signed,2025-12-24,2025-12-24
+E11811,IT equipment ready,2025-12-27,2025-12-24
+E11811,Payroll details complete,2026-01-03,2026-01-03
+E11811,Mandatory training complete,2026-01-26,2026-01-26
+E11811,30-day check-in,2026-01-26,2026-01-26
+E11812,Contract signed,2025-12-19,2025-12-19
+E11812,IT equipment ready,2025-12-22,2025-12-22
+E11812,Payroll details complete,2025-12-29,2025-12-26
+E11812,Mandatory training complete,2026-01-21,2026-01-19
+E11812,30-day check-in,2026-01-21,2026-01-19
+E10202,Contract signed,2025-12-21,2025-12-19
+E10202,IT equipment ready,2025-12-24,2025-12-21
+E10202,Payroll details complete,2025-12-31,2025-12-29
+E10202,Mandatory training complete,2026-01-23,2026-01-23
+E10202,30-day check-in,2026-01-23,2026-01-20
+E11813,Contract signed,2025-12-27,2025-12-24
+E11813,IT equipment ready,2025-12-30,2025-12-27
+E11813,Payroll details complete,2026-01-06,2026-01-06
+E11813,Mandatory training complete,2026-01-29,2026-01-28
+E11813,30-day check-in,2026-01-29,2026-01-28
+E11814,Contract signed,2025-12-02,2025-11-30
+E11814,IT equipment ready,2025-12-05,2025-12-03
+E11814,Payroll details complete,2025-12-12,2025-12-09
+E11814,Mandatory training complete,2026-01-04,2026-01-02
+E11814,30-day check-in,2026-01-04,2026-01-03
+E11815,Contract signed,2025-12-14,2025-12-14
+E11815,IT equipment ready,2025-12-17,2025-12-16
+E11815,Payroll details complete,2025-12-24,2025-12-24
+E11815,Mandatory training complete,2026-01-16,2026-01-16
+E11815,30-day check-in,2026-01-16,2026-01-16
+E11816,Contract signed,2025-12-03,2025-12-02
+E11816,IT equipment ready,2025-12-06,2025-12-03
+E11816,Payroll details complete,2025-12-13,2025-12-10
+E11816,Mandatory training complete,2026-01-05,2026-01-02
+E11816,30-day check-in,2026-01-05,2026-01-04
+E11817,Contract signed,2025-11-29,2025-11-26
+E11817,IT equipment ready,2025-12-02,2025-11-29
+E11817,Payroll details complete,2025-12-09,2025-12-09
+E11817,Mandatory training complete,2026-01-01,2026-01-01
+E11817,30-day check-in,2026-01-01,2025-12-31
+E11818,Contract signed,2025-12-23,2026-01-03
+E11818,IT equipment ready,2025-12-26,2025-12-24
+E11818,Payroll details complete,2026-01-02,2025-12-30
+E11818,Mandatory training complete,2026-01-25,2026-01-22
+E11818,30-day check-in,2026-01-25,2026-01-23
+E11819,Contract signed,2025-12-20,2025-12-20
+E11819,IT equipment ready,2025-12-23,2025-12-23
+E11819,Payroll details complete,2025-12-30,2025-12-30
+E11819,Mandatory training complete,2026-01-22,2026-01-21
+E11819,30-day check-in,2026-01-22,2026-01-20
+E11820,Contract signed,2025-12-23,2025-12-21
+E11820,IT equipment ready,2025-12-26,2025-12-26
+E11820,Payroll details complete,2026-01-02,
+E11820,Mandatory training complete,2026-01-25,2026-01-25
+E11820,30-day check-in,2026-01-25,2026-01-23
+E11821,Contract signed,2025-12-13,2025-12-13
+E11821,IT equipment ready,2025-12-16,2025-12-14
+E11821,Payroll details complete,2025-12-23,2025-12-23
+E11821,Mandatory training complete,2026-01-15,2026-01-14
+E11821,30-day check-in,2026-01-15,2026-01-13
+E11822,Contract signed,2025-12-04,2025-12-02
+E11822,IT equipment ready,2025-12-07,2025-12-07
+E11822,Payroll details complete,2025-12-14,2025-12-11
+E11822,Mandatory training complete,2026-01-06,2026-01-04
+E11822,30-day check-in,2026-01-06,2026-01-06
+E11823,Contract signed,2025-12-16,2025-12-14
+E11823,IT equipment ready,2025-12-19,2025-12-18
+E11823,Payroll details complete,2025-12-26,2025-12-25
+E11823,Mandatory training complete,2026-01-18,2026-01-17
+E11823,30-day check-in,2026-01-18,2026-01-15
+E11826,Contract signed,2026-01-21,2026-01-21
+E11826,IT equipment ready,2026-01-24,2026-01-21
+E11826,Payroll details complete,2026-01-31,2026-01-30
+E11826,Mandatory training complete,2026-02-23,2026-02-20
+E11826,30-day check-in,2026-02-23,2026-02-22
+E11827,Contract signed,2026-01-19,2026-01-17
+E11827,IT equipment ready,2026-01-22,2026-01-22
+E11827,Payroll details complete,2026-01-29,2026-01-27
+E11827,Mandatory training complete,2026-02-21,2026-02-19
+E11827,30-day check-in,2026-02-21,2026-02-19
+E11828,Contract signed,2026-01-16,2026-01-14
+E11828,IT equipment ready,2026-01-19,2026-01-16
+E11828,Payroll details complete,2026-01-26,2026-01-24
+E11828,Mandatory training complete,2026-02-18,2026-02-15
+E11828,30-day check-in,2026-02-18,2026-02-18
+E11829,Contract signed,2026-01-24,2026-01-22
+E11829,IT equipment ready,2026-01-27,2026-01-27
+E11829,Payroll details complete,2026-02-03,
+E11829,Mandatory training complete,2026-02-26,2026-02-23
+E11829,30-day check-in,2026-02-26,2026-02-23
+E11830,Contract signed,2026-01-14,2026-01-11
+E11830,IT equipment ready,2026-01-17,2026-01-14
+E11830,Payroll details complete,2026-01-24,2026-01-23
+E11830,Mandatory training complete,2026-02-16,2026-02-14
+E11830,30-day check-in,2026-02-16,2026-02-13
+E11831,Contract signed,2026-01-07,2026-01-05
+E11831,IT equipment ready,2026-01-10,2026-01-10
+E11831,Payroll details complete,2026-01-17,2026-01-16
+E11831,Mandatory training complete,2026-02-09,2026-02-06
+E11831,30-day check-in,2026-02-09,2026-02-06
+E11832,Contract signed,2026-01-11,2026-01-08
+E11832,IT equipment ready,2026-01-14,2026-01-14
+E11832,Payroll details complete,2026-01-21,
+E11832,Mandatory training complete,2026-02-13,2026-02-10
+E11832,30-day check-in,2026-02-13,2026-02-11
+E11839,Contract signed,2026-02-23,2026-02-20
+E11839,IT equipment ready,2026-02-26,2026-02-24
+E11839,Payroll details complete,2026-03-05,2026-03-02
+E11839,Mandatory training complete,2026-03-28,2026-03-27
+E11839,30-day check-in,2026-03-28,2026-03-27
+E11840,Contract signed,2026-02-13,2026-02-25
+E11840,IT equipment ready,2026-02-16,2026-02-14
+E11840,Payroll details complete,2026-02-23,2026-02-22
+E11840,Mandatory training complete,2026-03-18,2026-03-16
+E11840,30-day check-in,2026-03-18,2026-03-16
+E11841,Contract signed,2026-02-06,2026-02-04
+E11841,IT equipment ready,2026-02-09,2026-02-06
+E11841,Payroll details complete,2026-02-16,2026-02-13
+E11841,Mandatory training complete,2026-03-11,2026-03-11
+E11841,30-day check-in,2026-03-11,2026-03-10
+E11842,Contract signed,2026-02-24,2026-02-23
+E11842,IT equipment ready,2026-02-27,2026-02-26
+E11842,Payroll details complete,2026-03-06,2026-03-03
+E11842,Mandatory training complete,2026-03-29,2026-03-28
+E11842,30-day check-in,2026-03-29,2026-03-29
+E11843,Contract signed,2026-02-18,2026-02-17
+E11843,IT equipment ready,2026-02-21,2026-02-18
+E11843,Payroll details complete,2026-02-28,2026-02-25
+E11843,Mandatory training complete,2026-03-23,2026-03-23
+E11843,30-day check-in,2026-03-23,2026-03-23
+E10155,Contract signed,2026-02-03,2026-01-31
+E10155,IT equipment ready,2026-02-06,2026-02-03
+E10155,Payroll details complete,2026-02-13,2026-02-11
+E10155,Mandatory training complete,2026-03-08,2026-03-06
+E10155,30-day check-in,2026-03-08,2026-03-05
+E11844,Contract signed,2026-02-18,2026-02-18
+E11844,IT equipment ready,2026-02-21,2026-02-19
+E11844,Payroll details complete,2026-02-28,
+E11844,Mandatory training complete,2026-03-23,2026-03-20
+E11844,30-day check-in,2026-03-23,2026-03-23
+E11845,Contract signed,2026-02-24,2026-02-24
+E11845,IT equipment ready,2026-02-27,2026-02-25
+E11845,Payroll details complete,2026-03-06,2026-03-03
+E11845,Mandatory training complete,2026-03-29,2026-03-28
+E11845,30-day check-in,2026-03-29,2026-03-29
+E11846,Contract signed,2026-02-22,2026-02-20
+E11846,IT equipment ready,2026-02-25,2026-02-22
+E11846,Payroll details complete,2026-03-04,2026-03-01
+E11846,Mandatory training complete,2026-03-27,2026-03-27
+E11846,30-day check-in,2026-03-27,2026-03-24
+E11851,Contract signed,2026-03-12,2026-03-11
+E11851,IT equipment ready,2026-03-15,2026-03-14
+E11851,Payroll details complete,2026-03-22,2026-03-22
+E11851,Mandatory training complete,2026-04-14,2026-04-14
+E11851,30-day check-in,2026-04-14,2026-04-12
+E11852,Contract signed,2026-03-25,2026-03-22
+E11852,IT equipment ready,2026-03-28,2026-03-27
+E11852,Payroll details complete,2026-04-04,2026-04-03
+E11852,Mandatory training complete,2026-04-27,2026-04-24
+E11852,30-day check-in,2026-04-27,2026-04-24
+E11853,Contract signed,2026-03-20,2026-03-19
+E11853,IT equipment ready,2026-03-23,2026-03-23
+E11853,Payroll details complete,2026-03-30,2026-03-28
+E11853,Mandatory training complete,2026-04-22,2026-04-22
+E11853,30-day check-in,2026-04-22,2026-04-19
+E11854,Contract signed,2026-03-22,2026-03-19
+E11854,IT equipment ready,2026-03-25,2026-03-22
+E11854,Payroll details complete,2026-04-01,2026-03-30
+E11854,Mandatory training complete,2026-04-24,2026-04-22
+E11854,30-day check-in,2026-04-24,2026-04-21
+E11855,Contract signed,2026-03-28,2026-03-27
+E11855,IT equipment ready,2026-03-31,2026-03-28
+E11855,Payroll details complete,2026-04-07,2026-04-20
+E11855,Mandatory training complete,2026-04-30,2026-04-27
+E11855,30-day check-in,2026-04-30,2026-04-30
+E11856,Contract signed,2026-03-21,2026-03-20
+E11856,IT equipment ready,2026-03-24,2026-03-24
+E11856,Payroll details complete,2026-03-31,2026-03-28
+E11856,Mandatory training complete,2026-04-23,2026-04-21
+E11856,30-day check-in,2026-04-23,2026-04-23
+E11857,Contract signed,2026-03-08,2026-03-06
+E11857,IT equipment ready,2026-03-11,2026-03-09
+E11857,Payroll details complete,2026-03-18,2026-03-16
+E11857,Mandatory training complete,2026-04-10,2026-04-07
+E11857,30-day check-in,2026-04-10,2026-04-08
+E11858,Contract signed,2026-03-14,2026-03-13
+E11858,IT equipment ready,2026-03-17,2026-03-15
+E11858,Payroll details complete,2026-03-24,2026-03-21
+E11858,Mandatory training complete,2026-04-16,
+E11858,30-day check-in,2026-04-16,
+E11859,Contract signed,2026-03-15,2026-03-12
+E11859,IT equipment ready,2026-03-18,2026-03-18
+E11859,Payroll details complete,2026-03-25,2026-03-23
+E11859,Mandatory training complete,2026-04-17,2026-04-16
+E11859,30-day check-in,2026-04-17,2026-04-23
+E11860,Contract signed,2026-02-26,2026-02-26
+E11860,IT equipment ready,2026-03-01,2026-02-28
+E11860,Payroll details complete,2026-03-08,2026-03-07
+E11860,Mandatory training complete,2026-03-31,2026-03-30
+E11860,30-day check-in,2026-03-31,2026-04-10
+E11861,Contract signed,2026-03-24,2026-03-22
+E11861,IT equipment ready,2026-03-27,2026-03-27
+E11861,Payroll details complete,2026-04-03,2026-04-01
+E11861,Mandatory training complete,2026-04-26,2026-04-23
+E11861,30-day check-in,2026-04-26,2026-04-25
+E11862,Contract signed,2026-03-15,2026-03-13
+E11862,IT equipment ready,2026-03-18,2026-03-16
+E11862,Payroll details complete,2026-03-25,2026-03-23
+E11862,Mandatory training complete,2026-04-17,2026-04-14
+E11862,30-day check-in,2026-04-17,2026-04-16
+E11863,Contract signed,2026-03-17,2026-03-16
+E11863,IT equipment ready,2026-03-20,2026-03-20
+E11863,Payroll details complete,2026-03-27,2026-03-27
+E11863,Mandatory training complete,2026-04-19,2026-04-18
+E11863,30-day check-in,2026-04-19,2026-04-19
+E11869,Contract signed,2026-04-04,
+E11869,IT equipment ready,2026-04-07,2026-04-04
+E11869,Payroll details complete,2026-04-14,2026-04-12
+E11869,Mandatory training complete,2026-05-07,2026-05-07
+E11869,30-day check-in,2026-05-07,2026-05-06
+E11870,Contract signed,2026-04-24,2026-04-23
+E11870,IT equipment ready,2026-04-27,2026-04-27
+E11870,Payroll details complete,2026-05-04,2026-05-02
+E11870,Mandatory training complete,2026-05-27,2026-05-24
+E11870,30-day check-in,2026-05-27,
+E11871,Contract signed,2026-04-20,2026-04-17
+E11871,IT equipment ready,2026-04-23,2026-04-22
+E11871,Payroll details complete,2026-04-30,2026-04-28
+E11871,Mandatory training complete,2026-05-23,2026-05-23
+E11871,30-day check-in,2026-05-23,2026-05-22
+E11872,Contract signed,2026-04-08,2026-04-05
+E11872,IT equipment ready,2026-04-11,2026-04-10
+E11872,Payroll details complete,2026-04-18,2026-04-16
+E11872,Mandatory training complete,2026-05-11,2026-05-09
+E11872,30-day check-in,2026-05-11,2026-05-10
+E11873,Contract signed,2026-04-09,2026-04-09
+E11873,IT equipment ready,2026-04-12,2026-04-11
+E11873,Payroll details complete,2026-04-19,2026-04-19
+E11873,Mandatory training complete,2026-05-12,2026-05-11
+E11873,30-day check-in,2026-05-12,2026-05-11
+E11874,Contract signed,2026-04-11,2026-04-09
+E11874,IT equipment ready,2026-04-14,2026-04-14
+E11874,Payroll details complete,2026-04-21,2026-04-19
+E11874,Mandatory training complete,2026-05-14,2026-05-11
+E11874,30-day check-in,2026-05-14,2026-05-13
+E11875,Contract signed,2026-04-06,2026-04-03
+E11875,IT equipment ready,2026-04-09,2026-04-09
+E11875,Payroll details complete,2026-04-16,2026-04-15
+E11875,Mandatory training complete,2026-05-09,2026-05-06
+E11875,30-day check-in,2026-05-09,
+E11876,Contract signed,2026-04-17,2026-04-17
+E11876,IT equipment ready,2026-04-20,2026-04-20
+E11876,Payroll details complete,2026-04-27,2026-04-27
+E11876,Mandatory training complete,2026-05-20,
+E11876,30-day check-in,2026-05-20,
+E11877,Contract signed,2026-03-30,2026-03-27
+E11877,IT equipment ready,2026-04-02,2026-03-30
+E11877,Payroll details complete,2026-04-09,2026-04-08
+E11877,Mandatory training complete,2026-05-02,2026-04-29
+E11877,30-day check-in,2026-05-02,2026-04-29
+E11878,Contract signed,2026-04-17,2026-04-15
+E11878,IT equipment ready,2026-04-20,2026-04-19
+E11878,Payroll details complete,2026-04-27,2026-04-27
+E11878,Mandatory training complete,2026-05-20,2026-05-19
+E11878,30-day check-in,2026-05-20,2026-05-19
+E10233,Contract signed,2026-04-05,2026-04-02
+E10233,IT equipment ready,2026-04-08,2026-04-05
+E10233,Payroll details complete,2026-04-15,2026-04-12
+E10233,Mandatory training complete,2026-05-08,2026-05-06
+E10233,30-day check-in,2026-05-08,2026-05-05
+E10328,Contract signed,2026-03-30,2026-03-27
+E10328,IT equipment ready,2026-04-02,2026-04-01
+E10328,Payroll details complete,2026-04-09,2026-04-09
+E10328,Mandatory training complete,2026-05-02,2026-05-02
+E10328,30-day check-in,2026-05-02,2026-05-02
+E11884,Contract signed,2026-05-28,2026-05-26
+E11884,IT equipment ready,2026-05-31,2026-05-29
+E11884,Payroll details complete,2026-06-07,2026-06-05
+E11884,Mandatory training complete,2026-06-30,2026-06-29
+E11884,30-day check-in,2026-06-30,2026-06-29
+E11885,Contract signed,2026-05-17,2026-05-16
+E11885,IT equipment ready,2026-05-20,2026-05-18
+E11885,Payroll details complete,2026-05-27,2026-05-27
+E11885,Mandatory training complete,2026-06-19,2026-06-18
+E11885,30-day check-in,2026-06-19,2026-06-16
+E11886,Contract signed,2026-04-28,2026-04-25
+E11886,IT equipment ready,2026-05-01,2026-05-01
+E11886,Payroll details complete,2026-05-08,2026-05-06
+E11886,Mandatory training complete,2026-05-31,
+E11886,30-day check-in,2026-05-31,2026-05-31
+E11887,Contract signed,2026-05-27,2026-05-24
+E11887,IT equipment ready,2026-05-30,2026-05-29
+E11887,Payroll details complete,2026-06-06,2026-06-06
+E11887,Mandatory training complete,2026-06-29,2026-06-26
+E11887,30-day check-in,2026-06-29,2026-06-26
+E11888,Contract signed,2026-05-27,2026-05-26
+E11888,IT equipment ready,2026-05-30,2026-05-28
+E11888,Payroll details complete,2026-06-06,2026-06-06
+E11888,Mandatory training complete,2026-06-29,2026-06-26
+E11888,30-day check-in,2026-06-29,2026-06-28
+E11889,Contract signed,2026-05-20,2026-05-19
+E11889,IT equipment ready,2026-05-23,2026-05-21
+E11889,Payroll details complete,2026-05-30,2026-05-27
+E11889,Mandatory training complete,2026-06-22,2026-06-22
+E11889,30-day check-in,2026-06-22,2026-06-20
+E11890,Contract signed,2026-05-11,2026-05-17
+E11890,IT equipment ready,2026-05-14,2026-05-11
+E11890,Payroll details complete,2026-05-21,2026-05-18
+E11890,Mandatory training complete,2026-06-13,
+E11890,30-day check-in,2026-06-13,2026-06-10
+E11891,Contract signed,2026-05-20,2026-05-17
+E11891,IT equipment ready,2026-05-23,2026-05-20
+E11891,Payroll details complete,2026-05-30,2026-05-28
+E11891,Mandatory training complete,2026-06-22,2026-06-20
+E11891,30-day check-in,2026-06-22,2026-06-19
+E11892,Contract signed,2026-04-28,2026-04-28
+E11892,IT equipment ready,2026-05-01,2026-04-28
+E11892,Payroll details complete,2026-05-08,2026-05-05
+E11892,Mandatory training complete,2026-05-31,
+E11892,30-day check-in,2026-05-31,2026-05-31
+E11893,Contract signed,2026-05-15,2026-05-12
+E11893,IT equipment ready,2026-05-18,2026-05-16
+E11893,Payroll details complete,2026-05-25,2026-05-22
+E11893,Mandatory training complete,2026-06-17,2026-06-16
+E11893,30-day check-in,2026-06-17,2026-06-15
+E11894,Contract signed,2026-05-04,2026-05-02
+E11894,IT equipment ready,2026-05-07,2026-05-06
+E11894,Payroll details complete,2026-05-14,2026-05-13
+E11894,Mandatory training complete,2026-06-06,2026-06-05
+E11894,30-day check-in,2026-06-06,2026-06-05
+E11895,Contract signed,2026-05-19,2026-05-19
+E11895,IT equipment ready,2026-05-22,2026-05-19
+E11895,Payroll details complete,2026-05-29,2026-05-29
+E11895,Mandatory training complete,2026-06-21,2026-06-19
+E11895,30-day check-in,2026-06-21,2026-06-21
+E11906,Contract signed,2026-06-14,2026-06-13
+E11906,IT equipment ready,2026-06-17,2026-06-15
+E11906,Payroll details complete,2026-06-24,2026-06-23
+E11906,Mandatory training complete,2026-07-17,2026-07-17
+E11906,30-day check-in,2026-07-17,2026-07-14
+E11907,Contract signed,2026-06-25,2026-06-22
+E11907,IT equipment ready,2026-06-28,2026-06-27
+E11907,Payroll details complete,2026-07-05,2026-07-05
+E11907,Mandatory training complete,2026-07-28,2026-07-25
+E11907,30-day check-in,2026-07-28,2026-07-27
+E11908,Contract signed,2026-06-14,2026-06-14
+E11908,IT equipment ready,2026-06-17,2026-06-14
+E11908,Payroll details complete,2026-06-24,2026-06-23
+E11908,Mandatory training complete,2026-07-17,2026-07-14
+E11908,30-day check-in,2026-07-17,2026-07-17
+E11909,Contract signed,2026-06-13,2026-06-11
+E11909,IT equipment ready,2026-06-16,2026-06-13
+E11909,Payroll details complete,2026-06-23,2026-06-22
+E11909,Mandatory training complete,2026-07-16,2026-07-14
+E11909,30-day check-in,2026-07-16,2026-07-16
+E11910,Contract signed,2026-06-12,2026-06-11
+E11910,IT equipment ready,2026-06-15,2026-06-14
+E11910,Payroll details complete,2026-06-22,2026-06-22
+E11910,Mandatory training complete,2026-07-15,2026-07-13
+E11910,30-day check-in,2026-07-15,2026-07-12
+E11911,Contract signed,2026-06-19,2026-06-16
+E11911,IT equipment ready,2026-06-22,2026-06-22
+E11911,Payroll details complete,2026-06-29,2026-06-26
+E11911,Mandatory training complete,2026-07-22,2026-07-22
+E11911,30-day check-in,2026-07-22,2026-07-19
+E11912,Contract signed,2026-06-19,2026-06-16
+E11912,IT equipment ready,2026-06-22,
+E11912,Payroll details complete,2026-06-29,2026-06-28
+E11912,Mandatory training complete,2026-07-22,2026-07-22
+E11912,30-day check-in,2026-07-22,2026-07-19
+E11913,Contract signed,2026-06-06,2026-06-06
+E11913,IT equipment ready,2026-06-09,2026-06-07
+E11913,Payroll details complete,2026-06-16,2026-06-16
+E11913,Mandatory training complete,2026-07-09,2026-07-07
+E11913,30-day check-in,2026-07-09,2026-07-08
+E11923,Contract signed,2026-07-18,2026-07-18
+E11923,IT equipment ready,2026-07-21,2026-07-21
+E11923,Payroll details complete,2026-07-28,2026-07-26
+E11923,Mandatory training complete,2026-08-20,2026-08-17
+E11923,30-day check-in,2026-08-20,2026-08-19
+E11924,Contract signed,2026-06-28,2026-06-28
+E11924,IT equipment ready,2026-07-01,
+E11924,Payroll details complete,2026-07-08,2026-07-05
+E11924,Mandatory training complete,2026-07-31,2026-07-30
+E11924,30-day check-in,2026-07-31,2026-07-29
+E11925,Contract signed,2026-07-26,2026-07-25
+E11925,IT equipment ready,2026-07-29,2026-07-28
+E11925,Payroll details complete,2026-08-05,2026-08-03
+E11925,Mandatory training complete,2026-08-28,
+E11925,30-day check-in,2026-08-28,2026-08-25
+E11926,Contract signed,2026-07-25,2026-07-24
+E11926,IT equipment ready,2026-07-28,2026-07-28
+E11926,Payroll details complete,2026-08-04,2026-08-04
+E11926,Mandatory training complete,2026-08-27,2026-08-26
+E11926,30-day check-in,2026-08-27,2026-08-26
+E11927,Contract signed,2026-07-23,2026-07-20
+E11927,IT equipment ready,2026-07-26,2026-07-24
+E11927,Payroll details complete,2026-08-02,2026-07-31
+E11927,Mandatory training complete,2026-08-25,2026-08-22
+E11927,30-day check-in,2026-08-25,2026-08-24
+E11928,Contract signed,2026-07-20,2026-07-17
+E11928,IT equipment ready,2026-07-23,2026-07-20
+E11928,Payroll details complete,2026-07-30,2026-07-28
+E11928,Mandatory training complete,2026-08-22,2026-08-19
+E11928,30-day check-in,2026-08-22,2026-08-19
+E11929,Contract signed,2026-07-26,2026-07-26
+E11929,IT equipment ready,2026-07-29,2026-07-28
+E11929,Payroll details complete,2026-08-05,2026-08-02
+E11929,Mandatory training complete,2026-08-28,2026-08-27
+E11929,30-day check-in,2026-08-28,2026-08-27
+E11930,Contract signed,2026-07-11,2026-07-11
+E11930,IT equipment ready,2026-07-14,2026-07-11
+E11930,Payroll details complete,2026-07-21,2026-07-21
+E11930,Mandatory training complete,2026-08-13,2026-08-11
+E11930,30-day check-in,2026-08-13,2026-08-10
+E11931,Contract signed,2026-07-07,2026-07-06
+E11931,IT equipment ready,2026-07-10,2026-07-10
+E11931,Payroll details complete,2026-07-17,2026-07-14
+E11931,Mandatory training complete,2026-08-09,2026-08-06
+E11931,30-day check-in,2026-08-09,2026-08-07
+E11932,Contract signed,2026-07-02,2026-07-02
+E11932,IT equipment ready,2026-07-05,2026-07-04
+E11932,Payroll details complete,2026-07-12,2026-07-12
+E11932,Mandatory training complete,2026-08-04,2026-08-01
+E11932,30-day check-in,2026-08-04,2026-08-01
+E11938,Contract signed,2026-08-23,2026-08-23
+E11938,IT equipment ready,2026-08-26,2026-08-26
+E11938,Payroll details complete,2026-09-02,2026-09-02
+E11938,Mandatory training complete,2026-09-25,2026-09-24
+E11938,30-day check-in,2026-09-25,2026-09-24
+E11939,Contract signed,2026-08-08,2026-08-06
+E11939,IT equipment ready,2026-08-11,2026-08-09
+E11939,Payroll details complete,2026-08-18,2026-08-16
+E11939,Mandatory training complete,2026-09-10,2026-09-09
+E11939,30-day check-in,2026-09-10,2026-09-10
+E11940,Contract signed,2026-08-15,2026-08-12
+E11940,IT equipment ready,2026-08-18,2026-08-17
+E11940,Payroll details complete,2026-08-25,2026-08-25
+E11940,Mandatory training complete,2026-09-17,2026-09-17
+E11940,30-day check-in,2026-09-17,2026-09-16
+E11941,Contract signed,2026-08-04,2026-08-03
+E11941,IT equipment ready,2026-08-07,2026-08-06
+E11941,Payroll details complete,2026-08-14,2026-08-14
+E11941,Mandatory training complete,2026-09-06,2026-09-06
+E11941,30-day check-in,2026-09-06,2026-09-04
+E11942,Contract signed,2026-08-06,2026-08-03
+E11942,IT equipment ready,2026-08-09,2026-08-08
+E11942,Payroll details complete,2026-08-16,2026-08-15
+E11942,Mandatory training complete,2026-09-08,2026-09-06
+E11942,30-day check-in,2026-09-08,2026-09-07
+E11943,Contract signed,2026-08-02,2026-08-02
+E11943,IT equipment ready,2026-08-05,2026-08-04
+E11943,Payroll details complete,2026-08-12,2026-08-09
+E11943,Mandatory training complete,2026-09-04,2026-09-02
+E11943,30-day check-in,2026-09-04,2026-09-03
+E11944,Contract signed,2026-08-21,2026-08-18
+E11944,IT equipment ready,2026-08-24,2026-08-21
+E11944,Payroll details complete,2026-08-31,2026-08-31
+E11944,Mandatory training complete,2026-09-23,2026-09-20
+E11944,30-day check-in,2026-09-23,2026-09-23
+E11945,Contract signed,2026-08-23,2026-08-20
+E11945,IT equipment ready,2026-08-26,2026-08-23
+E11945,Payroll details complete,2026-09-02,2026-09-01
+E11945,Mandatory training complete,2026-09-25,2026-09-24
+E11945,30-day check-in,2026-09-25,2026-09-22
+E11946,Contract signed,2026-08-15,2026-08-15
+E11946,IT equipment ready,2026-08-18,2026-08-15
+E11946,Payroll details complete,2026-08-25,2026-08-22
+E11946,Mandatory training complete,2026-09-17,2026-09-17
+E11946,30-day check-in,2026-09-17,
+E11947,Contract signed,2026-08-06,2026-08-03
+E11947,IT equipment ready,2026-08-09,2026-08-07
+E11947,Payroll details complete,2026-08-16,2026-08-16
+E11947,Mandatory training complete,2026-09-08,2026-09-08
+E11947,30-day check-in,2026-09-08,2026-09-07
+E11948,Contract signed,2026-07-31,2026-07-30
+E11948,IT equipment ready,2026-08-03,2026-08-01
+E11948,Payroll details complete,2026-08-10,2026-08-08
+E11948,Mandatory training complete,2026-09-02,2026-09-01
+E11948,30-day check-in,2026-09-02,2026-08-30
+E11949,Contract signed,2026-08-18,2026-08-16
+E11949,IT equipment ready,2026-08-21,2026-08-20
+E11949,Payroll details complete,2026-08-28,2026-08-26
+E11949,Mandatory training complete,2026-09-20,2026-09-19
+E11949,30-day check-in,2026-09-20,2026-09-17
+E11950,Contract signed,2026-08-13,2026-08-13
+E11950,IT equipment ready,2026-08-16,2026-08-16
+E11950,Payroll details complete,2026-08-23,2026-08-21
+E11950,Mandatory training complete,2026-09-15,2026-09-15
+E11950,30-day check-in,2026-09-15,2026-09-12
+E11955,Contract signed,2026-09-14,2026-09-12
+E11955,IT equipment ready,2026-09-17,2026-09-17
+E11955,Payroll details complete,2026-09-24,2026-09-23
+E11955,Mandatory training complete,2026-10-17,
+E11955,30-day check-in,2026-10-17,
+E11956,Contract signed,2026-09-23,2026-09-20
+E11956,IT equipment ready,2026-09-26,2026-09-24
+E11956,Payroll details complete,2026-10-03,
+E11956,Mandatory training complete,2026-10-26,
+E11956,30-day check-in,2026-10-26,
+E11957,Contract signed,2026-09-05,2026-09-03
+E11957,IT equipment ready,2026-09-08,2026-09-06
+E11957,Payroll details complete,2026-09-15,2026-09-14
+E11957,Mandatory training complete,2026-10-08,
+E11957,30-day check-in,2026-10-08,
+E11958,Contract signed,2026-09-11,2026-09-28
+E11958,IT equipment ready,2026-09-14,2026-09-11
+E11958,Payroll details complete,2026-09-21,2026-09-19
+E11958,Mandatory training complete,2026-10-14,
+E11958,30-day check-in,2026-10-14,
+E11959,Contract signed,2026-09-24,2026-09-22
+E11959,IT equipment ready,2026-09-27,2026-09-26
+E11959,Payroll details complete,2026-10-04,
+E11959,Mandatory training complete,2026-10-27,
+E11959,30-day check-in,2026-10-27,
+E10128,Contract signed,2026-09-02,2026-08-31
+E10128,IT equipment ready,2026-09-05,2026-09-04
+E10128,Payroll details complete,2026-09-12,2026-09-09
+E10128,Mandatory training complete,2026-10-05,
+E10128,30-day check-in,2026-10-05,
+E11960,Contract signed,2026-09-09,2026-09-06
+E11960,IT equipment ready,2026-09-12,2026-09-12
+E11960,Payroll details complete,2026-09-19,2026-09-19
+E11960,Mandatory training complete,2026-10-12,
+E11960,30-day check-in,2026-10-12,
+E11961,Contract signed,2026-08-29,2026-08-28
+E11961,IT equipment ready,2026-09-01,2026-08-29
+E11961,Payroll details complete,2026-09-08,2026-09-05
+E11961,Mandatory training complete,2026-10-01,2026-09-29
+E11961,30-day check-in,2026-10-01,
+E11962,Contract signed,2026-09-25,2026-09-22
+E11962,IT equipment ready,2026-09-28,2026-09-28
+E11962,Payroll details complete,2026-10-05,
+E11962,Mandatory training complete,2026-10-28,
+E11962,30-day check-in,2026-10-28,
+E11963,Contract signed,2026-09-27,2026-09-27
+E11963,IT equipment ready,2026-09-30,2026-09-29
+E11963,Payroll details complete,2026-10-07,
+E11963,Mandatory training complete,2026-10-30,
+E11963,30-day check-in,2026-10-30,
+E11964,Contract signed,2026-09-14,2026-09-12
+E11964,IT equipment ready,2026-09-17,2026-09-14
+E11964,Payroll details complete,2026-09-24,2026-09-24
+E11964,Mandatory training complete,2026-10-17,
+E11964,30-day check-in,2026-10-17,
+E11965,Contract signed,2026-08-31,2026-08-30
+E11965,IT equipment ready,2026-09-03,
+E11965,Payroll details complete,2026-09-10,2026-09-09
+E11965,Mandatory training complete,2026-10-03,
+E11965,30-day check-in,2026-10-03,
+E11966,Contract signed,2026-09-03,2026-09-03
+E11966,IT equipment ready,2026-09-06,2026-09-05
+E11966,Payroll details complete,2026-09-13,2026-09-10
+E11966,Mandatory training complete,2026-10-06,
+E11966,30-day check-in,2026-10-06,
+E11967,Contract signed,2026-09-02,2026-08-30
+E11967,IT equipment ready,2026-09-05,2026-09-04
+E11967,Payroll details complete,2026-09-12,2026-09-11
+E11967,Mandatory training complete,2026-10-05,
+E11967,30-day check-in,2026-10-05,

@@ -1,0 +1,343 @@
+requisition_id,department,location,job_title,requested_date,approved_date,posted_date,filled_date,closed_date,status,openings,hold_days,fill_source,recruiting_cost
+R3001,Operations,Bolton DC,Warehouse operative,2024-03-10,2024-03-22,2024-03-27,2024-05-15,2024-05-15,Filled,1,23,External,854.66
+R3002,Operations,Bolton DC,Warehouse operative,2024-04-18,2024-04-26,2024-04-27,2024-05-14,2024-05-14,Filled,1,,External,2269.29
+R3003,Sales,Manchester,Account manager,2024-03-13,2024-03-15,2024-03-16,2024-04-22,2024-04-22,Filled,1,,External,728.41
+R3004,Customer Service,Manchester,Team leader,2024-04-11,2024-04-20,2024-04-23,2024-05-25,2024-05-25,Filled,1,,External,2317.32
+R3005,Product,London HQ,Product manager,2024-02-25,2024-03-01,2024-03-06,2024-05-09,2024-05-09,Filled,1,25,External,2590.26
+R3006,Operations,Leeds plant,Warehouse operative,2024-05-06,2024-05-14,2024-05-19,2024-06-07,2024-06-07,Filled,1,,External,2732
+R3007,Product,London HQ,Product manager,2024-02-23,2024-03-06,2024-03-11,2024-05-07,2024-05-07,Filled,1,,External,507.32
+R3008,Operations,Bolton DC,Warehouse operative,2024-05-10,2024-05-20,2024-05-22,2024-06-05,2024-06-05,Filled,1,,External,2708.61
+R3009,Operations,Leeds plant,Warehouse operative,2024-05-05,2024-05-15,2024-05-16,2024-06-08,2024-06-08,Filled,1,,External,2361.5
+R3010,Operations,Bolton DC,Warehouse operative,2024-05-08,2024-05-20,2024-05-23,2024-06-15,2024-06-15,Filled,1,,External,1402.58
+R3011,Customer Service,Manchester,Customer advisor,2024-05-08,2024-05-13,2024-05-15,2024-06-05,2024-06-05,Filled,1,,External,984.82
+R3012,Operations,Leeds plant,Warehouse operative,2024-05-21,2024-05-24,2024-05-26,2024-06-18,2024-06-18,Filled,1,,External,2400.25
+R3013,Operations,Leeds plant,Senior operative,2024-05-03,2024-05-13,2024-05-14,2024-06-23,2024-06-23,Filled,1,11,External,2597.46
+R3014,Operations,Bolton DC,Warehouse operative,2024-05-30,2024-06-06,2024-06-11,2024-07-03,2024-07-03,Filled,1,,External,2743.02
+R3015,Sales,London HQ,Sales executive,2024-05-03,2024-05-05,2024-05-10,2024-06-15,2024-06-15,Filled,1,,External,1044.41
+R3016,Operations,Bolton DC,Warehouse operative,2024-06-10,2024-06-19,2024-06-20,2024-07-09,2024-07-09,Filled,1,,External,4446
+R3017,Sales,Manchester,Account manager,2024-05-01,2024-05-04,2024-05-06,2024-06-06,2024-06-06,Filled,1,,External,2585.78
+R3018,Sales,London HQ,Senior account manager,2024-05-03,2024-05-07,2024-05-09,2024-06-23,2024-06-23,Filled,1,,External,885.14
+R3019,Customer Service,Manchester,Customer advisor,2024-05-17,2024-05-28,2024-05-29,2024-07-03,2024-07-03,Filled,1,,External,2219.96
+R3020,Operations,Leeds plant,Team leader,2024-07-03,2024-07-07,2024-07-09,2024-07-30,2024-07-30,Filled,1,,External,1470.42
+R3021,Customer Service,Manchester,Senior advisor,2024-06-22,2024-07-03,2024-07-04,2024-07-21,2024-07-21,Filled,1,,External,5630.4
+R3022,Operations,Leeds plant,Senior operative,2024-07-18,2024-07-24,2024-07-27,2024-08-20,2024-08-20,Filled,1,,External,2569.79
+R3023,Customer Service,Manchester,Customer advisor,2024-06-25,2024-07-07,2024-07-08,2024-08-04,2024-08-04,Filled,1,,External,4305.6
+R3024,Sales,London HQ,Sales executive,2024-05-27,2024-06-04,2024-06-05,2024-07-30,2024-07-30,Filled,1,,External,506.4
+R3025,Operations,Leeds plant,Warehouse operative,2024-08-04,2024-08-08,2024-08-10,2024-09-01,2024-09-01,Filled,1,,External,2225.15
+R3026,Operations,Leeds plant,Warehouse operative,2024-07-25,2024-08-04,2024-08-06,2024-09-02,2024-09-02,Filled,1,,External,1391.2
+R3027,Operations,Leeds plant,Warehouse operative,2024-08-14,2024-08-22,2024-08-27,2024-09-08,2024-09-08,Filled,1,,External,904.39
+R3028,Operations,Leeds plant,Warehouse operative,2024-08-10,2024-08-14,2024-08-18,2024-09-06,2024-09-06,Filled,1,,External,787.45
+R3029,Operations,Bolton DC,Senior operative,2024-08-13,2024-08-22,2024-08-26,2024-09-15,2024-09-15,Filled,1,,External,1659.16
+R3030,Operations,Bolton DC,Warehouse operative,2024-08-08,2024-08-20,2024-08-22,2024-09-11,2024-09-11,Filled,1,,External,1244.58
+R3031,Sales,Manchester,Account manager,2024-06-28,2024-06-30,2024-07-04,2024-08-10,2024-08-10,Filled,1,,External,1023.57
+R3032,Customer Service,Manchester,Senior advisor,2024-07-16,2024-07-25,2024-07-27,2024-09-23,2024-09-23,Filled,1,40,External,5630.4
+R3033,Operations,Bolton DC,Site manager,2024-07-25,2024-08-02,2024-08-04,2024-09-24,2024-09-24,Filled,1,33,External,2136.57
+R3034,Operations,Bolton DC,Warehouse operative,2024-08-28,2024-08-31,2024-09-05,2024-09-25,2024-09-25,Filled,1,,External,1060.99
+R3035,Engineering,London HQ,Staff engineer,2024-05-12,2024-05-14,2024-05-15,2024-07-26,2024-07-26,Filled,1,,External,1895.89
+R3036,Customer Service,Manchester,Senior advisor,2024-08-16,2024-08-28,2024-09-01,2024-09-23,2024-09-23,Filled,1,,External,2375.69
+R3037,Operations,Leeds plant,Senior operative,2024-08-29,2024-09-02,2024-09-07,2024-09-27,2024-09-27,Filled,1,,External,1899.79
+R3038,Operations,Leeds plant,Warehouse operative,2024-08-29,2024-09-05,2024-09-10,2024-10-01,2024-10-01,Filled,1,,External,2276.47
+R3039,Operations,Bolton DC,Warehouse operative,2024-09-06,2024-09-14,2024-09-17,2024-10-01,2024-10-01,Filled,1,,External,2530.92
+R3040,Operations,Bolton DC,Warehouse operative,2024-09-10,2024-09-13,2024-09-16,2024-10-11,2024-10-11,Filled,1,,External,1377.3
+R3041,Operations,Bolton DC,Warehouse operative,2024-09-22,2024-09-27,2024-10-01,2024-10-15,2024-10-15,Filled,1,,External,2082.53
+R3042,Customer Service,Manchester,Senior advisor,2024-09-02,2024-09-07,2024-09-08,2024-09-25,2024-09-25,Filled,1,,External,5630.4
+R3043,Customer Service,Manchester,Customer advisor,2024-09-09,2024-09-19,2024-09-23,2024-10-15,2024-10-15,Filled,1,,External,1792.8
+R3044,Marketing,London HQ,Marketing executive,2024-08-21,2024-08-27,2024-08-30,2024-09-29,2024-09-29,Filled,1,,External,2566.32
+R3045,Product,London HQ,Product designer,2024-07-15,2024-07-23,2024-07-27,2024-10-04,2024-10-04,Filled,1,25,External,1750.56
+R3046,Operations,Bolton DC,Warehouse operative,2024-09-29,2024-10-05,2024-10-06,2024-10-23,2024-10-23,Filled,1,,External,2794.56
+R3047,Operations,Leeds plant,Senior operative,2024-10-02,2024-10-07,2024-10-08,2024-10-27,2024-10-27,Filled,1,,External,511.61
+R3048,Operations,Leeds plant,Warehouse operative,2024-09-16,2024-09-25,2024-09-29,2024-10-16,2024-10-16,Filled,1,,External,643.18
+R3049,Operations,Leeds plant,Warehouse operative,2024-10-07,2024-10-15,2024-10-20,2024-11-04,2024-11-04,Filled,1,,External,1188.06
+R3050,Operations,Leeds plant,Warehouse operative,2024-10-07,2024-10-10,2024-10-13,2024-11-08,2024-11-08,Filled,1,,External,2160.19
+R3051,Operations,Leeds plant,Warehouse operative,2024-09-30,2024-10-06,2024-10-08,2024-11-06,2024-11-06,Filled,1,,External,701.3
+R3052,Operations,Bolton DC,Warehouse operative,2024-10-04,2024-10-16,2024-10-20,2024-11-13,2024-11-13,Filled,1,,External,2549.47
+R3053,Operations,Leeds plant,Warehouse operative,2024-10-27,2024-11-03,2024-11-07,2024-11-24,2024-11-24,Filled,1,,External,4446
+R3054,Customer Service,Manchester,Customer advisor,2024-10-08,2024-10-19,2024-10-20,2024-11-19,2024-11-19,Filled,1,,External,4305.6
+R3055,Operations,Leeds plant,Warehouse operative,2024-10-13,2024-10-22,2024-10-26,2024-11-18,2024-11-18,Filled,1,,External,1043.79
+R3056,Customer Service,Manchester,Customer advisor,2024-10-13,2024-10-22,2024-10-23,2024-11-18,2024-11-18,Filled,1,,External,901.29
+R3057,Engineering,London HQ,Staff engineer,2024-07-30,2024-08-08,2024-08-09,2024-10-10,2024-10-10,Filled,1,,External,900.42
+R3058,Operations,Leeds plant,Warehouse operative,2024-10-19,2024-10-31,2024-11-02,2024-11-21,2024-11-21,Filled,1,,External,2448.22
+R3059,Marketing,London HQ,Marketing executive,2024-09-01,2024-09-13,2024-09-14,2024-10-23,2024-10-23,Filled,1,,External,6120
+R3060,Operations,Leeds plant,Warehouse operative,2024-12-02,2024-12-08,2024-12-09,2024-12-24,2024-12-24,Filled,1,,External,2761.85
+R3061,Operations,Leeds plant,Warehouse operative,2024-11-18,2024-11-26,2024-11-30,2024-12-14,2024-12-14,Filled,1,,External,2382.84
+R3062,Operations,Leeds plant,Senior operative,2024-11-21,2024-11-25,2024-11-26,2024-12-27,2024-12-27,Filled,1,,External,1745.68
+R3063,Operations,Leeds plant,Warehouse operative,2024-11-22,2024-12-03,2024-12-05,2024-12-24,2024-12-24,Filled,1,,External,1781.03
+R3064,Operations,Leeds plant,Warehouse operative,2024-12-02,2024-12-12,2024-12-15,2024-12-28,2024-12-28,Filled,1,,External,2782.89
+R3065,Engineering,Remote,Software engineer,2024-08-05,2024-08-17,2024-08-19,2024-11-26,2024-11-26,Filled,1,38,External,1588.91
+R3066,Product,London HQ,Product designer,2024-09-16,2024-09-20,2024-09-24,2024-11-28,2024-11-28,Filled,1,,External,923.08
+R3067,Customer Service,Manchester,Customer advisor,2024-11-19,2024-11-25,2024-11-26,2025-01-01,2025-01-01,Filled,1,,External,2154.43
+R3068,Operations,Bolton DC,Warehouse operative,2024-12-23,2024-12-27,2025-01-01,2025-01-22,2025-01-22,Filled,1,,External,2254.24
+R3069,Operations,Leeds plant,Warehouse operative,2024-12-13,2024-12-24,2024-12-25,2025-01-21,2025-01-21,Filled,1,,External,2798.34
+R3070,Marketing,London HQ,Marketing executive,2024-11-19,2024-11-30,2024-12-05,2025-01-02,2025-01-02,Filled,1,,External,6120
+R3071,Product,London HQ,Product manager,2024-10-03,2024-10-15,2024-10-18,2024-12-16,2024-12-16,Filled,1,,External,590.11
+R3072,Operations,Bolton DC,Senior operative,2024-12-23,2024-12-31,2025-01-05,2025-01-29,2025-01-29,Filled,1,,External,993.38
+R3073,Marketing,London HQ,Marketing assistant,2024-11-15,2024-11-17,2024-11-19,2024-12-25,2024-12-25,Filled,1,,External,2438.98
+R3074,Customer Service,Manchester,Customer advisor,2025-01-01,2025-01-03,2025-01-06,2025-02-01,2025-02-01,Filled,1,,External,683.07
+R3075,Sales,London HQ,Senior account manager,2024-11-08,2024-11-13,2024-11-16,2025-01-06,2025-01-06,Filled,1,,External,1687.87
+R3076,Product,London HQ,Senior product manager,2024-11-01,2024-11-11,2024-11-12,2025-01-15,2025-01-15,Filled,1,,External,932.75
+R3077,Operations,Bolton DC,Senior operative,2025-01-20,2025-01-29,2025-02-01,2025-02-15,2025-02-15,Filled,1,,External,771.62
+R3078,Product,London HQ,Product manager,2024-11-01,2024-11-07,2024-11-09,2025-01-13,2025-01-13,Filled,1,,External,10350
+R3079,Customer Service,Manchester,Customer advisor,2024-11-13,2024-11-19,2024-11-22,2025-02-08,2025-02-08,Filled,1,44,External,469.59
+R3080,Customer Service,Manchester,Customer advisor,2024-12-18,2024-12-29,2024-12-31,2025-02-03,2025-02-03,Filled,1,,External,2506.3
+R3081,Operations,Bolton DC,Senior operative,2025-01-13,2025-01-19,2025-01-24,2025-02-16,2025-02-16,Filled,1,,External,1226.13
+R3082,Customer Service,Manchester,Customer advisor,2024-12-27,2025-01-04,2025-01-07,2025-02-09,2025-02-09,Filled,1,,External,945.32
+R3083,Customer Service,Manchester,Customer advisor,2024-12-25,2025-01-06,2025-01-11,2025-02-07,2025-02-07,Filled,1,,External,1248.88
+R3084,Operations,Leeds plant,Senior operative,2025-02-01,2025-02-08,2025-02-10,2025-02-25,2025-02-25,Filled,1,,External,513.29
+R3085,Operations,Bolton DC,Team leader,2025-01-27,2025-02-08,2025-02-12,2025-03-09,2025-03-09,Filled,1,,External,7866
+R3086,Operations,Leeds plant,Warehouse operative,2025-01-07,2025-01-13,2025-01-17,2025-02-28,2025-02-28,Filled,1,19,External,2784.94
+R3087,Operations,Leeds plant,Warehouse operative,2025-01-22,2025-02-01,2025-02-03,2025-03-06,2025-03-06,Filled,1,,External,507.46
+R3088,Operations,Bolton DC,Warehouse operative,2025-02-19,2025-02-26,2025-03-03,2025-03-17,2025-03-17,Filled,1,,External,1012.38
+R3089,Engineering,Remote,Senior engineer,2024-11-14,2024-11-23,2024-11-25,2025-02-07,2025-02-07,Filled,1,,External,1442.29
+R3090,Operations,Leeds plant,Senior operative,2025-03-01,2025-03-08,2025-03-12,2025-04-03,2025-04-03,Filled,1,,External,1838.44
+R3091,Engineering,Remote,Engineering manager,2025-01-02,2025-01-08,2025-01-09,2025-03-05,2025-03-05,Filled,1,,External,1908.63
+R3092,Operations,Bolton DC,Warehouse operative,2025-03-06,2025-03-16,2025-03-20,2025-04-06,2025-04-06,Filled,1,,External,845.21
+R3093,Operations,Bolton DC,Warehouse operative,2025-02-25,2025-03-06,2025-03-11,2025-04-05,2025-04-05,Filled,1,,External,1218.74
+R3094,Operations,Leeds plant,Senior operative,2025-03-05,2025-03-12,2025-03-16,2025-04-09,2025-04-09,Filled,1,,External,1749.16
+R3095,Operations,Leeds plant,Warehouse operative,2025-03-22,2025-03-27,2025-03-28,2025-04-12,2025-04-12,Filled,1,,External,2459.58
+R3096,Customer Service,Manchester,Contact centre manager,2025-03-08,2025-03-12,2025-03-15,2025-04-02,2025-04-02,Filled,1,,External,2760.24
+R3097,Operations,Bolton DC,Warehouse operative,2025-03-20,2025-03-28,2025-04-01,2025-04-22,2025-04-22,Filled,1,,External,2222.14
+R3098,Customer Service,Manchester,Customer advisor,2025-02-09,2025-02-19,2025-02-20,2025-04-13,2025-04-13,Filled,1,30,External,1678.37
+R3099,Customer Service,Manchester,Senior advisor,2025-03-02,2025-03-08,2025-03-10,2025-04-07,2025-04-07,Filled,1,,External,1225.43
+R3100,Operations,Leeds plant,Senior operative,2025-03-30,2025-04-07,2025-04-10,2025-04-26,2025-04-26,Filled,1,,External,1502.01
+R3101,Operations,Bolton DC,Senior operative,2025-03-11,2025-03-23,2025-03-24,2025-04-22,2025-04-22,Filled,1,,External,1636.39
+R3102,Engineering,Remote,Senior engineer,2025-01-21,2025-01-28,2025-01-30,2025-03-27,2025-03-27,Filled,1,,External,11178
+R3103,Engineering,Remote,Software engineer,2024-12-02,2024-12-07,2024-12-11,2025-02-23,2025-02-23,Filled,1,,External,1643.37
+R3104,Customer Service,Manchester,Senior advisor,2025-04-04,2025-04-14,2025-04-16,2025-05-03,2025-05-03,Filled,1,,External,860.54
+R3105,Sales,Manchester,Account manager,2025-02-12,2025-02-23,2025-02-27,2025-04-13,2025-04-13,Filled,1,,External,1090.85
+R3106,Product,London HQ,Product designer,2025-02-22,2025-02-25,2025-02-26,2025-04-15,2025-04-15,Filled,1,,External,7650
+R3107,Operations,Leeds plant,Senior operative,2025-04-04,2025-04-15,2025-04-19,2025-05-17,2025-05-17,Filled,1,,External,2336.89
+R3108,Operations,Leeds plant,Warehouse operative,2025-03-20,2025-03-28,2025-04-01,2025-05-07,2025-05-07,Filled,1,17,External,2070.37
+R3109,Customer Service,Manchester,Customer advisor,2025-04-01,2025-04-07,2025-04-09,2025-05-01,2025-05-01,Filled,1,,External,1056.39
+R3110,Customer Service,Manchester,Team leader,2025-04-03,2025-04-12,2025-04-16,2025-05-06,2025-05-06,Filled,1,,External,2432.44
+R3111,Sales,London HQ,Senior account manager,2025-02-14,2025-02-16,2025-02-18,2025-04-12,2025-04-12,Filled,1,,External,2184.7
+R3112,Operations,Leeds plant,Warehouse operative,2025-04-13,2025-04-15,2025-04-16,2025-05-09,2025-05-09,Filled,1,,External,2016.37
+R3113,Customer Service,Manchester,Customer advisor,2025-04-11,2025-04-20,2025-04-25,2025-05-17,2025-05-17,Filled,1,,External,1495.22
+R3114,Customer Service,Manchester,Customer advisor,2025-04-07,2025-04-15,2025-04-18,2025-05-19,2025-05-19,Filled,1,,External,1215.46
+R3115,Sales,Manchester,Account manager,2025-02-27,2025-03-02,2025-03-04,2025-04-13,2025-04-13,Filled,1,,External,2497.72
+R3116,Operations,Bolton DC,Warehouse operative,2025-04-12,2025-04-19,2025-04-21,2025-05-20,2025-05-20,Filled,1,,External,1269.87
+R3117,Sales,Manchester,Sales manager,2025-03-01,2025-03-03,2025-03-05,2025-04-24,2025-04-24,Filled,1,,External,579.01
+R3118,Engineering,London HQ,Software engineer,2025-02-26,2025-03-08,2025-03-11,2025-05-16,2025-05-16,Filled,1,,External,911.64
+R3119,Operations,Leeds plant,Senior operative,2025-05-08,2025-05-10,2025-05-12,2025-06-11,2025-06-11,Filled,1,,External,2726.3
+R3120,Customer Service,Manchester,Senior advisor,2025-05-12,2025-05-22,2025-05-24,2025-06-12,2025-06-12,Filled,1,,External,2437.51
+R3121,Operations,Leeds plant,Warehouse operative,2025-03-25,2025-03-30,2025-04-03,2025-06-10,2025-06-10,Filled,1,40,External,823.56
+R3122,Operations,Leeds plant,Shift manager,2025-05-04,2025-05-08,2025-05-13,2025-06-07,2025-06-07,Filled,1,,External,944.62
+R3123,Operations,Leeds plant,Warehouse operative,2025-05-12,2025-05-18,2025-05-20,2025-06-17,2025-06-17,Filled,1,,External,2583.74
+R3124,Customer Service,Manchester,Customer advisor,2025-05-04,2025-05-07,2025-05-09,2025-06-09,2025-06-09,Filled,1,,External,2611.13
+R3125,Customer Service,Manchester,Customer advisor,2025-03-28,2025-03-31,2025-04-01,2025-06-18,2025-06-18,Filled,1,42,External,526.26
+R3126,Operations,Leeds plant,Warehouse operative,2025-05-28,2025-06-02,2025-06-05,2025-06-27,2025-06-27,Filled,1,,External,1479.88
+R3127,Customer Service,Manchester,Team leader,2025-05-28,2025-06-08,2025-06-09,2025-06-27,2025-06-27,Filled,1,,External,625.14
+R3128,Operations,Bolton DC,Senior operative,2025-05-17,2025-05-28,2025-05-29,2025-06-27,2025-06-27,Filled,1,,External,1596.51
+R3129,Operations,Leeds plant,Senior operative,2025-05-31,2025-06-12,2025-06-13,2025-07-04,2025-07-04,Filled,1,,External,1773.59
+R3130,Operations,Leeds plant,Shift manager,2025-04-22,2025-04-28,2025-05-03,2025-07-06,2025-07-06,Filled,1,42,External,1207.25
+R3131,Operations,Leeds plant,Team leader,2025-04-25,2025-04-30,2025-05-01,2025-07-01,2025-07-01,Filled,1,34,External,2506.28
+R3132,Customer Service,Manchester,Customer advisor,2025-06-08,2025-06-15,2025-06-16,2025-07-08,2025-07-08,Filled,1,,External,2764.83
+R3133,Customer Service,Manchester,Customer advisor,2025-06-01,2025-06-06,2025-06-10,2025-07-11,2025-07-11,Filled,1,,External,1905.91
+R3134,Product,London HQ,Product manager,2025-05-10,2025-05-16,2025-05-21,2025-07-19,2025-07-19,Filled,1,,External,2576.21
+R3135,Operations,Bolton DC,Senior operative,2025-06-02,2025-06-06,2025-06-10,2025-08-12,2025-08-12,Filled,1,40,External,2071.67
+R3136,Operations,Bolton DC,Warehouse operative,2025-06-24,2025-07-02,2025-07-04,2025-08-02,2025-08-02,Filled,1,,External,802.16
+R3137,People,London HQ,Recruitment manager,2025-06-01,2025-06-08,2025-06-10,2025-07-25,2025-07-25,Filled,1,,External,625.93
+R3138,Operations,Leeds plant,Senior operative,2025-07-23,2025-08-02,2025-08-06,2025-08-18,2025-08-18,Filled,1,,External,1669.53
+R3139,Operations,Leeds plant,Team leader,2025-07-05,2025-07-12,2025-07-15,2025-08-08,2025-08-08,Filled,1,,External,1092.15
+R3140,Customer Service,Manchester,Customer advisor,2025-07-06,2025-07-18,2025-07-23,2025-08-12,2025-08-12,Filled,1,,External,2786.71
+R3141,Sales,London HQ,Account manager,2025-06-08,2025-06-13,2025-06-16,2025-07-22,2025-07-22,Filled,1,,External,583.83
+R3142,Marketing,London HQ,Senior marketing executive,2025-05-21,2025-05-27,2025-05-29,2025-07-15,2025-07-15,Filled,1,,External,1972.01
+R3143,Operations,Bolton DC,Warehouse operative,2025-07-25,2025-08-01,2025-08-02,2025-08-18,2025-08-18,Filled,1,,External,701.15
+R3144,Customer Service,Manchester,Customer advisor,2025-07-12,2025-07-14,2025-07-18,2025-08-09,2025-08-09,Filled,1,,External,2102.81
+R3145,Operations,Bolton DC,Warehouse operative,2025-07-10,2025-07-21,2025-07-25,2025-08-22,2025-08-22,Filled,1,,External,463.05
+R3146,Operations,Leeds plant,Warehouse operative,2025-07-12,2025-07-14,2025-07-16,2025-08-29,2025-08-29,Filled,1,28,External,4446
+R3147,Sales,Manchester,Sales executive,2025-06-16,2025-06-19,2025-06-22,2025-08-06,2025-08-06,Filled,1,,External,554.38
+R3148,Engineering,Remote,Staff engineer,2025-04-02,2025-04-12,2025-04-16,2025-06-14,2025-06-14,Filled,1,,External,1290.13
+R3149,Product,London HQ,Product designer,2025-05-16,2025-05-20,2025-05-24,2025-07-28,2025-07-28,Filled,1,,External,1130.45
+R3150,Customer Service,Manchester,Customer advisor,2025-07-18,2025-07-29,2025-08-03,2025-08-22,2025-08-22,Filled,1,,External,850.38
+R3151,Operations,Leeds plant,Warehouse operative,2025-07-26,2025-08-03,2025-08-04,2025-09-10,2025-09-10,Filled,1,10,External,1940.85
+R3152,Operations,Leeds plant,Warehouse operative,2025-07-31,2025-08-10,2025-08-13,2025-08-28,2025-08-28,Filled,1,,External,2506.24
+R3153,Operations,Leeds plant,Senior operative,2025-08-08,2025-08-17,2025-08-22,2025-09-04,2025-09-04,Filled,1,,External,775.1
+R3154,Operations,Leeds plant,Warehouse operative,2025-08-02,2025-08-12,2025-08-17,2025-09-09,2025-09-09,Filled,1,,External,4446
+R3155,Engineering,Remote,Head of Engineering,2025-05-18,2025-05-26,2025-05-29,2025-08-22,2025-08-22,Filled,1,,External,1113.33
+R3156,Operations,Bolton DC,Warehouse operative,2025-08-20,2025-08-28,2025-08-31,2025-09-20,2025-09-20,Filled,1,,External,4446
+R3157,Customer Service,Manchester,Senior advisor,2025-07-09,2025-07-19,2025-07-21,2025-09-07,2025-09-07,Filled,1,30,External,5630.4
+R3158,Operations,Leeds plant,Senior operative,2025-08-16,2025-08-24,2025-08-26,2025-09-21,2025-09-21,Filled,1,,External,1487.03
+R3159,Operations,Leeds plant,Senior operative,2025-08-09,2025-08-19,2025-08-20,2025-09-20,2025-09-20,Filled,1,,External,1436.76
+R3160,Customer Service,Manchester,Customer advisor,2025-07-19,2025-07-27,2025-07-30,2025-09-26,2025-09-26,Filled,1,41,External,1910.97
+R3161,Operations,Leeds plant,Senior operative,2025-09-01,2025-09-07,2025-09-08,2025-09-27,2025-09-27,Filled,1,,External,1137.74
+R3162,Operations,Leeds plant,Shift manager,2025-09-08,2025-09-17,2025-09-20,2025-10-12,2025-10-12,Filled,1,,External,2472.74
+R3163,Operations,Leeds plant,Warehouse operative,2025-09-04,2025-09-06,2025-09-08,2025-10-04,2025-10-04,Filled,1,,External,1348.91
+R3164,Sales,Manchester,Sales executive,2025-07-06,2025-07-18,2025-07-21,2025-09-09,2025-09-09,Filled,1,,External,2380.04
+R3165,Operations,Leeds plant,Warehouse operative,2025-09-09,2025-09-20,2025-09-21,2025-10-18,2025-10-18,Filled,1,,External,964.22
+R3166,Customer Service,Manchester,Customer advisor,2025-08-31,2025-09-03,2025-09-08,2025-10-10,2025-10-10,Filled,1,18,External,583.74
+R3167,Customer Service,Manchester,Customer advisor,2025-09-15,2025-09-20,2025-09-24,2025-10-17,2025-10-17,Filled,1,,External,619.14
+R3168,Finance,Leeds plant,Finance assistant,2025-07-30,2025-08-10,2025-08-13,2025-10-09,2025-10-09,Filled,1,13,External,2428
+R3169,Operations,Leeds plant,Warehouse operative,2025-09-17,2025-09-25,2025-09-27,2025-10-20,2025-10-20,Filled,1,,External,2463.14
+R3170,Customer Service,Manchester,Customer advisor,2025-09-15,2025-09-20,2025-09-25,2025-10-16,2025-10-16,Filled,1,,External,553.5
+R3171,Customer Service,Manchester,Customer advisor,2025-09-23,2025-09-27,2025-09-29,2025-11-02,2025-11-02,Filled,1,,External,816.31
+R3172,Operations,Bolton DC,Warehouse operative,2025-10-04,2025-10-13,2025-10-15,2025-11-01,2025-11-01,Filled,1,,External,2349.74
+R3173,Operations,Bolton DC,Warehouse operative,2025-09-09,2025-09-12,2025-09-14,2025-11-08,2025-11-08,Filled,1,29,External,725.7
+R3174,Customer Service,Manchester,Customer advisor,2025-09-11,2025-09-16,2025-09-19,2025-11-13,2025-11-13,Filled,1,39,External,2760.13
+R3175,Operations,Bolton DC,Shift manager,2025-10-25,2025-11-04,2025-11-05,2025-11-22,2025-11-22,Filled,1,,External,739.57
+R3176,Operations,Leeds plant,Warehouse operative,2025-10-15,2025-10-17,2025-10-22,2025-11-15,2025-11-15,Filled,1,,External,740.14
+R3177,Customer Service,Manchester,Contact centre manager,2025-10-23,2025-10-31,2025-11-04,2025-11-20,2025-11-20,Filled,1,,External,1553.42
+R3178,Operations,Leeds plant,Shift manager,2025-10-19,2025-10-22,2025-10-27,2025-11-18,2025-11-18,Filled,1,,External,2796.18
+R3179,Operations,Leeds plant,Team leader,2025-10-07,2025-10-18,2025-10-19,2025-11-18,2025-11-18,Filled,1,,External,2797.7
+R3180,Customer Service,Manchester,Customer advisor,2025-10-15,2025-10-19,2025-10-22,2025-11-10,2025-11-10,Filled,1,,External,2365.98
+R3181,Product,London HQ,Product manager,2025-08-27,2025-09-07,2025-09-08,2025-11-12,2025-11-12,Filled,1,,External,2774.68
+R3182,Operations,Bolton DC,Shift manager,2025-10-25,2025-11-06,2025-11-07,2025-11-24,2025-11-24,Filled,1,,External,2298.73
+R3183,Engineering,London HQ,Software engineer,2025-07-03,2025-07-14,2025-07-18,2025-09-23,2025-09-23,Filled,1,,External,772.78
+R3184,Customer Service,Manchester,Senior advisor,2025-10-12,2025-10-19,2025-10-21,2025-11-24,2025-11-24,Filled,1,,External,509.94
+R3185,People,London HQ,HR advisor,2025-09-14,2025-09-20,2025-09-22,2025-11-04,2025-11-04,Filled,1,14,External,2100.52
+R3186,Operations,Bolton DC,Team leader,2025-10-28,2025-11-07,2025-11-11,2025-12-06,2025-12-06,Filled,1,,External,971.78
+R3187,Operations,Leeds plant,Senior operative,2025-11-10,2025-11-14,2025-11-16,2025-12-08,2025-12-08,Filled,1,,External,5814
+R3188,Operations,Leeds plant,Warehouse operative,2025-11-13,2025-11-22,2025-11-23,2025-12-08,2025-12-08,Filled,1,,External,945.21
+R3189,Sales,Manchester,Regional sales director,2025-09-29,2025-10-09,2025-10-11,2025-11-21,2025-11-21,Filled,1,,External,2670.99
+R3190,Operations,Leeds plant,Senior operative,2025-10-23,2025-10-28,2025-10-29,2025-12-11,2025-12-11,Filled,1,16,External,826.08
+R3191,Operations,Bolton DC,Team leader,2025-11-08,2025-11-17,2025-11-20,2025-12-10,2025-12-10,Filled,1,,External,2029.92
+R3192,Operations,Leeds plant,Warehouse operative,2025-11-02,2025-11-09,2025-11-10,2025-12-04,2025-12-04,Filled,1,,External,849.22
+R3193,Operations,Bolton DC,Warehouse operative,2025-11-10,2025-11-12,2025-11-17,2025-12-06,2025-12-06,Filled,1,,External,593.82
+R3194,Sales,London HQ,Account manager,2025-08-23,2025-09-04,2025-09-07,2025-10-31,2025-10-31,Filled,1,,External,2181.26
+R3195,Engineering,Remote,Software engineer,2025-08-02,2025-08-05,2025-08-07,2025-10-24,2025-10-24,Filled,1,,External,1000.19
+R3196,Operations,Leeds plant,Warehouse operative,2025-11-18,2025-11-21,2025-11-24,2025-12-07,2025-12-07,Filled,1,,External,1809.55
+R3197,Operations,Leeds plant,Team leader,2025-11-15,2025-11-25,2025-11-27,2025-12-13,2025-12-13,Filled,1,,External,1654.56
+R3198,Engineering,London HQ,Software engineer,2025-08-18,2025-08-25,2025-08-27,2025-11-11,2025-11-11,Filled,1,,External,1175.55
+R3199,People,London HQ,HR advisor,2025-10-10,2025-10-21,2025-10-24,2025-12-01,2025-12-01,Filled,1,,External,2367.78
+R3200,Customer Service,Manchester,Customer advisor,2025-11-21,2025-12-01,2025-12-05,2025-12-20,2025-12-20,Filled,1,,External,1496.08
+R3201,Operations,Bolton DC,Warehouse operative,2025-12-05,2025-12-10,2025-12-15,2026-01-01,2026-01-01,Filled,1,,External,1004.85
+R3202,Operations,Bolton DC,Shift manager,2025-12-07,2025-12-14,2025-12-17,2026-01-04,2026-01-04,Filled,1,,External,1393.03
+R3203,Operations,Leeds plant,Warehouse operative,2025-12-22,2025-12-25,2025-12-29,2026-01-12,2026-01-12,Filled,1,,External,750.84
+R3204,Operations,Bolton DC,Warehouse operative,2025-12-08,2025-12-19,2025-12-23,2026-01-12,2026-01-12,Filled,1,,External,2504.24
+R3205,Sales,London HQ,Senior account manager,2025-11-01,2025-11-08,2025-11-10,2026-01-01,2026-01-01,Filled,1,,External,1476.02
+R3206,Customer Service,Manchester,Senior advisor,2025-12-06,2025-12-15,2025-12-18,2026-01-19,2026-01-19,Filled,1,,External,1129.83
+R3207,Operations,Bolton DC,Shift manager,2025-12-29,2026-01-09,2026-01-14,2026-02-09,2026-02-09,Filled,1,,External,2518.15
+R3208,Sales,London HQ,Account manager,2025-12-02,2025-12-14,2025-12-16,2026-01-22,2026-01-22,Filled,1,,External,2442.28
+R3209,Sales,Manchester,Account manager,2025-11-15,2025-11-26,2025-11-27,2026-01-17,2026-01-17,Filled,1,,External,549.46
+R3210,Product,London HQ,Product manager,2025-11-19,2025-11-21,2025-11-22,2026-01-26,2026-01-26,Filled,1,,External,1507.97
+R3211,Operations,Leeds plant,Warehouse operative,2025-12-12,2025-12-16,2025-12-18,2026-02-11,2026-02-11,Filled,1,39,External,1008.86
+R3212,Sales,Manchester,Account manager,2025-12-04,2025-12-13,2025-12-18,2026-01-25,2026-01-25,Filled,1,,External,1715.61
+R3213,Engineering,Remote,Senior engineer,2025-08-30,2025-09-10,2025-09-11,2025-12-09,2025-12-09,Filled,1,,External,2423.41
+R3214,Customer Service,Manchester,Customer advisor,2025-12-23,2026-01-03,2026-01-08,2026-02-06,2026-02-06,Filled,1,,External,1614.08
+R3215,Operations,Bolton DC,Warehouse operative,2026-01-17,2026-01-28,2026-01-31,2026-03-02,2026-03-02,Filled,1,,External,1313.5
+R3216,Operations,Leeds plant,Warehouse operative,2026-01-25,2026-02-01,2026-02-06,2026-03-06,2026-03-06,Filled,1,,External,1531.37
+R3217,Customer Service,Manchester,Customer advisor,2026-01-21,2026-01-31,2026-02-03,2026-02-22,2026-02-22,Filled,1,,External,612.61
+R3218,Customer Service,Manchester,Customer advisor,2025-12-23,2025-12-27,2025-12-30,2026-02-24,2026-02-24,Filled,1,31,External,2112.15
+R3219,Engineering,London HQ,Senior engineer,2025-11-05,2025-11-11,2025-11-15,2026-01-28,2026-01-28,Filled,1,,External,647.74
+R3220,Engineering,London HQ,Software engineer,2025-11-22,2025-11-24,2025-11-27,2026-02-03,2026-02-03,Filled,1,,External,8262
+R3221,Operations,Bolton DC,Team leader,2026-02-09,2026-02-11,2026-02-12,2026-03-11,2026-03-11,Filled,1,,External,2009.23
+R3222,Operations,Leeds plant,Warehouse operative,2026-02-14,2026-02-19,2026-02-21,2026-03-16,2026-03-16,Filled,1,,External,1085.69
+R3223,Operations,Bolton DC,Warehouse operative,2026-02-20,2026-02-23,2026-02-26,2026-03-17,2026-03-17,Filled,1,,External,2286.66
+R3224,Sales,London HQ,Sales executive,2025-12-24,2026-01-03,2026-01-05,2026-02-12,2026-02-12,Filled,1,,External,1679.95
+R3225,Operations,Bolton DC,Senior operative,2026-02-11,2026-02-13,2026-02-17,2026-03-15,2026-03-15,Filled,1,,External,5814
+R3226,Operations,Bolton DC,Warehouse operative,2026-02-21,2026-02-24,2026-03-01,2026-03-12,2026-03-12,Filled,1,,External,1748.01
+R3227,Customer Service,Manchester,Customer advisor,2026-02-08,2026-02-20,2026-02-21,2026-03-21,2026-03-21,Filled,1,,External,1683.27
+R3228,Product,London HQ,Product manager,2025-12-31,2026-01-12,2026-01-13,2026-03-09,2026-03-09,Filled,1,,External,788.88
+R3229,Operations,Leeds plant,Warehouse operative,2026-02-27,2026-03-05,2026-03-07,2026-03-24,2026-03-24,Filled,1,,External,1663.92
+R3230,Sales,Manchester,Senior account manager,2025-12-10,2025-12-19,2025-12-22,2026-02-13,2026-02-13,Filled,1,,External,731.83
+R3231,Customer Service,Manchester,Senior advisor,2026-02-08,2026-02-16,2026-02-21,2026-03-18,2026-03-18,Filled,1,,External,1331.85
+R3232,Operations,Bolton DC,Warehouse operative,2026-02-25,2026-03-04,2026-03-06,2026-03-30,2026-03-30,Filled,1,,External,947.06
+R3233,Operations,Leeds plant,Warehouse operative,2026-02-22,2026-03-03,2026-03-08,2026-04-03,2026-04-03,Filled,1,,External,2375.3
+R3234,Customer Service,Manchester,Senior advisor,2026-02-27,2026-03-03,2026-03-06,2026-03-25,2026-03-25,Filled,1,,External,2430.69
+R3235,Customer Service,Manchester,Contact centre manager,2026-02-20,2026-02-23,2026-02-28,2026-03-29,2026-03-29,Filled,1,,External,2314.95
+R3236,Sales,London HQ,Sales manager,2026-01-14,2026-01-21,2026-01-26,2026-02-23,2026-02-23,Filled,1,,External,2542.02
+R3237,Operations,Leeds plant,Warehouse operative,2026-03-18,2026-03-22,2026-03-27,2026-04-08,2026-04-08,Filled,1,,External,4446
+R3238,Operations,Bolton DC,Warehouse operative,2026-03-21,2026-03-23,2026-03-24,2026-04-08,2026-04-08,Filled,1,,External,2555.06
+R3239,Operations,Leeds plant,Warehouse operative,2026-03-13,2026-03-18,2026-03-23,2026-04-17,2026-04-17,Filled,1,,External,2620.71
+R3240,Customer Service,Manchester,Senior advisor,2026-03-20,2026-03-28,2026-03-29,2026-04-20,2026-04-20,Filled,1,,External,2402.8
+R3241,Engineering,London HQ,Head of Engineering,2026-01-24,2026-02-02,2026-02-07,2026-03-29,2026-03-29,Filled,1,,External,2592.04
+R3242,Customer Service,Manchester,Customer advisor,2026-03-18,2026-03-24,2026-03-27,2026-04-29,2026-04-29,Filled,1,,External,712.73
+R3243,Customer Service,Manchester,Senior advisor,2026-03-21,2026-03-27,2026-03-30,2026-04-28,2026-04-28,Filled,1,,External,2038.37
+R3244,Operations,Leeds plant,Warehouse operative,2026-03-27,2026-04-04,2026-04-09,2026-04-30,2026-04-30,Filled,1,,External,2301.4
+R3245,Engineering,London HQ,Senior engineer,2026-01-18,2026-01-25,2026-01-28,2026-03-18,2026-03-18,Filled,1,,External,1482.57
+R3246,Operations,Leeds plant,Senior operative,2026-03-31,2026-04-06,2026-04-08,2026-05-02,2026-05-02,Filled,1,,External,2027.53
+R3247,Customer Service,Manchester,Customer advisor,2026-04-11,2026-04-15,2026-04-18,2026-05-07,2026-05-07,Filled,1,,External,2468.02
+R3248,Operations,Bolton DC,Team leader,2026-04-18,2026-04-28,2026-05-02,2026-05-18,2026-05-18,Filled,1,,External,2364.64
+R3249,Operations,Bolton DC,Senior operative,2026-04-11,2026-04-21,2026-04-24,2026-05-21,2026-05-21,Filled,1,,External,462.86
+R3250,Operations,Leeds plant,Team leader,2026-04-13,2026-04-19,2026-04-23,2026-05-20,2026-05-20,Filled,1,,External,1809.56
+R3251,Finance,London HQ,Senior accountant,2026-03-02,2026-03-09,2026-03-14,2026-04-27,2026-04-27,Filled,1,,External,2472.45
+R3252,Customer Service,Manchester,Customer advisor,2026-04-13,2026-04-24,2026-04-28,2026-05-29,2026-05-29,Filled,1,,External,902.35
+R3253,Operations,Bolton DC,Warehouse operative,2026-05-04,2026-05-09,2026-05-11,2026-06-05,2026-06-05,Filled,1,,External,1867.67
+R3254,Operations,Bolton DC,Shift manager,2026-05-16,2026-05-23,2026-05-25,2026-06-10,2026-06-10,Filled,1,,External,1408.73
+R3255,Operations,Bolton DC,Warehouse operative,2026-05-01,2026-05-11,2026-05-15,2026-06-08,2026-06-08,Filled,1,,External,1499.26
+R3256,Customer Service,Manchester,Senior advisor,2026-05-08,2026-05-12,2026-05-16,2026-06-04,2026-06-04,Filled,1,,External,2432.55
+R3257,Engineering,Remote,Senior engineer,2026-02-17,2026-02-23,2026-02-28,2026-04-28,2026-04-28,Filled,1,,External,1510.58
+R3258,Operations,Leeds plant,Shift manager,2026-05-11,2026-05-14,2026-05-16,2026-06-07,2026-06-07,Filled,1,,External,10602
+R3259,Operations,Bolton DC,Senior operative,2026-05-29,2026-06-03,2026-06-04,2026-06-22,2026-06-22,Filled,1,,External,435.92
+R3260,Marketing,London HQ,Marketing manager,2026-04-06,2026-04-10,2026-04-15,2026-05-12,2026-05-12,Filled,1,,External,11160
+R3261,Engineering,London HQ,Staff engineer,2026-02-04,2026-02-10,2026-02-12,2026-05-01,2026-05-01,Filled,1,,External,1712.44
+R3262,Engineering,London HQ,Staff engineer,2026-03-03,2026-03-15,2026-03-18,2026-05-13,2026-05-13,Filled,1,,External,704.62
+R3263,Operations,Bolton DC,Warehouse operative,2026-06-18,2026-06-21,2026-06-23,2026-07-11,2026-07-11,Filled,1,,External,4446
+R3264,Sales,Manchester,Sales executive,2026-04-16,2026-04-24,2026-04-29,2026-06-14,2026-06-14,Filled,1,,External,1393.56
+R3265,Customer Service,Manchester,Customer advisor,2026-06-09,2026-06-14,2026-06-16,2026-07-09,2026-07-09,Filled,1,,External,4305.6
+R3266,Customer Service,Manchester,Customer advisor,2026-06-08,2026-06-12,2026-06-13,2026-07-02,2026-07-02,Filled,1,,External,2280.15
+R3267,Customer Service,Manchester,Customer advisor,2026-06-01,2026-06-13,2026-06-18,2026-07-12,2026-07-12,Filled,1,,External,1255.57
+R3268,Sales,London HQ,Sales manager,2026-04-29,2026-05-11,2026-05-15,2026-06-12,2026-06-12,Filled,1,,External,1176.42
+R3269,Engineering,London HQ,Engineering manager,2026-03-27,2026-03-31,2026-04-03,2026-06-30,2026-06-30,Filled,1,,External,1645.52
+R3270,Operations,Bolton DC,Senior operative,2026-06-21,2026-06-25,2026-06-30,2026-07-26,2026-07-26,Filled,1,,External,2577.86
+R3271,Operations,Leeds plant,Shift manager,2026-06-11,2026-06-22,2026-06-23,2026-07-17,2026-07-17,Filled,1,,External,10602
+R3272,Operations,Bolton DC,Warehouse operative,2026-06-17,2026-06-20,2026-06-24,2026-07-20,2026-07-20,Filled,1,,External,2737.71
+R3273,Sales,Manchester,Sales executive,2026-05-31,2026-06-04,2026-06-05,2026-07-19,2026-07-19,Filled,1,,External,1071.72
+R3274,Operations,Bolton DC,Warehouse operative,2026-06-26,2026-07-03,2026-07-07,2026-08-01,2026-08-01,Filled,1,,External,1038.62
+R3275,Marketing,London HQ,Senior marketing executive,2026-05-03,2026-05-11,2026-05-15,2026-06-25,2026-06-25,Filled,1,,External,1377.04
+R3276,Operations,Bolton DC,Warehouse operative,2026-06-27,2026-07-06,2026-07-07,2026-08-01,2026-08-01,Filled,1,,External,4446
+R3277,Customer Service,Manchester,Contact centre manager,2026-06-30,2026-07-06,2026-07-09,2026-07-30,2026-07-30,Filled,1,,External,10267.2
+R3278,Marketing,London HQ,Marketing assistant,2026-05-20,2026-05-25,2026-05-29,2026-07-11,2026-07-11,Filled,1,,External,809.66
+R3279,Operations,Bolton DC,Warehouse operative,2026-07-18,2026-07-23,2026-07-27,2026-08-10,2026-08-10,Filled,1,,External,2158.81
+R3280,Operations,Leeds plant,Senior operative,2026-06-19,2026-06-22,2026-06-23,2026-08-17,2026-08-17,Filled,1,34,External,450.66
+R3281,Customer Service,Manchester,Customer advisor,2026-07-08,2026-07-15,2026-07-18,2026-08-03,2026-08-03,Filled,1,,External,2490.45
+R3282,Customer Service,Manchester,Customer advisor,2026-07-13,2026-07-21,2026-07-26,2026-08-16,2026-08-16,Filled,1,,External,2431.86
+R3283,Engineering,Remote,Software engineer,2026-04-13,2026-04-24,2026-04-25,2026-06-13,2026-06-13,Filled,1,,External,1439.34
+R3284,Customer Service,Manchester,Customer advisor,2026-07-30,2026-08-04,2026-08-08,2026-08-22,2026-08-22,Filled,1,,External,805.83
+R3285,Product,London HQ,Senior product manager,2026-05-15,2026-05-25,2026-05-30,2026-07-23,2026-07-23,Filled,1,,External,1253.77
+R3286,Engineering,London HQ,Software engineer,2026-04-22,2026-05-01,2026-05-03,2026-06-29,2026-06-29,Filled,1,,External,2704.5
+R3287,Operations,Leeds plant,Warehouse operative,2026-07-29,2026-08-06,2026-08-11,2026-08-25,2026-08-25,Filled,1,,External,2455.65
+R3288,Customer Service,Manchester,Customer advisor,2026-07-15,2026-07-20,2026-07-24,2026-08-21,2026-08-21,Filled,1,,External,1795.63
+R3289,Operations,Bolton DC,Senior operative,2026-07-27,2026-08-04,2026-08-05,2026-09-02,2026-09-02,Filled,1,,External,2417.86
+R3290,Operations,Leeds plant,Warehouse operative,2026-07-21,2026-08-02,2026-08-07,2026-08-31,2026-08-31,Filled,1,,External,515.57
+R3291,Sales,Manchester,Account manager,2026-06-16,2026-06-21,2026-06-25,2026-08-04,2026-08-04,Filled,1,,External,2353.02
+R3292,Operations,Leeds plant,Shift manager,2026-08-22,2026-08-29,2026-09-03,2026-09-18,2026-09-18,Filled,1,,External,2615.19
+R3293,Operations,Bolton DC,Team leader,2026-08-07,2026-08-18,2026-08-19,2026-09-19,2026-09-19,Filled,1,,External,809.52
+R3294,Sales,London HQ,Account manager,2026-07-25,2026-07-27,2026-07-31,2026-09-03,2026-09-03,Filled,1,,External,924.02
+R3295,Sales,Manchester,Account manager,2026-06-30,2026-07-03,2026-07-05,2026-08-15,2026-08-15,Filled,1,,External,2214.49
+R3296,Engineering,London HQ,Engineering manager,2024-04-13,2024-04-24,2024-04-27,2024-06-09,2024-06-09,Filled,1,,Internal,227.91
+R3297,Finance,London HQ,Senior accountant,2024-04-25,2024-05-01,2024-05-02,2024-05-24,2024-05-24,Filled,1,,Internal,42.6
+R3298,Engineering,London HQ,Staff engineer,2024-07-07,2024-07-19,2024-07-20,2024-09-10,2024-09-10,Filled,1,,Internal,46.05
+R3299,Engineering,London HQ,Senior engineer,2024-10-02,2024-10-13,2024-10-14,2024-11-29,2024-11-29,Filled,1,,Internal,192.66
+R3300,Customer Service,Manchester,Team leader,2025-02-24,2025-03-04,2025-03-09,2025-04-01,2025-04-01,Filled,1,,Internal,18.96
+R3301,Product,London HQ,Senior product manager,2025-05-27,2025-06-08,2025-06-09,2025-07-24,2025-07-24,Filled,1,,Internal,54.94
+R3302,Marketing,London HQ,Senior marketing executive,2025-08-29,2025-09-01,2025-09-06,2025-10-03,2025-10-03,Filled,1,,Internal,130.47
+R3303,Marketing,London HQ,Senior marketing executive,2025-10-20,2025-10-27,2025-10-28,2025-11-29,2025-11-29,Filled,1,,Internal,47.52
+R3304,Finance,London HQ,Senior accountant,2026-01-17,2026-01-22,2026-01-23,2026-02-26,2026-02-26,Filled,1,,Internal,225.27
+R3305,Engineering,London HQ,Staff engineer,2026-02-18,2026-02-25,2026-03-01,2026-04-17,2026-04-17,Filled,1,,Internal,17.56
+R3306,Operations,Leeds plant,Shift manager,2026-06-23,2026-06-30,2026-07-05,2026-07-09,2026-07-09,Filled,1,,Internal,178.88
+R3307,Marketing,London HQ,Marketing manager,2026-06-10,2026-06-14,2026-06-15,2026-07-24,2026-07-24,Filled,1,,Internal,168.64
+R3308,Customer Service,Manchester,Contact centre manager,2026-08-26,2026-08-29,2026-09-01,2026-09-09,2026-09-09,Filled,1,,Internal,40.6
+R3309,Operations,Leeds plant,Seasonal operative,2024-08-16,2024-08-18,2024-08-22,2024-11-06,2024-11-06,Filled,25,,External,3500
+R3310,Operations,Leeds plant,Seasonal operative,2025-08-14,2025-08-18,2025-08-23,2025-11-06,2025-11-06,Filled,24,,External,3360
+R3311,Engineering,London HQ,Software engineer,2026-05-27,2026-05-29,2026-05-31,,,Open,1,,,
+R3312,Engineering,London HQ,Software engineer,2026-06-12,2026-06-17,2026-06-21,,,Open,1,,,
+R3313,Engineering,London HQ,Software engineer,2026-05-23,2026-05-29,2026-06-01,,,Open,1,,,
+R3314,Engineering,London HQ,Software engineer,2026-08-27,2026-09-04,2026-09-08,,,On hold,1,18,,
+R3315,Engineering,London HQ,Software engineer,2026-06-12,2026-06-16,2026-06-18,,,Open,1,,,
+R3316,Engineering,London HQ,Software engineer,2026-08-16,2026-08-23,2026-08-25,,,Open,1,,,
+R3317,Engineering,London HQ,Software engineer,2026-06-11,2026-06-14,2026-06-15,,,Open,1,,,
+R3318,Customer Service,Manchester,Customer advisor,2026-08-08,2026-08-12,2026-08-13,,,Open,1,,,
+R3319,Customer Service,Manchester,Customer advisor,2026-09-05,2026-09-11,2026-09-16,,,Open,1,,,
+R3320,Customer Service,Manchester,Customer advisor,2026-07-23,2026-08-04,2026-08-08,,,Open,1,,,
+R3321,Customer Service,Manchester,Customer advisor,2026-09-09,2026-09-13,2026-09-18,,,On hold,1,39,,
+R3322,Customer Service,Manchester,Customer advisor,2026-07-22,2026-08-01,2026-08-03,,,Open,1,,,
+R3323,Sales,London HQ,Account manager,2026-08-28,2026-09-06,2026-09-08,,,Open,1,,,
+R3324,Sales,London HQ,Account manager,2026-09-02,2026-09-14,2026-09-15,,,Open,1,,,
+R3325,Sales,London HQ,Account manager,2026-08-07,2026-08-15,2026-08-17,,,Open,1,,,
+R3326,Operations,Leeds plant,Warehouse operative,2026-07-21,2026-07-25,2026-07-27,,,Open,1,,,
+R3327,Operations,Leeds plant,Warehouse operative,2026-08-30,2026-09-10,2026-09-13,,,Open,1,,,
+R3328,Operations,Leeds plant,Warehouse operative,2026-07-28,2026-08-08,2026-08-10,,,On hold,1,20,,
+R3329,Product,London HQ,Product analyst,2026-07-24,2026-08-01,2026-08-05,,,Open,1,,,
+R3330,Marketing,London HQ,Marketing assistant,2026-07-22,2026-07-28,2026-08-01,,,Open,1,,,
+R3331,Finance,London HQ,Finance assistant,2026-09-15,2026-09-18,2026-09-19,,,Open,1,,,
+R3332,People,London HQ,HR advisor,2025-10-01,2025-10-04,2025-10-05,,2025-10-25,Cancelled,1,,,
+R3333,People,London HQ,HR advisor,2026-02-14,2026-02-20,2026-02-22,,2026-04-03,Cancelled,1,,,
+R3334,People,London HQ,HR advisor,2026-05-06,2026-05-10,2026-05-14,,2026-06-20,Cancelled,1,,,
+R3335,Finance,London HQ,Accountant,2025-04-02,2025-04-13,2025-04-16,,2025-05-14,Cancelled,1,,,
+R3336,Finance,London HQ,Accountant,2025-07-25,2025-07-31,2025-08-03,,2025-08-15,Cancelled,1,,,
+R3337,People,London HQ,HR advisor,2024-10-22,2024-11-03,2024-11-05,,2024-12-18,Cancelled,1,,,
+R3338,Customer Service,Manchester,Senior advisor,2026-01-18,2026-01-30,2026-02-02,,2026-02-26,Cancelled,1,,,
+R3339,Sales,London HQ,Account manager,2025-04-02,2025-04-06,2025-04-11,,2025-05-19,Cancelled,1,,,
+R3340,Engineering,London HQ,Software engineer,2025-01-11,2025-01-21,2025-01-24,,2025-02-11,Cancelled,1,,,
+R3341,Marketing,London HQ,Marketing executive,2025-10-04,2025-10-15,2025-10-16,,2025-10-30,Cancelled,1,,,
+R3342,People,London HQ,HR advisor,2025-10-28,2025-10-31,2025-11-03,,2025-12-13,Cancelled,1,,,

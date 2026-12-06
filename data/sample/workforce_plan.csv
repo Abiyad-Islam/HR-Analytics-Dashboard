@@ -1,0 +1,109 @@
+month,department,planned_headcount
+2025-10,Engineering,53
+2025-11,Engineering,54
+2025-12,Engineering,56
+2026-01,Engineering,57
+2026-02,Engineering,58
+2026-03,Engineering,60
+2026-04,Engineering,61
+2026-05,Engineering,62
+2026-06,Engineering,63
+2026-07,Engineering,64
+2026-08,Engineering,66
+2026-09,Engineering,67
+2025-10,Operations,205
+2025-11,Operations,206
+2025-12,Operations,206
+2026-01,Operations,207
+2026-02,Operations,208
+2026-03,Operations,209
+2026-04,Operations,210
+2026-05,Operations,211
+2026-06,Operations,212
+2026-07,Operations,212
+2026-08,Operations,213
+2026-09,Operations,214
+2025-10,Customer Service,65
+2025-11,Customer Service,66
+2025-12,Customer Service,66
+2026-01,Customer Service,67
+2026-02,Customer Service,67
+2026-03,Customer Service,68
+2026-04,Customer Service,68
+2026-05,Customer Service,68
+2026-06,Customer Service,69
+2026-07,Customer Service,69
+2026-08,Customer Service,70
+2026-09,Customer Service,70
+2025-10,Sales,52
+2025-11,Sales,53
+2025-12,Sales,54
+2026-01,Sales,54
+2026-02,Sales,54
+2026-03,Sales,55
+2026-04,Sales,56
+2026-05,Sales,56
+2026-06,Sales,56
+2026-07,Sales,57
+2026-08,Sales,58
+2026-09,Sales,58
+2025-10,Product,26
+2025-11,Product,27
+2025-12,Product,27
+2026-01,Product,27
+2026-02,Product,28
+2026-03,Product,28
+2026-04,Product,28
+2026-05,Product,29
+2026-06,Product,29
+2026-07,Product,29
+2026-08,Product,30
+2026-09,Product,30
+2025-10,Marketing,23
+2025-11,Marketing,23
+2025-12,Marketing,24
+2026-01,Marketing,24
+2026-02,Marketing,24
+2026-03,Marketing,24
+2026-04,Marketing,24
+2026-05,Marketing,24
+2026-06,Marketing,24
+2026-07,Marketing,25
+2026-08,Marketing,25
+2026-09,Marketing,25
+2025-10,Finance,15
+2025-11,Finance,15
+2025-12,Finance,15
+2026-01,Finance,15
+2026-02,Finance,15
+2026-03,Finance,16
+2026-04,Finance,16
+2026-05,Finance,16
+2026-06,Finance,16
+2026-07,Finance,16
+2026-08,Finance,16
+2026-09,Finance,16
+2025-10,People,12
+2025-11,People,12
+2025-12,People,12
+2026-01,People,12
+2026-02,People,12
+2026-03,People,12
+2026-04,People,13
+2026-05,People,13
+2026-06,People,13
+2026-07,People,13
+2026-08,People,13
+2026-09,People,13
+2025-10,Leadership,6
+2025-11,Leadership,6
+2025-12,Leadership,6
+2026-01,Leadership,6
+2026-02,Leadership,6
+2026-03,Leadership,6
+2026-04,Leadership,6
+2026-05,Leadership,6
+2026-06,Leadership,6
+2026-07,Leadership,6
+2026-08,Leadership,6
+2026-09,Leadership,6

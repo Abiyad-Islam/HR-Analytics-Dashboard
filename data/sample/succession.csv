@@ -1,0 +1,26 @@
+role_id,role_name,critical,successor_id,readiness
+CR-01,Chief executive,Yes,E10151,Ready now
+CR-02,Chief financial officer,Yes,E11894,3+ years
+CR-02,Chief financial officer,Yes,E10197,3+ years
+CR-03,Chief operating officer,Yes,,
+CR-04,Chief people officer,Yes,E11315,1-2 years
+CR-05,Chief technology officer,Yes,,
+CR-06,Chief commercial officer,Yes,,
+CR-07,Head of Sales,Yes,E10404,Ready now
+CR-08,Head of Product (key accounts),Yes,,
+CR-09,Head of People (key accounts),Yes,,
+CR-10,Head of Customer Service,Yes,,
+CR-11,Head of Finance,Yes,E10677,1-2 years
+CR-11,Head of Finance,Yes,E10920,1-2 years
+CR-12,Head of Operations,Yes,,
+CR-13,Head of Marketing,Yes,E10105,Ready now
+CR-14,Head of Engineering,Yes,E10505,1-2 years
+CR-15,Engineering manager (Remote),Yes,E10685,Ready now
+CR-15,Engineering manager (Remote),Yes,E10903,1-2 years
+CR-16,Engineering manager (London HQ),Yes,E11156,1-2 years
+CR-17,Group product manager (key accounts) (London HQ),Yes,E11620,1-2 years
+CR-17,Group product manager (key accounts) (London HQ),Yes,E11822,Ready now
+CR-18,People manager (London HQ),Yes,E11722,Ready now
+CR-19,Engineering manager (London HQ),Yes,,
+CR-20,Regional sales director (quality) (Manchester),Yes,E10153,Ready now
+CR-20,Regional sales director (quality) (Manchester),Yes,E10155,3+ years
