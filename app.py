@@ -53,14 +53,9 @@ def panel():
     return st.container(border=True)
 
 
-def theme_mode() -> str:
-    try:
-        return "dark" if st.context.theme.type == "dark" else "light"
-    except AttributeError:
-        return "light"
-
-
-P = th.get(theme_mode())
+# The app is locked to one light theme (.streamlit/config.toml) so Streamlit's own widgets and the
+# custom HTML blocks and charts always use the same colours, whatever the browser's dark-mode setting.
+P = th.LIGHT
 H(th.app_css(P))
 
 

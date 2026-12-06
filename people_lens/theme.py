@@ -95,13 +95,10 @@ def app_css(p: Palette) -> str:
 .pl-big small {{ display:block; font-family:{FONT_MONO}; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:{p.fg3}; font-weight:400; margin-top:6px; }}
 @media (max-width:640px) {{ .pl-brief {{ grid-template-columns:1fr; }} .pl-big {{ text-align:left; }} }}
 .pl-kcap {{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:4px 12px; margin-bottom:8px; }}
-.pl-kpis {{ display:grid; grid-template-columns:repeat(var(--n),minmax(0,1fr)); border:1px solid {p.line}; border-radius:6px; background:{p.surface}; margin-bottom:14px; }}
-.pl-kpi {{ padding:14px 16px 12px; border-left:1px solid {p.line}; min-width:0; }}
-.pl-kpi:first-child {{ border-left:0; }}
-@media (max-width:1100px) {{ .pl-kpis {{ grid-template-columns:repeat(3,minmax(0,1fr)); }} .pl-kpi:nth-child(3n+1) {{ border-left:0; }} .pl-kpi:nth-child(n+4) {{ border-top:1px solid {p.line}; }} }}
-@media (max-width:560px) {{ .pl-kpis {{ grid-template-columns:repeat(2,minmax(0,1fr)); }} .pl-kpi {{ border-left:0!important; border-top:1px solid {p.line}; }} .pl-kpi:nth-child(-n+2) {{ border-top:0; }} .pl-kpi:nth-child(even) {{ border-left:1px solid {p.line}!important; }} }}
-.pl-kpi .l {{ font-size:12.5px; color:{p.fg2}; font-weight:500; }}
-.pl-kpi .v {{ font-family:{FONT_DISPLAY}; font-size:25px; font-weight:650; letter-spacing:-.02em; line-height:1.15; color:{p.fg}; font-variant-numeric:tabular-nums; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }}
+.pl-kpis {{ display:flex; flex-wrap:wrap; gap:1px; background:{p.line}; border:1px solid {p.line}; border-radius:6px; overflow:hidden; margin-bottom:14px; }}
+.pl-kpi {{ flex:1 1 150px; padding:13px 15px 11px; background:{p.surface}; min-width:0; }}
+.pl-kpi .l {{ font-size:12.5px; color:{p.fg2}; font-weight:500; min-height:2.6em; line-height:1.3; }}
+.pl-kpi .v {{ font-family:{FONT_DISPLAY}; font-size:clamp(19px,1.9vw,25px); font-weight:650; letter-spacing:-.02em; line-height:1.15; color:{p.fg}; font-variant-numeric:tabular-nums; white-space:nowrap; }}
 .pl-kpi .f {{ display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:4px 6px; min-height:24px; margin-top:4px; }}
 .pl-delta {{ display:inline-flex; gap:3px; font-size:12px; font-weight:600; padding:1px 6px; border-radius:4px; white-space:nowrap; }}
 .pl-delta.up {{ color:{p.good}; background:{p.good_bg}; }} .pl-delta.down {{ color:{p.bad}; background:{p.bad_bg}; }} .pl-delta.flat {{ color:{p.fg3}; background:{p.surface2}; }}

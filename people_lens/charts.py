@@ -30,7 +30,7 @@ def _base(fig: go.Figure, p: Palette, height: int, kind: str = "num", sym: str =
         hoverlabel=dict(bgcolor=p.fg, font=dict(color=p.bg, family=FONT_BODY, size=12), bordercolor=p.fg),
         bargap=0.3, hovermode="x unified" if legend else "closest",
     )
-    fig.update_xaxes(showgrid=False, zeroline=False, linecolor=p.line_strong, ticks="", automargin=True, fixedrange=True,
+    fig.update_xaxes(showgrid=False, zeroline=False, linecolor=p.line_strong, ticks="", automargin=True, fixedrange=True, tickangle=0,
                      tickfont=dict(family=FONT_MONO, size=10.5, color=p.fg3))
     fig.update_yaxes(gridcolor=p.line, zeroline=True, zerolinecolor=p.line_strong, ticks="", automargin=True, fixedrange=True,
                      tickfont=dict(family=FONT_MONO, size=10.5, color=p.fg3), rangemode="tozero" if ymin0 else "normal")
@@ -62,7 +62,7 @@ def line(labels, series: list[dict], p: Palette, kind="num", height=250, sym="£
             fig.add_trace(go.Scatter(x=[labels[last]], y=[vals[last]], mode="markers", showlegend=False, hoverinfo="skip",
                                      marker=dict(size=8, color=col, line=dict(color=p.surface, width=2))))
     _base(fig, p, height, kind, sym, legend=len(series) > 1)
-    fig.update_xaxes(categoryorder="array", categoryarray=list(labels), nticks=12)
+    fig.update_xaxes(categoryorder="array", categoryarray=list(labels), nticks=8)
     return fig
 
 
@@ -85,7 +85,7 @@ def bars(labels, values, p: Palette, kind="num", height=220, highlight=None, tex
         hovertemplate="%{customdata}<extra></extra>"))
     _base(fig, p, height, kind, sym)
     fig.update_yaxes(range=[0, (max(vals + [0]) or 1) * 1.18])
-    fig.update_xaxes(type="category")
+    fig.update_xaxes(type="category", tickangle="auto")
     return fig
 
 
@@ -97,7 +97,7 @@ def grouped(labels, series: list[dict], p: Palette, height=210) -> go.Figure:
                              hovertemplate=f"{se['name']}: %{{y:,.0f}}<extra></extra>"))
     _base(fig, p, height, "num", legend=True)
     fig.update_layout(barmode="group", bargap=0.25, bargroupgap=0.08)
-    fig.update_xaxes(categoryorder="array", categoryarray=list(labels), nticks=12)
+    fig.update_xaxes(categoryorder="array", categoryarray=list(labels), nticks=8)
     return fig
 
 
