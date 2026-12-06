@@ -284,7 +284,7 @@ DY = lambda v: days(v)  # noqa: E731
 def tab_insights(tab):
     items = [i for i in R["insights"] if i["tab"] == tab]
     if items:
-        with st.expander(f"Insights for this area ({len(items)})", expanded=True):
+        with st.expander(f"Insights for this area ({len(items)})", expanded=False):
             H(ui.insight_list(items))
 
 
@@ -383,7 +383,7 @@ def page_recruitment():
             if sg:
                 rows = [r for r in sg["rows"] if r["n"]]
                 hi = next((k for k, r in enumerate(rows) if r["stage"] == sg["bottleneck"]), None)
-                show_chart(charts.bars([r["stage"] if len(r["stage"]) <= 14 else r["stage"][:13] + "…" for r in rows], [r["value"] for r in rows], P, "days", 230,
+                show_chart(charts.bars([r["stage"] for r in rows], [r["value"] for r in rows], P, "days", 230,
                                        highlight=hi, text=[fixed(r["value"], 1) for r in rows],
                                        tips=[f"{r['stage']}<br>{s}: {fixed(r['value'], 1)} d · mean {fixed(r['mean'], 1)} d<br>{r['n']} candidates · {r['in_progress']} waiting now" for r in rows]), "rc_stage")
                 table([{"key": "stage", "label": "Stage"}, {"key": "median", "label": "Median", "fmt": lambda v: days(v, 1), "num": True},
@@ -659,11 +659,10 @@ def page_talent():
         return
     tab_insights("talent")
     if Pf:
-        a, b = st.columns([1, 4])
+        H('<div class="pl-h">Performance</div>')
+        a, _ = st.columns([1, 4])
         with a:
             st.selectbox("Review cycle", list(reversed(Pf["cycles"])), index=list(reversed(Pf["cycles"])).index(Pf["cycle"]), key="cycle")
-        with b:
-            H('<div class="pl-h">Performance</div>')
         tiles = [{"label": "Employees rated", "value": num(Pf["rated"])},
                  {"label": "High performers", "value": pct(Pf["high_performers"]["rate"], 0), "cap": f"rating ≥ {num(Pf['high_threshold'], 1)}"},
                  {"label": "Reviews on time", "value": pct(Pf["completion"]["rate"], 0), "cap": f"{Pf['completion']['missing']} missing"},
@@ -920,24 +919,24 @@ def page_definitions():
 
 
 def page_data():
+    with panel():
+        H(ui.sec("Tables found", "Each file or sheet is matched to a table by its name, then by its columns. Fix anything that's wrong below."))
+        rows = []
+        for key in TABLE_ORDER:
+            t, info = TABLES[key], ds.info.get(key)
+            if info:
+                status = ("Missing required: " + ", ".join(info["missing_required"])) if info["missing_required"] else "Loaded"
+                rows.append(f'<tr><td><b>{E(t.label)}</b><span class="pl-unl">{E(t.unlocks)}</span></td><td>{E(info["source"])}</td>'
+                            f'<td class="n">{info["rows"]:,}</td><td>{ui.chip("bad" if info["missing_required"] else "good", status)}</td></tr>')
+            else:
+                rows.append(f'<tr><td>{E(t.label)}<span class="pl-unl">{E(t.unlocks)}</span></td><td class="muted">not provided</td><td></td>'
+                            f'<td>{ui.chip("info", "Required" if key == "employees" else "Optional")}</td></tr>')
+        H('<div class="pl-tw"><table class="pl-t"><thead><tr><th>Table</th><th>Source</th><th class="n">Rows</th><th>Status</th></tr></thead>'
+          f'<tbody>{"".join(rows)}</tbody></table></div>'
+          + (f'<div class="pl-def" style="margin-top:10px"><b>Not recognised</b> · {E(", ".join(ds.unrecognised))}. Assign them to a table below.</div>'
+             if ds.unrecognised else ""))
     a, b = st.columns([7, 5], gap="medium")
     with a:
-        with panel():
-            H(ui.sec("Tables found", "Each file or sheet is matched to a table by its name, then by its columns. Fix anything that's wrong below."))
-            rows = []
-            for key in TABLE_ORDER:
-                t, info = TABLES[key], ds.info.get(key)
-                if info:
-                    status = ("Missing required: " + ", ".join(info["missing_required"])) if info["missing_required"] else "Loaded"
-                    rows.append(f'<tr><td><b>{E(t.label)}</b></td><td>{E(info["source"])}</td><td class="n">{info["rows"]:,}</td>'
-                                f'<td>{ui.chip("bad" if info["missing_required"] else "good", status)}</td><td class="muted">{E(t.unlocks)}</td></tr>')
-                else:
-                    rows.append(f'<tr><td>{E(t.label)}</td><td class="muted">not provided</td><td></td>'
-                                f'<td>{ui.chip("info", "Required" if key == "employees" else "Optional")}</td><td class="muted">{E(t.unlocks)}</td></tr>')
-            H('<div class="pl-tw"><table class="pl-t"><thead><tr><th>Table</th><th>Source</th><th class="n">Rows</th><th>Status</th><th>Unlocks</th></tr></thead>'
-              f'<tbody>{"".join(rows)}</tbody></table></div>'
-              + (f'<div class="pl-def" style="margin-top:10px"><b>Not recognised</b> · {E(", ".join(ds.unrecognised))}. Assign them to a table below.</div>'
-                 if ds.unrecognised else ""))
         with panel():
             H(ui.sec("Assign files and columns"))
             opts = ["auto"] + TABLE_ORDER + ["ignore"]
@@ -968,15 +967,15 @@ def page_data():
                     H(ui.notes([f'{ui.chip("warn" if q["level"] == "warn" else "info", q["area"].replace("_", " "))} {E(q["text"])}' for q in R["quality"]]))
                 else:
                     H(ui.empty("No problems found."))
-        with panel():
-            H(ui.sec("Metric dictionary", "How each number is calculated"))
-            rows, area = [], None
-            for ar, mname, f, n in METRICS:
-                if ar != area:
-                    rows.append(f'<tr><td colspan="2" style="padding-top:12px"><span class="pl-eyebrow">{E(ar)}</span></td></tr>')
-                    area = ar
-                rows.append(f'<tr><td><b>{E(mname)}</b></td><td>{E(f)}' + (f'<div class="pl-sub" style="margin:2px 0 0">{E(n)}</div>' if n else "") + "</td></tr>")
-            H(f'<div class="pl-tw" style="max-height:640px;overflow-y:auto"><table class="pl-t"><tbody>{"".join(rows)}</tbody></table></div>')
+    with panel():
+        H(ui.sec("Metric dictionary", "How each number is calculated"))
+        rows, area = [], None
+        for ar, mname, f, n in METRICS:
+            if ar != area:
+                rows.append(f'<tr><td colspan="2" style="padding-top:12px"><span class="pl-eyebrow">{E(ar)}</span></td></tr>')
+                area = ar
+            rows.append(f'<tr><td><b>{E(mname)}</b></td><td>{E(f)}' + (f'<div class="pl-sub" style="margin:2px 0 0">{E(n)}</div>' if n else "") + "</td></tr>")
+        H(f'<div class="pl-tw" style="max-height:640px;overflow-y:auto"><table class="pl-t"><tbody>{"".join(rows)}</tbody></table></div>')
 
 
 # ================================================================ shell

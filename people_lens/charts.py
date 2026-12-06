@@ -61,9 +61,21 @@ def line(labels, series: list[dict], p: Palette, kind="num", height=250, sym="£
         if last is not None:
             fig.add_trace(go.Scatter(x=[labels[last]], y=[vals[last]], mode="markers", showlegend=False, hoverinfo="skip",
                                      marker=dict(size=8, color=col, line=dict(color=p.surface, width=2))))
-    _base(fig, p, height, kind, sym, legend=len(series) > 1)
+    _base(fig, p, height, kind, sym, legend=len(series) > 1, ymin0=kind != "num")
     fig.update_xaxes(categoryorder="array", categoryarray=list(labels), nticks=8)
     return fig
+
+
+def _wrap(label, width=11) -> str:
+    words, lines, cur = str(label).split(), [], ""
+    for w in words:
+        if cur and len(cur) + 1 + len(w) > width:
+            lines.append(cur)
+            cur = w
+        else:
+            cur = f"{cur} {w}".strip()
+    lines.append(cur)
+    return "<br>".join(lines[:3])
 
 
 def bars(labels, values, p: Palette, kind="num", height=220, highlight=None, text=None, tips=None, sym="£") -> go.Figure:
@@ -79,13 +91,13 @@ def bars(labels, values, p: Palette, kind="num", height=220, highlight=None, tex
     if text is None:
         text = [vf(values[i]) if i == hi else "" for i in range(len(vals))]
     fig = go.Figure(go.Bar(
-        x=list(labels), y=vals, marker=dict(color=colors, cornerradius=3), text=text, textposition="outside",
+        x=[_wrap(l) for l in labels], y=vals, marker=dict(color=colors, cornerradius=3), text=text, textposition="outside",
         textfont=dict(color=p.fg2, size=11), cliponaxis=False,
         customdata=tips or [f"{l}: {vf(v) if ok(v) else '—'}" for l, v in zip(labels, values)],
         hovertemplate="%{customdata}<extra></extra>"))
     _base(fig, p, height, kind, sym)
     fig.update_yaxes(range=[0, (max(vals + [0]) or 1) * 1.18])
-    fig.update_xaxes(type="category", tickangle="auto")
+    fig.update_xaxes(type="category", tickangle=0)
     return fig
 
 

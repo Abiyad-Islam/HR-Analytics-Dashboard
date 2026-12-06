@@ -110,16 +110,16 @@ def app_css(p: Palette) -> str:
 .pl-def b {{ color:{p.fg}; }}
 .pl-empty {{ color:{p.fg3}; font-size:13.5px; padding:16px; border:1px dashed {p.line_strong}; border-radius:6px; text-align:center; }}
 .pl-tw {{ overflow-x:auto; }}
-table.pl-t {{ width:100%; border-collapse:collapse; font-size:13px; color:{p.fg}; }}
-table.pl-t th {{ text-align:left; font-weight:600; color:{p.fg2}; font-size:12px; padding:6px 8px; border-bottom:1px solid {p.line_strong}; white-space:nowrap; }}
-table.pl-t td {{ padding:6px 8px; border-bottom:1px solid {p.line}; vertical-align:middle; }}
+table.pl-t {{ width:100%; border-collapse:collapse; font-size:12.5px; color:{p.fg}; }}
+table.pl-t th {{ text-align:left; font-weight:600; color:{p.fg2}; font-size:11.5px; line-height:1.25; padding:6px 6px; border-bottom:1px solid {p.line_strong}; vertical-align:bottom; }}
+table.pl-t td {{ padding:5px 6px; border-bottom:1px solid {p.line}; vertical-align:middle; }}
 table.pl-t .n {{ text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; }}
 table.pl-t .muted {{ color:{p.fg3}; }}
 .pl-sup {{ color:{p.fg3}; font-size:11.5px; background:{p.surface2}; border-radius:3px; padding:0 4px; }}
-.pl-bar {{ display:flex; align-items:center; gap:8px; min-width:120px; }}
-.pl-bar .tr {{ flex:1; height:6px; background:{p.surface2}; border-radius:3px; overflow:hidden; }}
+.pl-bar {{ display:flex; align-items:center; gap:6px; min-width:96px; }}
+.pl-bar .tr {{ flex:1; min-width:28px; height:6px; background:{p.surface2}; border-radius:3px; overflow:hidden; }}
 .pl-bar .fi {{ height:100%; background:{p.s1}; border-radius:3px; }}
-.pl-bar .v {{ font-variant-numeric:tabular-nums; min-width:54px; text-align:right; white-space:nowrap; }}
+.pl-bar .v {{ font-variant-numeric:tabular-nums; min-width:40px; text-align:right; white-space:nowrap; }}
 .pl-more {{ font-size:12px; color:{p.fg3}; margin-top:6px; }}
 .pl-mini {{ display:flex; flex-wrap:wrap; gap:8px 26px; font-size:12.5px; color:{p.fg2}; margin:4px 0 12px; }}
 .pl-mini b {{ display:block; font-family:{FONT_DISPLAY}; font-size:19px; font-weight:650; color:{p.fg}; font-variant-numeric:tabular-nums; }}
@@ -146,6 +146,8 @@ table.pl-t .muted {{ color:{p.fg3}; }}
 .pl-chip {{ display:inline-block; font-size:11px; padding:0 6px; border-radius:3px; background:{p.bad_bg}; color:{p.bad}; }}
 .pl-foot {{ font-size:12px; color:{p.fg3}; line-height:1.7; }}
 [data-testid="stTabs"] button p {{ font-weight:600; }}
+table.pl-t th.n {{ text-align:right; }}
+.pl-unl {{ display:block; font-size:11.5px; color:{p.fg3}; font-weight:400; margin-top:1px; }}
 code {{ font-size:12px; }}
 </style>
 """
