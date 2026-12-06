@@ -62,6 +62,12 @@ def line(labels, series: list[dict], p: Palette, kind="num", height=250, sym="£
             fig.add_trace(go.Scatter(x=[labels[last]], y=[vals[last]], mode="markers", showlegend=False, hoverinfo="skip",
                                      marker=dict(size=8, color=col, line=dict(color=p.surface, width=2))))
     _base(fig, p, height, kind, sym, legend=len(series) > 1, ymin0=kind != "num")
+    if kind == "num":  # levels such as headcount: fit the axis to the data instead of starting at zero
+        vals = [v for se in series for v in se["values"] if ok(v)]
+        if vals:
+            lo, hi = min(vals), max(vals)
+            pad = (hi - lo) * 0.12 or abs(hi) * 0.05 or 1
+            fig.update_yaxes(range=[lo - pad, hi + pad])
     fig.update_xaxes(categoryorder="array", categoryarray=list(labels), nticks=8)
     return fig
 

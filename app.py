@@ -49,6 +49,13 @@ def show_chart(fig, key: str):
         st.plotly_chart(fig, use_container_width=True, theme=None, config=cfg, key=key)
 
 
+def fresh(key: str, options) -> str:
+    """Forget a remembered dropdown choice that no longer exists (e.g. after new data is loaded)."""
+    if key in SS and SS[key] not in list(options):
+        del SS[key]
+    return key
+
+
 def panel():
     return st.container(border=True)
 
@@ -106,6 +113,11 @@ def compute(key: str, _ds, settings_json: str, cycle):
     return run(_ds, json.loads(settings_json), cycle)
 
 
+@st.cache_resource(show_spinner=False, max_entries=8)
+def export_bytes(key: str, kind: str, _R, _st, label: str) -> bytes:
+    return export.build_pptx(_R, _st, label) if kind == "pptx" else export.build_excel(_R, _st, label)
+
+
 @st.cache_resource(show_spinner=False)
 def template_bytes(sample: bool) -> bytes:
     return export.build_template(sample)
@@ -147,10 +159,11 @@ with st.sidebar:
 # table and column overrides chosen on the Data tab (read before building the dataset)
 tbl_ovr = {s.name: SS[f"tbl_{data_key}_{i}"] for i, s in enumerate(sources)
            if SS.get(f"tbl_{data_key}_{i}", "auto") != "auto"}
+# column overrides live in their own store, because Streamlit forgets widgets that are not on screen
+col_store = SS.setdefault("col_store", {}).setdefault(data_key, {})
 col_ovr: dict = {}
-for k, v in list(SS.items()):
-    if isinstance(k, str) and k.startswith(f"col_{data_key}|") and v != "(auto)":
-        _, tkey, cname = k.split("|", 2)
+for (tkey, cname), v in col_store.items():
+    if v != "(auto)":
         col_ovr.setdefault(tkey, {})[cname] = None if v == "(none)" else v
 ds = dataset(data_key + json.dumps([tbl_ovr, col_ovr], sort_keys=True), sources, json.dumps(tbl_ovr), json.dumps(col_ovr), label)
 
@@ -226,7 +239,10 @@ if not ds.has("employees"):
            "or assign one of your files to the Employees table on the Data tab.")
 else:
     try:
-        R = compute(data_key + json.dumps([tbl_ovr, col_ovr], sort_keys=True), ds, json.dumps(ST, sort_keys=True), SS.get("cycle"))
+        if SS.get("cycle") is not None and SS["cycle"] not in {r["review_cycle"] for r in ds.tables.get("performance", [])}:
+            del SS["cycle"]
+        run_key = data_key + json.dumps([tbl_ovr, col_ovr, ST, SS.get("cycle")], sort_keys=True, default=str)
+        R = compute(run_key, ds, json.dumps(ST, sort_keys=True), SS.get("cycle"))
     except Exception as exc:  # keep the app usable and point to the Data tab
         err = f"Something in the data stopped the calculation: {exc}. Check the Data tab for column mapping."
 
@@ -235,9 +251,9 @@ with st.sidebar:
     st.markdown("### Export")
     if R:
         stem = f"people_lens_{D.iso(ps)}_{D.iso(pe)}"
-        st.download_button("PowerPoint briefing (.pptx)", export.build_pptx(R, ST, label), f"{stem}.pptx",
+        st.download_button("PowerPoint briefing (.pptx)", export_bytes(run_key, "pptx", R, ST, label), f"{stem}.pptx",
                            "application/vnd.openxmlformats-officedocument.presentationml.presentation", width="stretch", help="Editable slides: key numbers, insights and native charts.")
-        st.download_button("All tables (.xlsx)", export.build_excel(R, ST, label), f"{stem}.xlsx",
+        st.download_button("All tables (.xlsx)", export_bytes(run_key, "xlsx", R, ST, label), f"{stem}.xlsx",
                            "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet", width="stretch")
         st.download_button("Briefing (.txt)", briefing_text(R), f"{stem}_briefing.txt", "text/plain", width="stretch")
     else:
@@ -360,6 +376,24 @@ def page_recruitment():
               f"period; {s}. {hold} Time to hire = offer accepted − applied" + (" (sourced date when there is no applied date)." if ST["tth_use_sourced"] else ".")
               + (f" {Rc['tth']['missing_applied']} hires had no start date for time to hire and are left out." if Rc["tth"]["missing_applied"] else "")))
     S = s[0].upper() + s[1:]
+    with panel():
+        H(ui.sec("Time in stage", "Days candidates spend in each stage (stage exits in the period, drop-outs included)"))
+        sg = Rc["stages"]
+        if sg:
+            rows = [r for r in sg["rows"] if r["n"]]
+            hi = next((k for k, r in enumerate(rows) if r["stage"] == sg["bottleneck"]), None)
+            ca, cb = st.columns([5, 6], gap="medium")
+            with ca:
+                show_chart(charts.bars([r["stage"] for r in rows], [r["value"] for r in rows], P, "days", 250,
+                                       highlight=hi, text=[fixed(r["value"], 1) for r in rows],
+                                       tips=[f"{r['stage']}<br>{s}: {fixed(r['value'], 1)} d · mean {fixed(r['mean'], 1)} d<br>{r['n']} candidates · {r['in_progress']} waiting now" for r in rows]), "rc_stage")
+            with cb:
+                table([{"key": "stage", "label": "Stage"}, {"key": "median", "label": "Median", "fmt": lambda v: days(v, 1), "num": True},
+                       {"key": "mean", "label": "Mean", "fmt": lambda v: days(v, 1), "num": True}, {"key": "n", "label": "Candidates", "fmt": N0, "num": True},
+                       {"key": "in_progress", "label": "Waiting now", "fmt": N0, "num": True},
+                       {"key": "in_progress_age", "label": "Waiting (median)", "fmt": DY, "num": True}], rows)
+        else:
+            H(ui.empty("Add a stage history table (candidate, stage, entered date) to see time in stage."))
     c1, c2 = st.columns(2, gap="medium")
     with c1:
         with panel():
@@ -377,21 +411,6 @@ def page_recruitment():
             else:
                 H(ui.empty("Needs stage history."))
     with c2:
-        with panel():
-            H(ui.sec("Time in stage", "Days candidates spend in each stage (stage exits in the period, drop-outs included)"))
-            sg = Rc["stages"]
-            if sg:
-                rows = [r for r in sg["rows"] if r["n"]]
-                hi = next((k for k, r in enumerate(rows) if r["stage"] == sg["bottleneck"]), None)
-                show_chart(charts.bars([r["stage"] for r in rows], [r["value"] for r in rows], P, "days", 230,
-                                       highlight=hi, text=[fixed(r["value"], 1) for r in rows],
-                                       tips=[f"{r['stage']}<br>{s}: {fixed(r['value'], 1)} d · mean {fixed(r['mean'], 1)} d<br>{r['n']} candidates · {r['in_progress']} waiting now" for r in rows]), "rc_stage")
-                table([{"key": "stage", "label": "Stage"}, {"key": "median", "label": "Median", "fmt": lambda v: days(v, 1), "num": True},
-                       {"key": "mean", "label": "Mean", "fmt": lambda v: days(v, 1), "num": True}, {"key": "n", "label": "Candidates", "fmt": N0, "num": True},
-                       {"key": "in_progress", "label": "Waiting now", "fmt": N0, "num": True},
-                       {"key": "in_progress_age", "label": "Waiting (median)", "fmt": DY, "num": True}], rows)
-            else:
-                H(ui.empty("Add a stage history table (candidate, stage, entered date) to see time in stage."))
         with panel():
             H(ui.sec("Source of hire", f"Hires accepted in the period, with time to hire ({s})"))
             table([{"key": "source", "label": "Source"}, {"key": "hires", "label": "Hires", "fmt": N0, "num": True, "bar": True},
@@ -423,6 +442,10 @@ def page_recruitment():
                    ("on hold now", num(rq["on_hold_now"])), ("cost per hire", money(rq["cost_per_hire"], SYM))]))
 
 
+SHORT_METHODS = {"monthly": "Monthly average", "daily": "Daily average", "month_end_13": "13 month-end points",
+                 "month_end_12": "Month-end points", "two_point": "Start and end (two-point)"}
+
+
 def page_workforce():
     P_, W = R["prior"], R["workforce"]
     tab_insights("workforce")
@@ -447,7 +470,7 @@ def page_workforce():
         with panel():
             H(ui.sec("Average headcount, every method", "Mixing methods between reports makes rates inconsistent; the one in use is marked."))
             table([{"key": "label", "label": "Method"}, {"key": "value", "label": "Average", "fmt": N1, "num": True}, {"key": "used", "label": "", "muted": True}],
-                  [{**r, "used": "In use" if r["method"] == ST["avg_hc_method"] else ""} for r in W["avg_methods"]])
+                  [{**r, "label": SHORT_METHODS[r["method"]], "used": "In use" if r["method"] == ST["avg_hc_method"] else ""} for r in W["avg_methods"]])
         with panel():
             items = [("Opening headcount", mv["opening"]), ("+ Hires (incl. rehires)", mv["hires"]), ("− Exits", mv["exits"])]
             if mv["last_day_leavers"]:
@@ -460,18 +483,18 @@ def page_workforce():
     with c2:
         with panel():
             H(ui.sec("Workforce composition", f"Share of headcount on {D.label(R['meta']['pe'])}. Groups under {MG} people are suppressed."))
-            dim = st.selectbox("Breakdown", list(comp), format_func=lambda k: comp[k]["label"], key="comp_dim", label_visibility="collapsed")
+            dim = st.selectbox("Breakdown", list(comp), format_func=lambda k: comp[k]["label"], key=fresh("comp_dim", comp), label_visibility="collapsed")
             table([{"key": "value", "label": comp[dim]["label"]}, {"key": "count", "label": "People", "fmt": N0, "num": True, "bar": True},
                    {"key": "share", "label": "Share", "fmt": P1, "num": True}], comp[dim]["rows"])
-        if W["movement_by_department"]:
-            with panel():
-                H(ui.sec("Movement by department", "Internal transfers move people between departments but are not company exits."))
-                table([{"key": "department", "label": "Department"}, {"key": "opening", "label": "Opening", "fmt": N0, "num": True},
-                       {"key": "hires", "label": "Hires", "fmt": N0, "num": True}, {"key": "transfers_in", "label": "Transfers in", "fmt": N0, "num": True},
-                       {"key": "transfers_out", "label": "Transfers out", "fmt": N0, "num": True}, {"key": "exits", "label": "Exits", "fmt": N0, "num": True},
-                       {"key": "closing", "label": "Closing", "fmt": N0, "num": True},
-                       {"key": "balanced", "label": "Check", "raw": lambda v, r: ui.chip("good", "OK") if v else ui.chip("bad", "Off"), "sensitive": False}],
-                      W["movement_by_department"])
+    if W["movement_by_department"]:
+        with panel():
+            H(ui.sec("Movement by department", "Internal transfers move people between departments but are not company exits."))
+            table([{"key": "department", "label": "Department"}, {"key": "opening", "label": "Opening", "fmt": N0, "num": True},
+                   {"key": "hires", "label": "Hires", "fmt": N0, "num": True}, {"key": "transfers_in", "label": "Transfers in", "fmt": N0, "num": True},
+                   {"key": "transfers_out", "label": "Transfers out", "fmt": N0, "num": True}, {"key": "exits", "label": "Exits", "fmt": N0, "num": True},
+                   {"key": "closing", "label": "Closing", "fmt": N0, "num": True},
+                   {"key": "balanced", "label": "Check", "raw": lambda v, r: ui.chip("good", "OK") if v else ui.chip("bad", "Off"), "sensitive": False}],
+                  W["movement_by_department"])
     org = W["org"]
     nts = []
     if org["unflagged_with_reports"]:
@@ -563,7 +586,7 @@ def page_turnover():
     with panel():
         H(ui.sec("Turnover by segment", f"Exits use the segment at the time of exit; the denominator is that segment's average headcount. "
                                         f"Groups under {MG} people are suppressed; groups under 20 are volatile."))
-        dim = st.selectbox("Segment", list(seg), format_func=lambda k: seg[k]["label"], key="seg_dim", label_visibility="collapsed")
+        dim = st.selectbox("Segment", list(seg), format_func=lambda k: seg[k]["label"], key=fresh("seg_dim", seg), label_visibility="collapsed")
         table([{"key": "value", "label": seg[dim]["label"]}, {"key": "avg_hc", "label": "Avg headcount", "fmt": N1, "num": True},
                {"key": "exits", "label": "Exits", "fmt": N0, "num": True}, {"key": "annualised", "label": "Annualised rate", "fmt": P1, "num": True, "bar": True},
                {"key": "vs_company", "label": "vs company", "fmt": lambda v: f"{fixed(v, 1)}×" if ok(v) else "—", "num": True},
@@ -662,7 +685,7 @@ def page_talent():
         H('<div class="pl-h">Performance</div>')
         a, _ = st.columns([1, 4])
         with a:
-            st.selectbox("Review cycle", list(reversed(Pf["cycles"])), index=list(reversed(Pf["cycles"])).index(Pf["cycle"]), key="cycle")
+            st.selectbox("Review cycle", list(reversed(Pf["cycles"])), index=list(reversed(Pf["cycles"])).index(Pf["cycle"]), key=fresh("cycle", Pf["cycles"]))
         tiles = [{"label": "Employees rated", "value": num(Pf["rated"])},
                  {"label": "High performers", "value": pct(Pf["high_performers"]["rate"], 0), "cap": f"rating ≥ {num(Pf['high_threshold'], 1)}"},
                  {"label": "Reviews on time", "value": pct(Pf["completion"]["rate"], 0), "cap": f"{Pf['completion']['missing']} missing"},
@@ -945,11 +968,19 @@ def page_data():
                 st.selectbox(src.name, opts, key=f"tbl_{data_key}_{i}",
                              format_func=lambda k, cur=cur: f"Automatic ({TABLES[cur].label if cur else 'not recognised'})" if k == "auto"
                              else "Ignore this file" if k == "ignore" else TABLES[k].label)
-            for key, info in ds.info.items():
-                t, headers = TABLES[key], ds.raw[key]["fields"]
-                with st.expander(f"{t.label} columns · {len(info['mapping'])} matched"):
+            if ds.info:
+                key = st.selectbox("Check the columns of", list(ds.info), key=fresh(f"colpick_{data_key}", list(ds.info)),
+                                   format_func=lambda k: f"{TABLES[k].label} · {len(ds.info[k]['mapping'])} of {len(TABLES[k].columns)} columns matched")
+                info, t, headers = ds.info[key], TABLES[key], ds.raw[key]["fields"]
+                with st.container():
                     for c in t.columns:
-                        st.selectbox(f"{c.name}{' (required)' if c.required else ''}", ["(auto)", "(none)"] + headers, key=f"col_{data_key}|{key}|{c.name}",
+                        opts = ["(auto)", "(none)"] + headers
+                        wkey = f"col_{data_key}|{key}|{c.name}"
+                        saved = col_store.get((key, c.name), "(auto)")
+                        if SS.get(wkey) not in opts or SS.get(wkey) != saved:
+                            SS[wkey] = saved if saved in opts else "(auto)"
+                        st.selectbox(f"{c.name}{' (required)' if c.required else ''}", opts, key=wkey,
+                                     on_change=lambda wk=wkey, k=(key, c.name): col_store.__setitem__(k, SS[wk]),
                                      format_func=lambda h, c=c, info=info: f"Automatic: {info['mapping'].get(c.name) or 'not found'}" if h == "(auto)"
                                      else "Not in my data" if h == "(none)" else h)
                     if info["unused"]:
