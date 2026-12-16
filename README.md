@@ -6,14 +6,18 @@
 ![Plotly](https://img.shields.io/badge/Plotly-Charts-3F4F75?logo=plotly&logoColor=white)
 ![License](https://img.shields.io/badge/License-BSL--1.0-blue)
 
-A Streamlit dashboard that turns raw HR exports into 64 defined workforce metrics across recruitment, headcount, turnover, absence, performance, learning and productivity, with ranked plain-English insights and an editable PowerPoint briefing.
+People Lens turns raw HR exports into a finished workforce report. Load the files your HR systems already produce, and the app links them, calculates 64 defined metrics, ranks what needs attention and exports an editable PowerPoint briefing.
 
-![Turnover by department](images/turnover_by_department.png)
+![People Lens overview tab, showing sample data](images/app_overview.png)
 
-> ### The bottom line
-> Load anything from a single employees file up to 15 linked HR tables, and the app works out which table each file is, maps the columns and calculates every metric for the period you choose, compared with the period before. On the sample company it finds that **Customer Service loses 43% of its people a year, 1.6× the company rate**, mostly citing workload, and that **only 54% of its hires are still there after 12 months**, so the biggest retention gain is in that team's first year.
+> ### Why it's useful
+> - **It automates the HR report.** Joining files, calculating metrics, comparing periods and building the slides are done for you.
+> - **It settles the definitions.** Every metric has a written formula, and the rules can be changed to match your company.
+> - **It costs very little to run.** It uses free, open-source Python libraries, needs no database or system integration and can be hosted for free.
 >
-> **[Try the live app](https://hr-analytics-dashboard-x3rvukmkfu3yupyhu3ye5e.streamlit.app/)**: explore the sample company or load your own HR exports.
+> **[Try the live app](https://hr-analytics-dashboard-x3rvukmkfu3yupyhu3ye5e.streamlit.app/)** with the sample company or your own HR exports.
+
+> **The demo uses sample data.** It is synthetic and comes from a made-up company called Marlow & Finch. Every number and chart in this repository shows what the app produces. None of it describes a real company or real employees.
 
 ---
 
@@ -21,17 +25,32 @@ A Streamlit dashboard that turns raw HR exports into 64 defined workforce metric
 
 My HR work at US-Bangla Airlines and ACI PLC gave me the questions behind this project. At ACI I looked after HR operations for more than 900 employees and presented an HR dashboard at the monthly business unit reviews; at US-Bangla I kept flight crew records, schedules and performance reviews. Studying business analytics at Macquarie is what inspired me to build the tool properly: People Lens takes the separate HR exports, works out every metric from a written definition, and turns the result into a briefing a manager can act on.
 
-## Business problem
+## The problem it solves
 
-HR teams hold the data to answer their biggest questions, but it sits in separate exports from the HR system, the applicant tracker, the time clock and the learning platform, and every report defines "turnover" or "time to fill" a little differently. A people leader needs clear, consistent answers to five questions:
+HR data usually sits in separate exports from the HR system, the applicant tracker, the time clock and the learning platform, and every report defines "turnover" or "time to fill" a little differently. The same manual steps are repeated for every report:
 
-1. **Are we keeping our people?** Turnover, retention and where leavers come from.
-2. **Can we hire fast enough?** Time to fill, the slowest hiring stages and offer acceptance.
-3. **Is the workforce healthy?** Absence, punctuality, training compliance and onboarding.
-4. **Are we developing talent fairly?** Ratings, promotions, manager consistency and succession.
-5. **What is the workforce worth?** Revenue per FTE and the return on workforce cost.
+| By hand | With People Lens |
+|---|---|
+| Match and join the exports | Recognises 15 HR tables by file name and columns, and links them |
+| Agree on the formulas | 64 metrics with written definitions, and settings you can change |
+| Compare with the last period | Calculated automatically for the period you choose |
+| Find what needs attention | Ranked findings, each with the evidence and a next step |
+| Check the data | Data-quality issues are listed on the Data tab |
+| Build the slides | Exports an editable PowerPoint briefing, an Excel workbook and a text summary |
 
-## What's inside
+## What it costs to run
+
+| Need | What it takes |
+|---|---|
+| **Software** | Open-source Python libraries, with no licence fees |
+| **Hosting** | Free on Streamlit Community Cloud, or run it on your own computer |
+| **Integration** | None. It reads the exports your HR systems already produce |
+| **Setup** | Use the live link, or install and start it with two commands |
+| **First file** | Only an employees file is required. Each extra file unlocks more metrics |
+
+For real employee data, run it on your own computer instead of the public link, and limit who has access.
+
+## How it works
 
 | Stage | What was done |
 |---|---|
@@ -41,52 +60,16 @@ HR teams hold the data to answer their biggest questions, but it sits in separat
 | **Metrics** | 64 metrics with written formulas: headcount, five average-headcount methods, turnover (simple or compounded annualisation), retention, stability, early turnover, Kaplan–Meier survival, time to fill/hire/offer/start, hiring funnel, absence spells, tardiness, compliance, 9-box, calibration, promotions, succession, HCROI and more |
 | **Definitions** | Every start and end point is a setting: population in scope, exit types to exclude, who counts as a manager, time-to-fill start and end, unplanned absence types, working days, high-performer threshold, currency and others |
 | **Privacy** | Groups under 5 people (configurable) are suppressed in every breakdown |
-| **Insights** | Ranked findings (27 on the sample), each with the evidence and a next step, compared with the prior period |
+| **Insights** | Ranked findings, each with the evidence and a next step, compared with the prior period |
 | **Exports** | Editable PowerPoint briefing with native charts, an Excel workbook of every table, a text briefing, and upload templates |
 
-## Data
+![File matching on the sample data](images/app_file_matching.png)
 
-| Table | Key columns | Unlocks |
-|---|---|---|
-| **Employees** (required) | ID, hire and termination dates, exit type and reason, department, level, manager, FTE | Headcount, turnover, retention, tenure, span of control |
-| Job history | Effective date, department, level, manager, change reason | Department at exit, transfers, promotions, mobility |
-| Requisitions, Candidates, Stage history | Approved, filled and offer dates, source, stages | Time to fill and hire, funnel, bottlenecks, cost per hire |
-| Absence, Timesheets | Absence type and dates, scheduled and clocked times | Absence rate, spells, tardiness, schedule adherence |
-| Learning, Performance, PIPs, Succession | Courses, ratings, potential, readiness | Compliance, 9-box, calibration, succession coverage |
-| Finance, Workforce plan, HR cases, Onboarding | Monthly revenue and costs, planned headcount, cases, tasks | Revenue per FTE, HCROI, headcount vs plan, HR service |
+*The app matching the sample files to HR tables. Any match can be changed on the Data tab.*
 
-The repo ships with a **synthetic sample company**, Marlow & Finch (a made-up homewares maker with about 500 staff): 15 tables and about 59,000 rows in [`data/sample`](data/sample). See [`data/README.md`](data/README.md) for every table.
+![Definitions tab](images/app_definitions.png)
 
-## Key insights (sample data, Oct 2025 – Sep 2026)
-
-![Headcount trend](images/headcount_trend.png)
-
-- **Headcount grew 6.8% to 486**, but **annualised turnover rose to 27.8%** (up 1.3 points on the year before). 132 people left; 31% of voluntary leavers were people the company wanted to keep.
-- **Turnover is concentrated.** Customer Service (43%) and Operations (34%) are far above the company rate, while Finance, Product and Marketing are under 9%.
-- **The first year is where people are lost.** 13% of new hires leave within 90 days, and across the company 69% of hires reach 12 months.
-
-![Survival curves](images/survival_curves.png)
-
-- **Hiring is slow in technical teams.** Roles take a median **31 days** to fill, but **Engineering takes 68 days (2.2×)** and is 11 people (16%) below its workforce plan. **Hiring manager review** is the slowest stage.
-- **Only 4% of roles are filled internally**, and only 35% of critical roles have a ready-now successor.
-
-![Recruitment](images/recruitment.png)
-
-- **Compliance is the biggest operational risk.** Only **77%** of employees have every mandatory course valid; Health and safety at work is lowest at **70%**.
-- Absence is **3.0%** (7.9 days per employee a year), 29% of it long-term, and **7.5% of shifts start late**.
-
-![Absence and compliance](images/absence_and_compliance.png)
-
-## Recommendations (sample data)
-
-| Finding | Action |
-|---|---|
-| Customer Service turnover 43%, mostly workload | Stay interviews, workload review and a pay check against the local market |
-| 54% of Customer Service hires reach a year | Strengthen induction, training time and early manager contact |
-| Engineering takes 68 days to fill and is 16% below plan | Service level for hiring-manager feedback; pre-book interview panels |
-| 77% mandatory compliance | Send managers their overdue lists with a deadline before the next audit |
-| 35% succession coverage, 4% internal fill | Name successors for every critical role and advertise roles internally first |
-| 9 managers rate half a point away from average | Calibrate ratings with evidence before they drive pay |
+*Every definition is a setting, and changes apply straight away.*
 
 ## Interactive app
 
@@ -115,6 +98,35 @@ The sidebar holds the data source (sample, upload or links), the period (last 12
 | All tables (`.xlsx`) | Summary, insights, every breakdown on its own sheet, definitions, data-quality checks and the metric dictionary |
 | Briefing (`.txt`) | The ranked insights as plain text, ready to paste |
 | Templates (`.xlsx`) | A blank workbook with one sheet per table, or the full sample data |
+
+![Slides exported by the app, using sample data](images/app_powerpoint_export.png)
+
+*Four of the slides People Lens exported from the sample data.*
+
+## Example output (sample data)
+
+These charts come from the synthetic sample company. They show the kind of output the app gives you, and your own files would produce their own version of each one.
+
+| Output | What it tells you |
+|---|---|
+| ![Turnover by department, sample data](images/turnover_by_department.png) | **Turnover:** which teams lose the most people, and the most common reason given |
+| ![Survival curves, sample data](images/survival_curves.png) | **Retention:** how long new hires stay, and when they tend to leave |
+| ![Recruitment, sample data](images/recruitment.png) | **Hiring:** how long roles take to fill and which stage slows things down |
+| ![Absence and compliance, sample data](images/absence_and_compliance.png) | **Absence and training:** how absence is changing and which mandatory courses are behind |
+| ![Headcount trend, sample data](images/headcount_trend.png) | **Headcount:** how the workforce is growing, with hires and exits by month |
+
+## Data
+
+| Table | Key columns | Unlocks |
+|---|---|---|
+| **Employees** (required) | ID, hire and termination dates, exit type and reason, department, level, manager, FTE | Headcount, turnover, retention, tenure, span of control |
+| Job history | Effective date, department, level, manager, change reason | Department at exit, transfers, promotions, mobility |
+| Requisitions, Candidates, Stage history | Approved, filled and offer dates, source, stages | Time to fill and hire, funnel, bottlenecks, cost per hire |
+| Absence, Timesheets | Absence type and dates, scheduled and clocked times | Absence rate, spells, tardiness, schedule adherence |
+| Learning, Performance, PIPs, Succession | Courses, ratings, potential, readiness | Compliance, 9-box, calibration, succession coverage |
+| Finance, Workforce plan, HR cases, Onboarding | Monthly revenue and costs, planned headcount, cases, tasks | Revenue per FTE, HCROI, headcount vs plan, HR service |
+
+The repo ships with a **synthetic sample company**, Marlow & Finch (a made-up homewares maker with about 500 staff): 15 tables and about 59,000 rows in [`data/sample`](data/sample). See [`data/README.md`](data/README.md) for every table.
 
 ## How to run
 
