@@ -1,4 +1,4 @@
-# 👥 People Lens: HR Analytics Dashboard
+# People Lens: HR Analytics Dashboard
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-App-FF4B4B?logo=streamlit&logoColor=white)
@@ -9,12 +9,16 @@ A Streamlit dashboard that turns raw HR exports into 64 defined workforce metric
 
 ![Turnover by department](images/turnover_by_department.png)
 
-> ### 🎯 The bottom line
+> ### The bottom line
 > Load anything from a single employees file up to 15 linked HR tables, and the app works out which table each file is, maps the columns and calculates every metric for the period you choose, compared with the period before. On the sample company it finds that **Customer Service loses 43% of its people a year, 1.6× the company rate**, mostly citing workload, and that **only 54% of its hires are still there after 12 months**, so the biggest retention gain is in that team's first year.
 
 ---
 
-## 📌 Business problem
+## Why I built this
+
+My HR work at US-Bangla Airlines and ACI PLC gave me the questions behind this project. At ACI I looked after HR operations for more than 900 employees and presented an HR dashboard at the monthly business unit reviews; at US-Bangla I kept flight crew records, schedules and performance reviews. Studying business analytics at Macquarie is what inspired me to build the tool properly: People Lens takes the separate HR exports, works out every metric from a written definition, and turns the result into a briefing a manager can act on.
+
+## Business problem
 
 HR teams hold the data to answer their biggest questions, but it sits in separate exports from the HR system, the applicant tracker, the time clock and the learning platform, and every report defines "turnover" or "time to fill" a little differently. A people leader needs clear, consistent answers to five questions:
 
@@ -24,7 +28,7 @@ HR teams hold the data to answer their biggest questions, but it sits in separat
 4. **Are we developing talent fairly?** Ratings, promotions, manager consistency and succession.
 5. **What is the workforce worth?** Revenue per FTE and the return on workforce cost.
 
-## 🧰 What's inside
+## What's inside
 
 | Stage | What was done |
 |---|---|
@@ -37,7 +41,7 @@ HR teams hold the data to answer their biggest questions, but it sits in separat
 | **Insights** | Ranked findings (27 on the sample), each with the evidence and a next step, compared with the prior period |
 | **Exports** | Editable PowerPoint briefing with native charts, an Excel workbook of every table, a text briefing, and upload templates |
 
-## 🗂 Data
+## Data
 
 | Table | Key columns | Unlocks |
 |---|---|---|
@@ -50,7 +54,7 @@ HR teams hold the data to answer their biggest questions, but it sits in separat
 
 The repo ships with a **synthetic sample company**, Marlow & Finch (a made-up homewares maker with about 500 staff): 15 tables and about 59,000 rows in [`data/sample`](data/sample). See [`data/README.md`](data/README.md) for every table.
 
-## 🔍 Key insights (sample data, Oct 2025 – Sep 2026)
+## Key insights (sample data, Oct 2025 – Sep 2026)
 
 ![Headcount trend](images/headcount_trend.png)
 
@@ -70,7 +74,7 @@ The repo ships with a **synthetic sample company**, Marlow & Finch (a made-up ho
 
 ![Absence and compliance](images/absence_and_compliance.png)
 
-## ✅ Recommendations (sample data)
+## Recommendations (sample data)
 
 | Finding | Action |
 |---|---|
@@ -81,7 +85,7 @@ The repo ships with a **synthetic sample company**, Marlow & Finch (a made-up ho
 | 35% succession coverage, 4% internal fill | Name successors for every critical role and advertise roles internally first |
 | 9 managers rate half a point away from average | Calibrate ratings with evidence before they drive pay |
 
-## 🖥 Interactive app
+## Interactive app
 
 The Streamlit app (`app.py`) has ten tabs:
 
@@ -98,7 +102,7 @@ The Streamlit app (`app.py`) has ten tabs:
 
 The sidebar holds the data source (sample, upload or links), the period (last 12 months, year to date, last quarter, last month, previous calendar year or a custom range) and the exports.
 
-## 📂 Exports
+## Exports
 
 | File | Contents |
 |---|---|
@@ -107,7 +111,7 @@ The sidebar holds the data source (sample, upload or links), the period (last 12
 | Briefing (`.txt`) | The ranked insights as plain text, ready to paste |
 | Templates (`.xlsx`) | A blank workbook with one sheet per table, or the full sample data |
 
-## ▶️ How to run
+## How to run
 
 ```bash
 git clone https://github.com/Abiyad-Islam/HR-Analytics-Dashboard.git
@@ -130,7 +134,7 @@ for i in report["insights"][:3]:
 
 To rebuild the README charts: `pip install matplotlib && python scripts/make_readme_charts.py`.
 
-## ⚠️ Honest limitations
+## Honest limitations
 
 - The sample company is **synthetic**. Its figures show what the app does, not real benchmarks.
 - Results are only as good as the exports: missing termination dates, missing job history or reused IDs will distort turnover and segment rates. The Data tab lists every quality issue it finds.
@@ -138,7 +142,7 @@ To rebuild the README charts: `pip install matplotlib && python scripts/make_rea
 - Financial metrics (HCROI, revenue per FTE) depend on how finance allocates workforce cost and need agreeing with the finance team.
 - Demographic and performance breakdowns are sensitive. Small groups are suppressed, but access to the app should still be restricted.
 
-## 📁 Repository structure
+## Repository structure
 
 ```
 HR-Analytics-Dashboard/
@@ -161,11 +165,15 @@ HR-Analytics-Dashboard/
 └── README.md
 ```
 
-## 👤 Author
+## Author
 
-**Abiyad Islam**, Master of Business Analytics, Macquarie University
-[GitHub](https://github.com/Abiyad-Islam)
+**Abiyad Islam**, Master of Business Analytics student at Macquarie University, Sydney, with a background in sales (Oppo Bangladesh) and HR (US-Bangla Airlines, ACI PLC).  
+[Portfolio](https://abiyad-islam.github.io/) · [LinkedIn](https://www.linkedin.com/in/abiyadislam) · [GitHub](https://github.com/Abiyad-Islam)
 
-## 📄 License
+More of my work:
+- [Revenue Lens: Sales Analytics Dashboard](https://github.com/Abiyad-Islam/Sales-Analytics): KPIs, a forecast and customer segments from a raw sales export
+- [Telco Customer Churn: Prediction & Retention Strategy](https://github.com/Abiyad-Islam/Telco-Customer-Churn-Prediction-Retention-Strategy): a churn model and the business case for a retention campaign
+
+## License
 
 Code released under the [Boost Software License 1.0](LICENSE). The sample data is synthetic and free to reuse.
