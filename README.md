@@ -1,5 +1,6 @@
 # People Lens: HR Analytics Dashboard
 
+[![Live App](https://img.shields.io/badge/Live%20App-Open%20in%20Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://hr-analytics-dashboard-x3rvukmkfu3yupyhu3ye5e.streamlit.app/)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-App-FF4B4B?logo=streamlit&logoColor=white)
 ![Plotly](https://img.shields.io/badge/Plotly-Charts-3F4F75?logo=plotly&logoColor=white)
@@ -11,6 +12,8 @@ A Streamlit dashboard that turns raw HR exports into 64 defined workforce metric
 
 > ### The bottom line
 > Load anything from a single employees file up to 15 linked HR tables, and the app works out which table each file is, maps the columns and calculates every metric for the period you choose, compared with the period before. On the sample company it finds that **Customer Service loses 43% of its people a year, 1.6× the company rate**, mostly citing workload, and that **only 54% of its hires are still there after 12 months**, so the biggest retention gain is in that team's first year.
+>
+> **[Try the live app](https://hr-analytics-dashboard-x3rvukmkfu3yupyhu3ye5e.streamlit.app/)**: explore the sample company or load your own HR exports.
 
 ---
 
@@ -86,6 +89,8 @@ The repo ships with a **synthetic sample company**, Marlow & Finch (a made-up ho
 | 9 managers rate half a point away from average | Calibrate ratings with evidence before they drive pay |
 
 ## Interactive app
+
+**[Open the live app](https://hr-analytics-dashboard-x3rvukmkfu3yupyhu3ye5e.streamlit.app/)**
 
 The Streamlit app (`app.py`) has ten tabs:
 
